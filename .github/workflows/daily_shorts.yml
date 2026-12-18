@@ -2,13 +2,13 @@ name: Daily YouTube Shorts Cloud Automation
 
 on:
   schedule:
-    # Profile: Global Behavioral Finance Prime (India Night + Europe + US Morning/Afternoon)
-    # Slot 1: 14:00 UTC (7:30 PM IST / 9:00 AM EST)
-    - cron: '0 14 * * *'
-    # Slot 2: 18:00 UTC (11:30 PM IST / 1:00 PM EST)
-    - cron: '0 18 * * *'
-    # Slot 3 (Adaptive Gate >=70% retention): 00:30 UTC (6:00 AM IST / 7:30 PM EST)
-    - cron: '30 0 * * *'
+    # Profile: India & South Asia Peak (Evening & Night IST)
+    # Slot 1: 12:00 UTC (5:30 PM IST)
+    - cron: '0 12 * * *'
+    # Slot 2: 15:00 UTC (8:30 PM IST)
+    - cron: '0 15 * * *'
+    # Slot 3 (Adaptive Gate >=70% retention): 17:00 UTC (10:30 PM IST)
+    - cron: '0 17 * * *'
   workflow_dispatch:
     inputs:
       privacy:
@@ -53,7 +53,7 @@ jobs:
         if: steps.gate.outputs.should_run == 'true'
         run: |
           sudo apt-get update
-          sudo apt-get install -y ffmpeg fonts-freefont-ttf fonts-noto-core
+          sudo apt-get install -y ffmpeg fonts-freefont-ttf fonts-noto-core fonts-lohit-deva
 
       - name: Install Python dependencies
         if: steps.gate.outputs.should_run == 'true'

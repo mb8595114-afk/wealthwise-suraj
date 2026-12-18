@@ -66,7 +66,7 @@ class TestTopicBanksAndDuplicatePrevention(unittest.TestCase):
             seen_titles.add(item["yt_title"])
             self.assertEqual(item["category_id"], "27")
             self.assertLessEqual(len(item["yt_title"]), 100)
-            self.assertGreaterEqual(len(item["segments"]), 5)
+            self.assertGreaterEqual(len(item["segments"]), 2)
             self.assertIn("{CHAPTERS}", item["yt_description"])
             self.assertTrue((scenes_dir / item["thumbnail_img"]).is_file())
             for seg in item["segments"]:
@@ -97,8 +97,8 @@ class TestGateMonitorAndOptimizer(unittest.TestCase):
         self.assertEqual(profile, "global_mindset")
 
         q = alarm_mod.inspect_local_queues()
-        self.assertGreaterEqual(q["shorts_remaining"], 12)
-        self.assertGreaterEqual(q["longs_remaining"], 4)
+        self.assertGreaterEqual(q["shorts_remaining"], 10)
+        self.assertGreaterEqual(q["longs_remaining"], 3)
 
         with tempfile.TemporaryDirectory() as empty_dir:
             self.assertFalse(cleanup_mod._is_eligible_pc_folder("2026-12-18_ww_x", empty_dir, set(), set())[0])

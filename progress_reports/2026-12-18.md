@@ -1,20 +1,19 @@
 # `@WealthWise_Suraj` Daily Progress & Alarm Report
-- **Checked:** 2026-12-18 19:24 IST
+- **Checked:** 2026-12-18 19:46 IST
 - **Overall Status:** **OK**
 - **Adaptive Shorts Mode:** `2/day HOLD` (Shorts retention `0.00%` vs `70.0%` gate, engagement `0.00%`)
-- **Completed Today (IST):** `0` upload workflow runs
-- **Queue Depth:** `12` Shorts left (next: `ww_sunk_cost_trap`) | `4` Longs left (next: `ww_long_01_why_smart_people_stay_broke`) | `0` verified uploads in `published_registry.json`
+- **Completed Today (IST):** `2` upload workflow runs
+- **Queue Depth:** `11` Shorts left (next: `ww_lifestyle_creep_illusion`) | `3` Longs left (next: `ww_long_02_dark_psychology_of_marketing`) | `2` verified uploads in `published_registry.json`
 
 ## Alarms & Warnings
 - No workflow failures or critical alarms detected.
 
 ## Recent Workflow Runs
-- `Daily Progress Report & Failure Alarm` — status=`in_progress`, conclusion=`None`, at=`2026-12-18T13:54:17Z`
-- `Daily YouTube Shorts Cloud Automation` — status=`in_progress`, conclusion=`None`, at=`2026-12-18T13:54:14Z`
+- `Alternate-Day Behavioral Finance Long Video Automation` — status=`completed`, conclusion=`success`, at=`2026-12-18T14:03:11Z`
+- `Daily Progress Report & Failure Alarm` — status=`completed`, conclusion=`success`, at=`2026-12-18T13:54:17Z`
+- `Daily YouTube Shorts Cloud Automation` — status=`completed`, conclusion=`success`, at=`2026-12-18T13:54:14Z`
 
 ## Latest Public YouTube Feed Entries
-- `mhYBNseMLUo` — Some women don’t need revenge  They just remember the pattern  🖤 #shorts#health#shortsfeed (2026-12-18T03:30:35+00:00)
-- `VIBimIEQ3bo` — Know your limits before life forces you to learn them  #PsychologyFacts #shorts#health#shortsfeed (2026-12-17T03:30:14+00:00)
-- `jaxrlH1ne7M` — Sometimes what looks like overthinking is a mind that's trying its harde#shorts#health#shortsfeed (2026-12-16T03:30:22+00:00)
-- `1axI5lOPG8w` — Sometimes the smallest attention keeps you waiting the longest  ❤️#shorts#health#shortsfeed (2026-12-15T03:30:10+00:00)
-- `Vp9W2rmXn1w` — Some friendships don’t need constant talking  The real ones just stay  ❤#shorts#health#shortsfeed (2026-12-14T03:30:21+00:00)
+- `xv8_HOQ3wYE` — Why Smart People Stay Broke: 5 Psychological Traps Explained (2026-12-18T14:11:22+00:00)
+- `FSFkFB1cBx8` — Why Your Brain Keeps Paying for Mistakes You Already Made (2026-12-18T13:58:15+00:00)
+- `lAVsS72mR8c` — Sometimes, your body stays in survival mode even when life finally feels#shorts#health#shortsfeed (2026-12-04T03:30:29+00:00)

@@ -371,6 +371,9 @@ _VOICE_FALLBACKS = {
         "en-US-BrianMultilingualNeural",
         "en-US-GuyNeural",
     ],
+    "hi-IN-MadhurNeural": [
+        "hi-IN-SwaraNeural",
+    ],
 }
 
 
