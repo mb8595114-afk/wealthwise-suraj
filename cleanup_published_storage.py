@@ -9,7 +9,28 @@ import urllib.request
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 REGISTRY_PATH = os.path.join(ROOT, "published_registry.json")
-DEFAULT_REPO = os.environ.get("GITHUB_REPOSITORY", "slnsurajkrsuman-maker/wealthwise-suraj")
+DEFAULT_REPO = os.environ.get("GITHUB_REPOSITORY", "mb8595114-afk/wealthwise-suraj")
+
+
+def resolve_repo_token(repo: str, explicit_token: str | None) -> str | None:
+    """Resolve explicit token or per-owner gh keyring token so multi-account repos never collide."""
+    if explicit_token:
+        return explicit_token
+    if "/" in repo:
+        owner = repo.split("/", 1)[0].strip()
+        if owner:
+            try:
+                tok = subprocess.check_output(
+                    ["gh", "auth", "token", "--user", owner],
+                    text=True,
+                    stderr=subprocess.DEVNULL,
+                    timeout=10,
+                ).strip()
+                if tok:
+                    return tok
+            except Exception:
+                pass
+    return None
 TARGET_PARENTS = ("ready-to-upload", "ready-to-upload-long")
 VIDEO_ARTIFACT_PREFIXES = ("youtube-short-", "youtube-long-")
 
@@ -115,7 +136,7 @@ def _gh_api(url: str, token: str, method: str = "GET"):
 
 
 def cleanup_cloud_artifacts(repo: str, max_age_hours: float = 3.0, dry_run: bool = False) -> dict:
-    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or ""
+    token = resolve_repo_token(repo, os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")) or ""
     now = datetime.datetime.now(datetime.timezone.utc)
     deleted, skipped, reclaimed_bytes = [], [], 0
     if token:

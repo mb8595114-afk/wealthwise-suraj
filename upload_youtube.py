@@ -21,7 +21,7 @@ def record_token_meta(
     meta_path: str = TOKEN_META_PATH,
     secret_prefix: str = "",
     token_file: str = "yt_token.json",
-    repo: str = "slnsurajkrsuman-maker/wealthwise-suraj",
+    repo: str = "mb8595114-afk/wealthwise-suraj",
 ):
     payload = {
         "channel_handle": TARGET_HANDLE,

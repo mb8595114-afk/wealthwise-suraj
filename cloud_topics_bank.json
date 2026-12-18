@@ -18,21 +18,60 @@
     "twist_main": "NEVER FUND A BAD PAST",
     "cta_kicker": "EVER HELD ON TOO LONG?",
     "cta_main": "Subscribe to @WealthWise_Suraj",
-    "p1_imgs": ["ww_brain_finance.jpg", "ww_impulse_desk.jpg", "ww_hourglass_wealth.jpg"],
-    "p2_imgs": ["ww_impulse_desk.jpg", "ww_golden_stairs.jpg"],
-    "danger_words": ["trap", "wasting", "losing"],
-    "clue_words": ["sunk", "cost", "future", "money"],
-    "cta_words": ["comment", "subscribe", "wealthwise"],
-    "yt_tags": ["money psychology", "sunk cost fallacy", "behavioral finance", "mindset", "wealthwise", "shorts"],
+    "p1_imgs": [
+      "ww_brain_finance.jpg",
+      "ww_impulse_desk.jpg",
+      "ww_hourglass_wealth.jpg"
+    ],
+    "p2_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "danger_words": [
+      "trap",
+      "wasting",
+      "losing"
+    ],
+    "clue_words": [
+      "sunk",
+      "cost",
+      "future",
+      "money"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wealthwise"
+    ],
+    "yt_tags": [
+      "money psychology",
+      "sunk cost fallacy",
+      "behavioral finance",
+      "mindset",
+      "wealthwise",
+      "shorts"
+    ],
     "yt_title": "Why Your Brain Keeps Paying for Mistakes You Already Made",
     "yt_description": "The sunk cost fallacy tricks smart people into throwing good money and time after bad decisions.\n\n#wealthwise #moneypsychology #behavioral #mindset #shorts",
     "beats": {
-      "hook": { "text": "Have you ever kept paying for something broken just because you already spent money on it?" },
-      "setup": { "text": "Psychologists call this the sunk cost trap — and it quietly drains years of wealth." },
-      "escalate": { "text": "Your brain hates admitting a loss, so it keeps feeding a bad subscription, car, or habit." },
-      "panic": { "text": "Every extra dollar you spend today only makes yesterday's mistake more expensive." },
-      "twist": { "text": "Judge every choice strictly by its future value, never by what you already spent." },
-      "cta": { "text": "What was the hardest thing you finally walked away from? Comment below and follow Wealth Wise." }
+      "hook": {
+        "text": "Have you ever kept paying for something broken just because you already spent money on it?"
+      },
+      "setup": {
+        "text": "Psychologists call this the sunk cost trap — and it quietly drains years of wealth."
+      },
+      "escalate": {
+        "text": "Your brain hates admitting a loss, so it keeps feeding a bad subscription, car, or habit."
+      },
+      "panic": {
+        "text": "Every extra dollar you spend today only makes yesterday's mistake more expensive."
+      },
+      "twist": {
+        "text": "Judge every choice strictly by its future value, never by what you already spent."
+      },
+      "cta": {
+        "text": "What was the hardest thing you finally walked away from? Comment below and follow Wealth Wise."
+      }
     }
   },
   {
@@ -54,21 +93,60 @@
     "twist_main": "SAVE HALF OF EVERY RAISE",
     "cta_kicker": "AAPKA RAISE KAHAN GAYA?",
     "cta_main": "Subscribe to @WealthWise_Suraj",
-    "p1_imgs": ["ww_impulse_desk.jpg", "ww_brain_finance.jpg", "ww_hourglass_wealth.jpg"],
-    "p2_imgs": ["ww_impulse_desk.jpg", "ww_golden_stairs.jpg"],
-    "danger_words": ["गायब", "तनाव", "खर्च"],
-    "clue_words": ["सैलरी", "बचत", "दिमाग", "नियम"],
-    "cta_words": ["कमेंट", "सब्सक्राइब", "वेल्थ"],
-    "yt_tags": ["paise ki psychology", "lifestyle inflation", "hindi finance", "money mindset", "wealthwise", "shorts"],
+    "p1_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_brain_finance.jpg",
+      "ww_hourglass_wealth.jpg"
+    ],
+    "p2_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "danger_words": [
+      "गायब",
+      "तनाव",
+      "खर्च"
+    ],
+    "clue_words": [
+      "सैलरी",
+      "बचत",
+      "दिमाग",
+      "नियम"
+    ],
+    "cta_words": [
+      "कमेंट",
+      "सब्सक्राइब",
+      "वेल्थ"
+    ],
+    "yt_tags": [
+      "paise ki psychology",
+      "lifestyle inflation",
+      "hindi finance",
+      "money mindset",
+      "wealthwise",
+      "shorts"
+    ],
     "yt_title": "Salary Double Hone Ke Baad Bhi Paise Kyun Nahi Bachte?",
     "yt_description": "सैलरी बढ़ने के बाद भी महीने के आखिर में पैसे क्यों खत्म हो जाते हैं? जानिए Hedonic Adaptation का मनोविज्ञान।\n\nकेवल शिक्षा और जानकारी के लिए — यह वित्तीय सलाह नहीं है।\n\n#wealthwise #hindifinance #moneypsychology #mindset #shorts",
     "beats": {
-      "hook": { "text": "क्या आपने सोचा है कि पांच साल पहले से डबल सैलरी होने के बाद भी महीने के आखिर में पैसे क्यों नहीं बचते?" },
-      "setup": { "text": "हमारा दिमाग नई सुख-सुविधाओं को तीस दिन में सामान्य मान लेता है, जिसे हेडोनिक अडैप्टेशन कहते हैं।" },
-      "escalate": { "text": "बड़ा घर, नया फोन और बाहर का खाना कुछ ही हफ्तों में खास लगना बंद हो जाता है।" },
-      "panic": { "text": "लेकिन उनके मासिक बिल और ईएमआई आपको हमेशा के लिए ऊंची सैलरी के दबाव में बांध देते हैं।" },
-      "twist": { "text": "हर सैलरी बढ़ने पर उसका आधा हिस्सा पहले ही ऑटो-सेव कर दें, खर्च बढ़ने से पहले।" },
-      "cta": { "text": "पिछली बार आपकी बढ़ी हुई सैलरी किस खर्च में गई? कमेंट में बताएं और वेल्थ वाइज सब्सक्राइब करें।" }
+      "hook": {
+        "text": "क्या आपने सोचा है कि पांच साल पहले से डबल सैलरी होने के बाद भी महीने के आखिर में पैसे क्यों नहीं बचते?"
+      },
+      "setup": {
+        "text": "हमारा दिमाग नई सुख-सुविधाओं को तीस दिन में सामान्य मान लेता है, जिसे हेडोनिक अडैप्टेशन कहते हैं।"
+      },
+      "escalate": {
+        "text": "बड़ा घर, नया फोन और बाहर का खाना कुछ ही हफ्तों में खास लगना बंद हो जाता है।"
+      },
+      "panic": {
+        "text": "लेकिन उनके मासिक बिल और ईएमआई आपको हमेशा के लिए ऊंची सैलरी के दबाव में बांध देते हैं।"
+      },
+      "twist": {
+        "text": "हर सैलरी बढ़ने पर उसका आधा हिस्सा पहले ही ऑटो-सेव कर दें, खर्च बढ़ने से पहले।"
+      },
+      "cta": {
+        "text": "पिछली बार आपकी बढ़ी हुई सैलरी किस खर्च में गई? कमेंट में बताएं और वेल्थ वाइज सब्सक्राइब करें।"
+      }
     }
   },
   {
@@ -90,21 +168,60 @@
     "twist_main": "WAIT 3 DAYS BEFORE BUYING",
     "cta_kicker": "KYA YE RULE KAAM AAYEGA?",
     "cta_main": "Subscribe to @WealthWise_Suraj",
-    "p1_imgs": ["ww_impulse_desk.jpg", "ww_brain_finance.jpg", "ww_hourglass_wealth.jpg"],
-    "p2_imgs": ["ww_impulse_desk.jpg", "ww_golden_stairs.jpg"],
-    "danger_words": ["नशा", "पछतावा", "जाल"],
-    "clue_words": ["डोपामिन", "72", "घंटे", "दिमाग"],
-    "cta_words": ["कमेंट", "सब्सक्राइब", "वेल्थ"],
-    "yt_tags": ["impulse buying", "dopamine", "paise kaise bachaye", "hindi psychology", "wealthwise", "shorts"],
+    "p1_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_brain_finance.jpg",
+      "ww_hourglass_wealth.jpg"
+    ],
+    "p2_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "danger_words": [
+      "नशा",
+      "पछतावा",
+      "जाल"
+    ],
+    "clue_words": [
+      "डोपामिन",
+      "72",
+      "घंटे",
+      "दिमाग"
+    ],
+    "cta_words": [
+      "कमेंट",
+      "सब्सक्राइब",
+      "वेल्थ"
+    ],
+    "yt_tags": [
+      "impulse buying",
+      "dopamine",
+      "paise kaise bachaye",
+      "hindi psychology",
+      "wealthwise",
+      "shorts"
+    ],
     "yt_title": "Raat Ko Online Shopping Me Paise Kaise Udte Hain? (Brain Science)",
     "yt_description": "ऑनलाइन शॉपिंग करते वक्त आपका दिमाग असली चीज़ नहीं, बल्कि 5 सेकंड का डोपामिन किक खरीदता है। जानिए 72-घंटे का नियम।\n\n#wealthwise #hindishorts #moneypsychology #mindset #shorts",
     "beats": {
-      "hook": { "text": "जब आप रात को ऑनलाइन कार्ट में सामान डालते हैं, तो आप प्रोडक्ट नहीं बल्कि पांच सेकंड का डोपामिन खरीद रहे होते हैं।" },
-      "setup": { "text": "दिमाग की रिसर्च बताती है कि मिलने की उम्मीद में ज़्यादा खुशी होती है, चीज़ मिलने के बाद नहीं।" },
-      "escalate": { "text": "यही कारण है कि पार्सल आते ही उत्साह खत्म हो जाता है और दो दिन में वह बोरिंग लगता है।" },
-      "panic": { "text": "रात की थकान में एक क्लिक आपकी पूरी महीने की बचत को धीरे-धीरे खाली कर देता है।" },
-      "twist": { "text": "हर गैर-जरूरी खरीदारी से पहले 72 घंटे इंतजार करें — नब्बे प्रतिशत इच्छाएं खुद खत्म हो जाएंगी।" },
-      "cta": { "text": "क्या 72 घंटे का नियम आपके पैसे बचा सकता है? कमेंट में हां या ना लिखें और वेल्थ वाइज फॉलो करें।" }
+      "hook": {
+        "text": "जब आप रात को ऑनलाइन कार्ट में सामान डालते हैं, तो आप प्रोडक्ट नहीं बल्कि पांच सेकंड का डोपामिन खरीद रहे होते हैं।"
+      },
+      "setup": {
+        "text": "दिमाग की रिसर्च बताती है कि मिलने की उम्मीद में ज़्यादा खुशी होती है, चीज़ मिलने के बाद नहीं।"
+      },
+      "escalate": {
+        "text": "यही कारण है कि पार्सल आते ही उत्साह खत्म हो जाता है और दो दिन में वह बोरिंग लगता है।"
+      },
+      "panic": {
+        "text": "रात की थकान में एक क्लिक आपकी पूरी महीने की बचत को धीरे-धीरे खाली कर देता है।"
+      },
+      "twist": {
+        "text": "हर गैर-जरूरी खरीदारी से पहले 72 घंटे इंतजार करें — नब्बे प्रतिशत इच्छाएं खुद खत्म हो जाएंगी।"
+      },
+      "cta": {
+        "text": "क्या 72 घंटे का नियम आपके पैसे बचा सकता है? कमेंट में हां या ना लिखें और वेल्थ वाइज फॉलो करें।"
+      }
     }
   },
   {
@@ -126,21 +243,59 @@
     "twist_main": "PROTECT YOUR FUTURE SELF",
     "cta_kicker": "5 SAAL AAGE SOCHTE HO?",
     "cta_main": "Subscribe to @WealthWise_Suraj",
-    "p1_imgs": ["ww_brain_finance.jpg", "ww_hourglass_wealth.jpg", "ww_impulse_desk.jpg"],
-    "p2_imgs": ["ww_hourglass_wealth.jpg", "ww_golden_stairs.jpg"],
-    "danger_words": ["अजनबी", "नुकसान", "कल"],
-    "clue_words": ["भविष्य", "दिमाग", "ऑटोमेट", "आदत"],
-    "cta_words": ["कमेंट", "सब्सक्राइब", "वेल्थ"],
-    "yt_tags": ["present bias", "psychology facts hindi", "money mindset", "wealthwise", "shorts"],
+    "p1_imgs": [
+      "ww_brain_finance.jpg",
+      "ww_hourglass_wealth.jpg",
+      "ww_impulse_desk.jpg"
+    ],
+    "p2_imgs": [
+      "ww_hourglass_wealth.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "danger_words": [
+      "अजनबी",
+      "नुकसान",
+      "कल"
+    ],
+    "clue_words": [
+      "भविष्य",
+      "दिमाग",
+      "ऑटोमेट",
+      "आदत"
+    ],
+    "cta_words": [
+      "कमेंट",
+      "सब्सक्राइब",
+      "वेल्थ"
+    ],
+    "yt_tags": [
+      "present bias",
+      "psychology facts hindi",
+      "money mindset",
+      "wealthwise",
+      "shorts"
+    ],
     "yt_title": "Aapka Dimag Aapke Future Self Ko Ajnabi Kyun Samajhta Hai?",
     "yt_description": "ब्रेन स्कैन में साबित हुआ है कि हमारा दिमाग आने वाले 10 साल बाद के खुद को एक अजनबी की तरह देखता है।\n\n#wealthwise #psychologyhindi #money #mindset #shorts",
     "beats": {
-      "hook": { "text": "ब्रेन स्कैन में एक चौंकाने वाली बात सामने आई: आपका दिमाग भविष्य के आपको एक अजनबी समझता है।" },
-      "setup": { "text": "जब लोग दस साल बाद के खुद की कल्पना करते हैं, तो दिमाग के अपनेपन वाले हिस्से शांत पड़ जाते हैं।" },
-      "escalate": { "text": "इसीलिए आज का आराम छोड़कर कल के लिए पैसे बचाना इंसान को मुश्किल लगता है।" },
-      "panic": { "text": "यह प्रेजेंट बायस हमें इमरजेंसी फंड और निवेश को लगातार टालने पर मजबूर करता है।" },
-      "twist": { "text": "इच्छाशक्ति पर भरोसा छोड़ें — सैलरी आते ही बचत को ऑटोमैटिक ट्रांसफर पर लगा दें।" },
-      "cta": { "text": "ऐसा कौन सा फैसला है जिसके लिए भविष्य में आप खुद को धन्यवाद देंगे? कमेंट करें और सब्सक्राइब करें।" }
+      "hook": {
+        "text": "ब्रेन स्कैन में एक चौंकाने वाली बात सामने आई: आपका दिमाग भविष्य के आपको एक अजनबी समझता है।"
+      },
+      "setup": {
+        "text": "जब लोग दस साल बाद के खुद की कल्पना करते हैं, तो दिमाग के अपनेपन वाले हिस्से शांत पड़ जाते हैं।"
+      },
+      "escalate": {
+        "text": "इसीलिए आज का आराम छोड़कर कल के लिए पैसे बचाना इंसान को मुश्किल लगता है।"
+      },
+      "panic": {
+        "text": "यह प्रेजेंट बायस हमें इमरजेंसी फंड और निवेश को लगातार टालने पर मजबूर करता है।"
+      },
+      "twist": {
+        "text": "इच्छाशक्ति पर भरोसा छोड़ें — सैलरी आते ही बचत को ऑटोमैटिक ट्रांसफर पर लगा दें।"
+      },
+      "cta": {
+        "text": "ऐसा कौन सा फैसला है जिसके लिए भविष्य में आप खुद को धन्यवाद देंगे? कमेंट करें और सब्सक्राइब करें।"
+      }
     }
   },
   {
@@ -162,21 +317,59 @@
     "twist_main": "OWN TIME, NOT LOGOS",
     "cta_kicker": "TIME FREEDOM YA LUXURY?",
     "cta_main": "Subscribe to @WealthWise_Suraj",
-    "p1_imgs": ["ww_impulse_desk.jpg", "ww_golden_stairs.jpg", "ww_brain_finance.jpg"],
-    "p2_imgs": ["ww_impulse_desk.jpg", "ww_golden_stairs.jpg"],
-    "danger_words": ["दिखावा", "कर्ज", "भ्रम"],
-    "clue_words": ["दौलत", "आजादी", "समय", "शांति"],
-    "cta_words": ["कमेंट", "सब्सक्राइब", "वेल्थ"],
-    "yt_tags": ["wealth mindset hindi", "status trap", "paise ki samajh", "wealthwise", "shorts"],
+    "p1_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg",
+      "ww_brain_finance.jpg"
+    ],
+    "p2_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "danger_words": [
+      "दिखावा",
+      "कर्ज",
+      "भ्रम"
+    ],
+    "clue_words": [
+      "दौलत",
+      "आजादी",
+      "समय",
+      "शांति"
+    ],
+    "cta_words": [
+      "कमेंट",
+      "सब्सक्राइब",
+      "वेल्थ"
+    ],
+    "yt_tags": [
+      "wealth mindset hindi",
+      "status trap",
+      "paise ki samajh",
+      "wealthwise",
+      "shorts"
+    ],
     "yt_title": "Ameer Dikhne Ka Shauk Insan Ko Garib Kaise Banata Hai?",
     "yt_description": "लोगों को इम्प्रेस करने के लिए महंगा खर्च करना असली दौलत नहीं है। असली दौलत वह शांति और समय है जो किसी को दिखती नहीं।\n\n#wealthwise #hindifinance #mindset #shorts",
     "beats": {
-      "hook": { "text": "सड़क पर सबसे महंगी गाड़ी चलाने वाला इंसान अक्सर मानसिक शांति से सबसे दूर होता है।" },
-      "setup": { "text": "अमीर दिखने के लिए खर्च किया गया हर रुपया असल में अमीर बनने से दूर ले जाता है।" },
-      "escalate": { "text": "असली दौलत अदृश्य होती है — बिना कर्ज का जीवन, बैंक में सुरक्षा और अपने समय पर नियंत्रण।" },
-      "panic": { "text": "सोशल मीडिया की तुलना आज आम कमाई पर एक अनदेखा टैक्स बन चुकी है।" },
-      "twist": { "text": "अनजान लोगों की तारीफ से ज्यादा अपनी शांत आजादी और समय को प्राथमिकता दें।" },
-      "cta": { "text": "आपके लिए समय की आजादी ज्यादा जरूरी है या दिखावे की लग्जरी? कमेंट करें और वेल्थ वाइज फॉलो करें।" }
+      "hook": {
+        "text": "सड़क पर सबसे महंगी गाड़ी चलाने वाला इंसान अक्सर मानसिक शांति से सबसे दूर होता है।"
+      },
+      "setup": {
+        "text": "अमीर दिखने के लिए खर्च किया गया हर रुपया असल में अमीर बनने से दूर ले जाता है।"
+      },
+      "escalate": {
+        "text": "असली दौलत अदृश्य होती है — बिना कर्ज का जीवन, बैंक में सुरक्षा और अपने समय पर नियंत्रण।"
+      },
+      "panic": {
+        "text": "सोशल मीडिया की तुलना आज आम कमाई पर एक अनदेखा टैक्स बन चुकी है।"
+      },
+      "twist": {
+        "text": "अनजान लोगों की तारीफ से ज्यादा अपनी शांत आजादी और समय को प्राथमिकता दें।"
+      },
+      "cta": {
+        "text": "आपके लिए समय की आजादी ज्यादा जरूरी है या दिखावे की लग्जरी? कमेंट करें और वेल्थ वाइज फॉलो करें।"
+      }
     }
   },
   {
@@ -198,21 +391,59 @@
     "twist_main": "WOULD YOU BUY AT FULL PRICE?",
     "cta_kicker": "SALE DEKH KAR KHAREEDA?",
     "cta_main": "Subscribe to @WealthWise_Suraj",
-    "p1_imgs": ["ww_brain_finance.jpg", "ww_impulse_desk.jpg", "ww_hourglass_wealth.jpg"],
-    "p2_imgs": ["ww_impulse_desk.jpg", "ww_golden_stairs.jpg"],
-    "danger_words": ["जाल", "खर्च", "जल्दबाजी"],
-    "clue_words": ["डिस्काउंट", "सेल", "दिमाग", "कीमत"],
-    "cta_words": ["कमेंट", "सब्सक्राइब", "वेल्थ"],
-    "yt_tags": ["discount trick", "anchoring bias hindi", "marketing psychology", "wealthwise", "shorts"],
+    "p1_imgs": [
+      "ww_brain_finance.jpg",
+      "ww_impulse_desk.jpg",
+      "ww_hourglass_wealth.jpg"
+    ],
+    "p2_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "danger_words": [
+      "जाल",
+      "खर्च",
+      "जल्दबाजी"
+    ],
+    "clue_words": [
+      "डिस्काउंट",
+      "सेल",
+      "दिमाग",
+      "कीमत"
+    ],
+    "cta_words": [
+      "कमेंट",
+      "सब्सक्राइब",
+      "वेल्थ"
+    ],
+    "yt_tags": [
+      "discount trick",
+      "anchoring bias hindi",
+      "marketing psychology",
+      "wealthwise",
+      "shorts"
+    ],
     "yt_title": "50% Off Ka Jaal: Companies Aapke Dimag Se Kaise Khelti Hain?",
     "yt_description": "कटी हुई पुरानी कीमत देखकर आपको लगता है कि आपने पैसे बचाए — जबकि असल में आपने बिना जरूरत पैसे खर्च किए।\n\n#wealthwise #marketingpsychology #hindishorts #shorts",
     "beats": {
-      "hook": { "text": "दो हजार रुपये काटकर नौ सौ निन्यानवे लिखा देखने का मतलब यह नहीं कि आपने एक हजार बचा लिए।" },
-      "setup": { "text": "मनोविज्ञान में इसे एंकरिंग बायस कहते हैं — पहला बड़ा नंबर आपके दिमाग का पैमाना सेट करता है।" },
-      "escalate": { "text": "अगर कल आपको उस चीज़ की जरूरत नहीं थी, तो आज नौ सौ निन्यानवे भी बेवजह खर्च हुए हैं।" },
-      "panic": { "text": "फ्लैश सेल के काउंटडाउन टाइमर दिमाग को सोचने का मौका दिए बिना पेमेंट करवा देते हैं।" },
-      "twist": { "text": "हर सेल में खुद से पूछें — क्या बिना डिस्काउंट टैग के भी मैं इसे पूरी कीमत पर खरीदता?" },
-      "cta": { "text": "क्या आपने कभी सिर्फ सेल देखकर कोई चीज़ खरीदी है? कमेंट में बताएं और वेल्थ वाइज सब्सक्राइब करें।" }
+      "hook": {
+        "text": "दो हजार रुपये काटकर नौ सौ निन्यानवे लिखा देखने का मतलब यह नहीं कि आपने एक हजार बचा लिए।"
+      },
+      "setup": {
+        "text": "मनोविज्ञान में इसे एंकरिंग बायस कहते हैं — पहला बड़ा नंबर आपके दिमाग का पैमाना सेट करता है।"
+      },
+      "escalate": {
+        "text": "अगर कल आपको उस चीज़ की जरूरत नहीं थी, तो आज नौ सौ निन्यानवे भी बेवजह खर्च हुए हैं।"
+      },
+      "panic": {
+        "text": "फ्लैश सेल के काउंटडाउन टाइमर दिमाग को सोचने का मौका दिए बिना पेमेंट करवा देते हैं।"
+      },
+      "twist": {
+        "text": "हर सेल में खुद से पूछें — क्या बिना डिस्काउंट टैग के भी मैं इसे पूरी कीमत पर खरीदता?"
+      },
+      "cta": {
+        "text": "क्या आपने कभी सिर्फ सेल देखकर कोई चीज़ खरीदी है? कमेंट में बताएं और वेल्थ वाइज सब्सक्राइब करें।"
+      }
     }
   },
   {
@@ -234,21 +465,59 @@
     "twist_main": "CHECK WEEKLY SPEND TOTAL",
     "cta_kicker": "CASH YA UPI SE ZYADA KHARCH?",
     "cta_main": "Subscribe to @WealthWise_Suraj",
-    "p1_imgs": ["ww_impulse_desk.jpg", "ww_brain_finance.jpg", "ww_hourglass_wealth.jpg"],
-    "p2_imgs": ["ww_impulse_desk.jpg", "ww_golden_stairs.jpg"],
-    "danger_words": ["गायब", "आसान", "बिल"],
-    "clue_words": ["कैश", "यूपीआई", "खर्च", "रविवार"],
-    "cta_words": ["कमेंट", "सब्सक्राइब", "वेल्थ"],
-    "yt_tags": ["upi spending", "cash vs digital", "money psychology hindi", "wealthwise", "shorts"],
+    "p1_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_brain_finance.jpg",
+      "ww_hourglass_wealth.jpg"
+    ],
+    "p2_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "danger_words": [
+      "गायब",
+      "आसान",
+      "बिल"
+    ],
+    "clue_words": [
+      "कैश",
+      "यूपीआई",
+      "खर्च",
+      "रविवार"
+    ],
+    "cta_words": [
+      "कमेंट",
+      "सब्सक्राइब",
+      "वेल्थ"
+    ],
+    "yt_tags": [
+      "upi spending",
+      "cash vs digital",
+      "money psychology hindi",
+      "wealthwise",
+      "shorts"
+    ],
     "yt_title": "Phone Se Scan Karke Paise Dene Me Zada Kharch Kyun Hota Hai?",
     "yt_description": "जेब से कैश निकालते वक्त दिमाग में हल्का सा ब्रेक लगता है — लेकिन एक स्कैन या टैप उस ब्रेक को पूरी तरह खत्म कर देता है।\n\n#wealthwise #hindifinance #spendinghabits #shorts",
     "beats": {
-      "hook": { "text": "जेब से पांच सौ का नोट निकालते वक्त थोड़ा रुकने का मन करता है, पर फोन स्कैन में पता ही नहीं चलता।" },
-      "setup": { "text": "मनोविज्ञान इसे पेन ऑफ पेइंग कहता है — डिजिटल पेमेंट इस प्राकृतिक ब्रेक को मिटा देता है।" },
-      "escalate": { "text": "जब खर्च करना बेहद आसान हो जाता है, तो छोटे-छोटे रोज़ के खर्चे महीने में बड़ा बोझ बनते हैं।" },
-      "panic": { "text": "इसी वजह से महीने के अंत में बैंक स्टेटमेंट देखकर हर इंसान हैरान रह जाता है।" },
-      "twist": { "text": "इंस्टेंट खर्च अलर्ट ऑन रखें और हर रविवार रात को अपना साप्ताहिक कुल खर्च जरूर देखें।" },
-      "cta": { "text": "क्या कैश के मुकाबले डिजिटल पेमेंट में आपका खर्च बढ़ जाता है? कमेंट में बताएं और फॉलो करें।" }
+      "hook": {
+        "text": "जेब से पांच सौ का नोट निकालते वक्त थोड़ा रुकने का मन करता है, पर फोन स्कैन में पता ही नहीं चलता।"
+      },
+      "setup": {
+        "text": "मनोविज्ञान इसे पेन ऑफ पेइंग कहता है — डिजिटल पेमेंट इस प्राकृतिक ब्रेक को मिटा देता है।"
+      },
+      "escalate": {
+        "text": "जब खर्च करना बेहद आसान हो जाता है, तो छोटे-छोटे रोज़ के खर्चे महीने में बड़ा बोझ बनते हैं।"
+      },
+      "panic": {
+        "text": "इसी वजह से महीने के अंत में बैंक स्टेटमेंट देखकर हर इंसान हैरान रह जाता है।"
+      },
+      "twist": {
+        "text": "इंस्टेंट खर्च अलर्ट ऑन रखें और हर रविवार रात को अपना साप्ताहिक कुल खर्च जरूर देखें।"
+      },
+      "cta": {
+        "text": "क्या कैश के मुकाबले डिजिटल पेमेंट में आपका खर्च बढ़ जाता है? कमेंट में बताएं और फॉलो करें।"
+      }
     }
   },
   {
@@ -270,21 +539,59 @@
     "twist_main": "REMOVE SAVED CARDS AT NIGHT",
     "cta_kicker": "KIS TIME ZYADA KHARCH HOTA HAI?",
     "cta_main": "Subscribe to @WealthWise_Suraj",
-    "p1_imgs": ["ww_hourglass_wealth.jpg", "ww_impulse_desk.jpg", "ww_brain_finance.jpg"],
-    "p2_imgs": ["ww_impulse_desk.jpg", "ww_golden_stairs.jpg"],
-    "danger_words": ["थकान", "कमज़ोर", "नुकसान"],
-    "clue_words": ["निर्णय", "रात", "सिस्टम", "कार्ड"],
-    "cta_words": ["कमेंट", "सब्सक्राइब", "वेल्थ"],
-    "yt_tags": ["decision fatigue hindi", "night spending", "mindset", "wealthwise", "shorts"],
+    "p1_imgs": [
+      "ww_hourglass_wealth.jpg",
+      "ww_impulse_desk.jpg",
+      "ww_brain_finance.jpg"
+    ],
+    "p2_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "danger_words": [
+      "थकान",
+      "कमज़ोर",
+      "नुकसान"
+    ],
+    "clue_words": [
+      "निर्णय",
+      "रात",
+      "सिस्टम",
+      "कार्ड"
+    ],
+    "cta_words": [
+      "कमेंट",
+      "सब्सक्राइब",
+      "वेल्थ"
+    ],
+    "yt_tags": [
+      "decision fatigue hindi",
+      "night spending",
+      "mindset",
+      "wealthwise",
+      "shorts"
+    ],
     "yt_title": "Raat 8 Baje Ke Baad Hi Galat Kharch Kyun Hote Hain?",
     "yt_description": "दिन भर के सैकड़ों फैसलों के बाद शाम को दिमाग थक जाता है — यही डिसीजन फटीग लेट-नाइट ऑर्डर और शॉपिंग कराता है।\n\n#wealthwise #decisionfatigue #hindi #shorts",
     "beats": {
-      "hook": { "text": "ध्यान दिया है कि लगभग हर बेकार खर्च रात को आठ बजे के बाद ही क्यों होता है?" },
-      "setup": { "text": "दिन भर काम और जीवन के सैकड़ों फैसले लेने के बाद दिमाग डिसीजन फटीग में चला जाता है।" },
-      "escalate": { "text": "थका हुआ दिमाग हमेशा आसान शॉर्टकट चुनता है — महंगा फूड ऑर्डर या देर रात की ऑनलाइन शॉपिंग।" },
-      "panic": { "text": "खुद को कमज़ोर समझने की बजाय असली वजह समझें — आपका दिमाग उस वक्त थका हुआ है।" },
-      "twist": { "text": "अच्छी बचत सुबह ही ऑटोमेट करें और शॉपिंग ऐप्स से सेव किए हुए कार्ड हटा दें।" },
-      "cta": { "text": "आप दिन के किस समय सबसे ज्यादा बेवजह खर्च करते हैं? कमेंट करें और वेल्थ वाइज सब्सक्राइब करें।" }
+      "hook": {
+        "text": "ध्यान दिया है कि लगभग हर बेकार खर्च रात को आठ बजे के बाद ही क्यों होता है?"
+      },
+      "setup": {
+        "text": "दिन भर काम और जीवन के सैकड़ों फैसले लेने के बाद दिमाग डिसीजन फटीग में चला जाता है।"
+      },
+      "escalate": {
+        "text": "थका हुआ दिमाग हमेशा आसान शॉर्टकट चुनता है — महंगा फूड ऑर्डर या देर रात की ऑनलाइन शॉपिंग।"
+      },
+      "panic": {
+        "text": "खुद को कमज़ोर समझने की बजाय असली वजह समझें — आपका दिमाग उस वक्त थका हुआ है।"
+      },
+      "twist": {
+        "text": "अच्छी बचत सुबह ही ऑटोमेट करें और शॉपिंग ऐप्स से सेव किए हुए कार्ड हटा दें।"
+      },
+      "cta": {
+        "text": "आप दिन के किस समय सबसे ज्यादा बेवजह खर्च करते हैं? कमेंट करें और वेल्थ वाइज सब्सक्राइब करें।"
+      }
     }
   },
   {
@@ -306,21 +613,59 @@
     "twist_main": "KEEP 90% FOR YOUR GOALS",
     "cta_kicker": "BONUS KAISE USE KARTE HO?",
     "cta_main": "Subscribe to @WealthWise_Suraj",
-    "p1_imgs": ["ww_brain_finance.jpg", "ww_golden_stairs.jpg", "ww_impulse_desk.jpg"],
-    "p2_imgs": ["ww_impulse_desk.jpg", "ww_golden_stairs.jpg"],
-    "danger_words": ["बर्बाद", "लापरवाही", "जाल"],
-    "clue_words": ["बोनस", "सैलरी", "नियम", "बराबर"],
-    "cta_words": ["कमेंट", "सब्सक्राइब", "वेल्थ"],
-    "yt_tags": ["mental accounting", "bonus money", "hindi finance", "wealthwise", "shorts"],
+    "p1_imgs": [
+      "ww_brain_finance.jpg",
+      "ww_golden_stairs.jpg",
+      "ww_impulse_desk.jpg"
+    ],
+    "p2_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "danger_words": [
+      "बर्बाद",
+      "लापरवाही",
+      "जाल"
+    ],
+    "clue_words": [
+      "बोनस",
+      "सैलरी",
+      "नियम",
+      "बराबर"
+    ],
+    "cta_words": [
+      "कमेंट",
+      "सब्सक्राइब",
+      "वेल्थ"
+    ],
+    "yt_tags": [
+      "mental accounting",
+      "bonus money",
+      "hindi finance",
+      "wealthwise",
+      "shorts"
+    ],
     "yt_title": "Salary Se Zada Tezi Se Bonus Aur Cashback Kyun Ud Jata Hai?",
     "yt_description": "मेंटल अकाउंटिंग की वजह से हम बोनस और रिफंड को फ्री का पैसा मानकर जल्दी खर्च कर देते हैं, जबकि हर रुपये की कीमत एक जैसी है।\n\n#wealthwise #mentalaccounting #hindishorts #shorts",
     "beats": {
-      "hook": { "text": "इंसान सैलरी का एक-एक रुपया बचाता है, लेकिन बोनस या टैक्स रिफंड दो दिन में क्यों उड़ा देता है?" },
-      "setup": { "text": "मनोवैज्ञानिक इसे मेंटल अकाउंटिंग कहते हैं — दिमाग पैसे के स्रोत के हिसाब से अलग लेबल लगा देता है।" },
-      "escalate": { "text": "सैलरी मेहनत की लगती है, जबकि बोनस या गिफ्ट अचानक मिले हुए मुफ्त पैसे जैसा महसूस होता है।" },
-      "panic": { "text": "हकीकत में बोनस के दस हजार रुपये भी वही कर्ज उतारते हैं जो आपकी सैलरी उतार सकती है।" },
-      "twist": { "text": "किसी भी बोनस का दस प्रतिशत जश्न में खर्च करें और बाकी नब्बे प्रतिशत सीधे लक्ष्य में जोड़ दें।" },
-      "cta": { "text": "आप अचानक मिले बोनस का इस्तेमाल कैसे करते हैं? कमेंट में लिखें और वेल्थ वाइज फॉलो करें।" }
+      "hook": {
+        "text": "इंसान सैलरी का एक-एक रुपया बचाता है, लेकिन बोनस या टैक्स रिफंड दो दिन में क्यों उड़ा देता है?"
+      },
+      "setup": {
+        "text": "मनोवैज्ञानिक इसे मेंटल अकाउंटिंग कहते हैं — दिमाग पैसे के स्रोत के हिसाब से अलग लेबल लगा देता है।"
+      },
+      "escalate": {
+        "text": "सैलरी मेहनत की लगती है, जबकि बोनस या गिफ्ट अचानक मिले हुए मुफ्त पैसे जैसा महसूस होता है।"
+      },
+      "panic": {
+        "text": "हकीकत में बोनस के दस हजार रुपये भी वही कर्ज उतारते हैं जो आपकी सैलरी उतार सकती है।"
+      },
+      "twist": {
+        "text": "किसी भी बोनस का दस प्रतिशत जश्न में खर्च करें और बाकी नब्बे प्रतिशत सीधे लक्ष्य में जोड़ दें।"
+      },
+      "cta": {
+        "text": "आप अचानक मिले बोनस का इस्तेमाल कैसे करते हैं? कमेंट में लिखें और वेल्थ वाइज फॉलो करें।"
+      }
     }
   },
   {
@@ -342,21 +687,59 @@
     "twist_main": "SMALL BUFFER BUYS CLARITY",
     "cta_kicker": "PEHLA STEP KYA HAI?",
     "cta_main": "Subscribe to @WealthWise_Suraj",
-    "p1_imgs": ["ww_hourglass_wealth.jpg", "ww_brain_finance.jpg", "ww_golden_stairs.jpg"],
-    "p2_imgs": ["ww_impulse_desk.jpg", "ww_golden_stairs.jpg"],
-    "danger_words": ["तनाव", "दबाव", "कमी"],
-    "clue_words": ["बफर", "शांति", "स्पष्टता", "भविष्य"],
-    "cta_words": ["कमेंट", "सब्सक्राइब", "वेल्थ"],
-    "yt_tags": ["scarcity mindset", "money stress hindi", "psychology", "wealthwise", "shorts"],
+    "p1_imgs": [
+      "ww_hourglass_wealth.jpg",
+      "ww_brain_finance.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "p2_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "danger_words": [
+      "तनाव",
+      "दबाव",
+      "कमी"
+    ],
+    "clue_words": [
+      "बफर",
+      "शांति",
+      "स्पष्टता",
+      "भविष्य"
+    ],
+    "cta_words": [
+      "कमेंट",
+      "सब्सक्राइब",
+      "वेल्थ"
+    ],
+    "yt_tags": [
+      "scarcity mindset",
+      "money stress hindi",
+      "psychology",
+      "wealthwise",
+      "shorts"
+    ],
     "yt_title": "Paise Ki Tension Dimag Ki Sochne Ki Shakti Kaise Kam Karti Hai?",
     "yt_description": "पैसे की कमी का तनाव दिमाग को केवल आज के संकट में फंसा देता है। एक छोटा इमरजेंसी बफर भी मानसिक शांति लौटाता है।\n\n#wealthwise #scarcitymindset #hindi #shorts",
     "beats": {
-      "hook": { "text": "पैसे का तनाव सिर्फ नींद खराब नहीं करता — यह आपके दिमाग की सोचने की क्षमता को भी सिकोड़ देता है।" },
-      "setup": { "text": "जब बिल सिर पर हों, तो दिमाग अगले साल की बजाय सिर्फ इस शुक्रवार को बचाने में लग जाता है।" },
-      "escalate": { "text": "इस दबाव में इंसान लेट फीस, महंगे शॉर्ट-टर्म लोन और गलत फैसलों में फंसता चला जाता है।" },
-      "panic": { "text": "लोग इसे खराब प्लानिंग कहते हैं, जबकि यह शून्य सेफ्टी मार्जिन से पैदा हुआ मानसिक बोझ है।" },
-      "twist": { "text": "सबसे पहले एक छोटा इमरजेंसी बफर बनाएं ताकि छोटी मुसीबतें आपका फोकस न छीन पाएं।" },
-      "cta": { "text": "कौन सी एक आदत आपको सबसे ज्यादा मानसिक शांति देती है? कमेंट करें और वेल्थ वाइज फॉलो करें।" }
+      "hook": {
+        "text": "पैसे का तनाव सिर्फ नींद खराब नहीं करता — यह आपके दिमाग की सोचने की क्षमता को भी सिकोड़ देता है।"
+      },
+      "setup": {
+        "text": "जब बिल सिर पर हों, तो दिमाग अगले साल की बजाय सिर्फ इस शुक्रवार को बचाने में लग जाता है।"
+      },
+      "escalate": {
+        "text": "इस दबाव में इंसान लेट फीस, महंगे शॉर्ट-टर्म लोन और गलत फैसलों में फंसता चला जाता है।"
+      },
+      "panic": {
+        "text": "लोग इसे खराब प्लानिंग कहते हैं, जबकि यह शून्य सेफ्टी मार्जिन से पैदा हुआ मानसिक बोझ है।"
+      },
+      "twist": {
+        "text": "सबसे पहले एक छोटा इमरजेंसी बफर बनाएं ताकि छोटी मुसीबतें आपका फोकस न छीन पाएं।"
+      },
+      "cta": {
+        "text": "कौन सी एक आदत आपको सबसे ज्यादा मानसिक शांति देती है? कमेंट करें और वेल्थ वाइज फॉलो करें।"
+      }
     }
   },
   {
@@ -378,21 +761,59 @@
     "twist_main": "COST OF WAITING TOO LONG",
     "cta_kicker": "DAR SE KYA RUKA?",
     "cta_main": "Subscribe to @WealthWise_Suraj",
-    "p1_imgs": ["ww_brain_finance.jpg", "ww_hourglass_wealth.jpg", "ww_golden_stairs.jpg"],
-    "p2_imgs": ["ww_impulse_desk.jpg", "ww_golden_stairs.jpg"],
-    "danger_words": ["दर्द", "डर", "नुकसान"],
-    "clue_words": ["दोगुना", "रिसर्च", "इंतजार", "सीख"],
-    "cta_words": ["कमेंट", "सब्सक्राइब", "वेल्थ"],
-    "yt_tags": ["loss aversion", "psychology hindi", "fear of failure", "wealthwise", "shorts"],
+    "p1_imgs": [
+      "ww_brain_finance.jpg",
+      "ww_hourglass_wealth.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "p2_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "danger_words": [
+      "दर्द",
+      "डर",
+      "नुकसान"
+    ],
+    "clue_words": [
+      "दोगुना",
+      "रिसर्च",
+      "इंतजार",
+      "सीख"
+    ],
+    "cta_words": [
+      "कमेंट",
+      "सब्सक्राइब",
+      "वेल्थ"
+    ],
+    "yt_tags": [
+      "loss aversion",
+      "psychology hindi",
+      "fear of failure",
+      "wealthwise",
+      "shorts"
+    ],
     "yt_title": "1000 Rupaye Khone Ka Dard Milane Ki Khushi Se Double Kyun Hota Hai?",
     "yt_description": "नोबेल पुरस्कार विजेता रिसर्च बताती है कि इंसान को नुकसान का दर्द फायदे की खुशी से दोगुना महसूस होता है।\n\n#wealthwise #lossaversion #hindishorts #shorts",
     "beats": {
-      "hook": { "text": "एक हजार रुपये खोने का दर्द, एक हजार रुपये मिलने की खुशी से लगभग दोगुना महसूस होता है।" },
-      "setup": { "text": "नोबेल पुरस्कार रिसर्च लॉस एवर्सन बताती है कि हमारा दिमाग पहले नुकसान से डरने के लिए बना है।" },
-      "escalate": { "text": "यह आदत पुराने समय में जान बचाती थी, लेकिन आज करियर और ग्रोथ में कदम रोक देती है।" },
-      "panic": { "text": "असफल होने के डर से लोग नई स्किल सीखने और सैलरी बढ़ाने की बात करने से भी कतराते हैं।" },
-      "twist": { "text": "कोशिश करने के छोटे जोखिम की तुलना हमेशा बैठे रहने की पक्की कीमत से करें।" },
-      "cta": { "text": "डर की वजह से आपने कौन सा मौका टाला था? कमेंट में बताएं और वेल्थ वाइज सब्सक्राइब करें।" }
+      "hook": {
+        "text": "एक हजार रुपये खोने का दर्द, एक हजार रुपये मिलने की खुशी से लगभग दोगुना महसूस होता है।"
+      },
+      "setup": {
+        "text": "नोबेल पुरस्कार रिसर्च लॉस एवर्सन बताती है कि हमारा दिमाग पहले नुकसान से डरने के लिए बना है।"
+      },
+      "escalate": {
+        "text": "यह आदत पुराने समय में जान बचाती थी, लेकिन आज करियर और ग्रोथ में कदम रोक देती है।"
+      },
+      "panic": {
+        "text": "असफल होने के डर से लोग नई स्किल सीखने और सैलरी बढ़ाने की बात करने से भी कतराते हैं।"
+      },
+      "twist": {
+        "text": "कोशिश करने के छोटे जोखिम की तुलना हमेशा बैठे रहने की पक्की कीमत से करें।"
+      },
+      "cta": {
+        "text": "डर की वजह से आपने कौन सा मौका टाला था? कमेंट में बताएं और वेल्थ वाइज सब्सक्राइब करें।"
+      }
     }
   },
   {
@@ -414,21 +835,1391 @@
     "twist_main": "NEVER BREAK COMPOUNDING",
     "cta_kicker": "LONG GAME KHEL RAHE HO?",
     "cta_main": "Subscribe to @WealthWise_Suraj",
-    "p1_imgs": ["ww_hourglass_wealth.jpg", "ww_golden_stairs.jpg", "ww_brain_finance.jpg"],
-    "p2_imgs": ["ww_hourglass_wealth.jpg", "ww_golden_stairs.jpg"],
-    "danger_words": ["छोड़", "शून्य", "अधीरता"],
-    "clue_words": ["कम्पाउंडिंग", "धैर्य", "समय", "सिस्टम"],
-    "cta_words": ["कमेंट", "सब्सक्राइब", "वेल्थ"],
-    "yt_tags": ["compounding hindi", "patience", "success mindset", "wealthwise", "shorts"],
+    "p1_imgs": [
+      "ww_hourglass_wealth.jpg",
+      "ww_golden_stairs.jpg",
+      "ww_brain_finance.jpg"
+    ],
+    "p2_imgs": [
+      "ww_hourglass_wealth.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "danger_words": [
+      "छोड़",
+      "शून्य",
+      "अधीरता"
+    ],
+    "clue_words": [
+      "कम्पाउंडिंग",
+      "धैर्य",
+      "समय",
+      "सिस्टम"
+    ],
+    "cta_words": [
+      "कमेंट",
+      "सब्सक्राइब",
+      "वेल्थ"
+    ],
+    "yt_tags": [
+      "compounding hindi",
+      "patience",
+      "success mindset",
+      "wealthwise",
+      "shorts"
+    ],
     "yt_title": "Log Compounding Shuru Hone Se Pehle Hi Haar Kyun Maan Lete Hain?",
     "yt_description": "हमारा दिमाग सीधी ग्रोथ की उम्मीद करता है, इसीलिए कम्पाउंडिंग के शुरुआती धीमे सालों में ज़्यादातर लोग रुक जाते हैं।\n\n#wealthwise #compounding #hindimindset #shorts",
     "beats": {
-      "hook": { "text": "हमारा दिमाग सीधी रफ्तार चाहता है — इसीलिए लगभग हर इंसान कम्पाउंडिंग के असर से ठीक पहले रुक जाता है।" },
-      "setup": { "text": "पहले एक से तीन साल तक रोज़ की छोटी मेहनत और बचत का नतीजा लगभग अदृश्य लगता है।" },
-      "escalate": { "text": "चाहे पैसा जोड़ना हो, स्किल सीखना हो या चैनल बनाना — शुरुआत हमेशा धीमी ही होती है।" },
-      "panic": { "text": "अधीरता में लोग मजबूत सिस्टम छोड़कर चमकीले शॉर्टकट के पीछे भागते हैं और फिर शून्य पर आ जाते हैं।" },
-      "twist": { "text": "बस इतने लंबे समय तक टिके रहें कि कर्व ऊपर मुड़ जाए — बाकी काम समय खुद कर देता है।" },
-      "cta": { "text": "अभी आप किस लंबी आदत पर डटे हुए हैं? कमेंट में लिखें और वेल्थ वाइज को सब्सक्राइब करें।" }
+      "hook": {
+        "text": "हमारा दिमाग सीधी रफ्तार चाहता है — इसीलिए लगभग हर इंसान कम्पाउंडिंग के असर से ठीक पहले रुक जाता है।"
+      },
+      "setup": {
+        "text": "पहले एक से तीन साल तक रोज़ की छोटी मेहनत और बचत का नतीजा लगभग अदृश्य लगता है।"
+      },
+      "escalate": {
+        "text": "चाहे पैसा जोड़ना हो, स्किल सीखना हो या चैनल बनाना — शुरुआत हमेशा धीमी ही होती है।"
+      },
+      "panic": {
+        "text": "अधीरता में लोग मजबूत सिस्टम छोड़कर चमकीले शॉर्टकट के पीछे भागते हैं और फिर शून्य पर आ जाते हैं।"
+      },
+      "twist": {
+        "text": "बस इतने लंबे समय तक टिके रहें कि कर्व ऊपर मुड़ जाए — बाकी काम समय खुद कर देता है।"
+      },
+      "cta": {
+        "text": "अभी आप किस लंबी आदत पर डटे हुए हैं? कमेंट में लिखें और वेल्थ वाइज को सब्सक्राइब करें।"
+      }
+    }
+  },
+  {
+    "id": "ww_013_emi_illusion_trap",
+    "lang": "hi",
+    "theme": "money_psychology",
+    "scenes_dir": "wealthwise_scenes",
+    "voice": "hi-IN-MadhurNeural",
+    "host_badge": "SURAJ • WEALTH WISE",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 313,
+    "hook_pill": "CHHOTI EMI KA JAAL",
+    "setup_pill": "MONTHLY BUDGET CHEAT",
+    "escalate_pill": "KEEMAT NAHI KISHT DEKHTE HO",
+    "panic_pill": "SAALON TAK INTEREST",
+    "twist_kicker": "TOTAL PRICE TEST",
+    "twist_main": "CALCULATE FULL COST",
+    "cta_kicker": "KISHT YA FULL CASH?",
+    "cta_main": "Subscribe to @WealthWise_Suraj",
+    "p1_imgs": [
+      "ww_brain_finance.jpg",
+      "ww_impulse_desk.jpg",
+      "ww_hourglass_wealth.jpg"
+    ],
+    "p2_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "danger_words": [
+      "जाल",
+      "ब्याज",
+      "बोझ"
+    ],
+    "clue_words": [
+      "कीमत",
+      "किस्त",
+      "नियम",
+      "सैलरी"
+    ],
+    "cta_words": [
+      "कमेंट",
+      "सब्सक्राइब",
+      "वेल्थ"
+    ],
+    "yt_tags": [
+      "emi trap hindi",
+      "no cost emi myth",
+      "money psychology hindi",
+      "wealthwise",
+      "shorts"
+    ],
+    "yt_title": "Sirf ₹2,000 Mahina Bolkar Aapka Dimag Bada Karz Kaise Kharidta Hai?",
+    "yt_description": "कैसे कम मासिक किस्त दिखाकर कंपनियां भारी कर्ज को आसान दिखाती हैं।\n\nकेवल शिक्षा और जानकारी के लिए — यह वित्तीय सलाह नहीं है।\n\n#wealthwise #hindifinance #moneypsychology #shorts",
+    "beats": {
+      "hook": {
+        "text": "दुकानदार पूरी कीमत दो लाख नहीं बताता, वह सिर्फ कहता है — भाई साहब सिर्फ पांच हजार महीना।"
+      },
+      "setup": {
+        "text": "इसी को ईएमआई इल्यूजन कहते हैं, जहां दिमाग असली कीमत की जगह छोटी मासिक किस्त से तुलना करता है।"
+      },
+      "escalate": {
+        "text": "मोबाइल से लेकर कार तक, एक छोटा सा अमाउंट सस्ता लगता है भले कुल बिल कई लाख जा पहुंचे।"
+      },
+      "panic": {
+        "text": "जब पांच अलग-अलग छोटी किस्तें जुड़ती हैं, तो आधी सैलरी महीने की पहली तारीख को ही गायब हो जाती है।"
+      },
+      "twist": {
+        "text": "खरीदने से पहले हमेशा पूछें — क्या मैं इसकी पूरी कीमत आज कैश में चुका सकता हूं?"
+      },
+      "cta": {
+        "text": "कौन सी चीज आपने ईएमआई पर लेकर बाद में पछतावा किया? कमेंट करें और वेल्थ वाइज सब्सक्राइब करें।"
+      }
+    }
+  },
+  {
+    "id": "ww_014_zero_cost_emi_myth",
+    "lang": "hi",
+    "theme": "money_psychology",
+    "scenes_dir": "wealthwise_scenes",
+    "voice": "hi-IN-MadhurNeural",
+    "host_badge": "SURAJ • WEALTH WISE",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 314,
+    "hook_pill": "NO-COST EMI KA SACH",
+    "setup_pill": "FREE KUCH NAHI HOTA",
+    "escalate_pill": "DISCOUNT CHHIPA HOTA HAI",
+    "panic_pill": "FILE CHARGE + GST",
+    "twist_kicker": "CASH DISCOUNT PUCHO",
+    "twist_main": "COMPARE FINAL INVOICE",
+    "cta_kicker": "CASH YA EMI PASAND?",
+    "cta_main": "Subscribe to @WealthWise_Suraj",
+    "p1_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_brain_finance.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "p2_imgs": [
+      "ww_hourglass_wealth.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "danger_words": [
+      "नुकसान",
+      "चालाकी",
+      "खर्च"
+    ],
+    "clue_words": [
+      "डिस्काउंट",
+      "जीरो",
+      "प्रोसेसिंग",
+      "बिल"
+    ],
+    "cta_words": [
+      "कमेंट",
+      "सब्सक्राइब",
+      "वेल्थ"
+    ],
+    "yt_tags": [
+      "no cost emi truth",
+      "hindi consumer psychology",
+      "money psychology hindi",
+      "wealthwise",
+      "shorts"
+    ],
+    "yt_title": "Zero Percent EMI Me Bhi Aap Zyada Paise Kaise De Dete Hain?",
+    "yt_description": "No-Cost EMI के पीछे छिपे प्रोसेसिंग चार्ज और गायब हुए कैश डिस्काउंट का मनोविज्ञान।\n\nकेवल शिक्षा और जानकारी के लिए — यह वित्तीय सलाह नहीं है।\n\n#wealthwise #hindifinance #moneypsychology #shorts",
+    "beats": {
+      "hook": {
+        "text": "जीरो परसेंट ईएमआई सुनते ही लगता है बैंक मुफ्त में पैसा बांट रहा है, पर सच कुछ और है।"
+      },
+      "setup": {
+        "text": "नियमों के मुताबिक बैंक बिना ब्याज के पैसा नहीं देता, बल्कि ब्याज के बराबर कैश डिस्काउंट खत्म कर दिया जाता है।"
+      },
+      "escalate": {
+        "text": "ऊपर से प्रोसेसिंग फीस और उस फीस पर अठारह परसेंट जीएसटी बिल में अलग से जुड़ जाता है।"
+      },
+      "panic": {
+        "text": "सस्ते दिखने के चक्कर में लोग अपनी क्षमता से एक मॉडल ऊपर का फोन बिना सोचे उठा लेते हैं।"
+      },
+      "twist": {
+        "text": "हमेशा ऑनलाइन और ऑफलाइन दोनों जगह कैश पेमेंट की अंतिम कीमत से तुलना करके ही फैसला लें।"
+      },
+      "cta": {
+        "text": "क्या आपने कभी कैश डिस्काउंट और ईएमआई कीमत में फर्क देखा है? कमेंट में बताएं और सब्सक्राइब करें।"
+      }
+    }
+  },
+  {
+    "id": "ww_015_social_comparison_fomo",
+    "lang": "hi",
+    "theme": "money_psychology",
+    "scenes_dir": "wealthwise_scenes",
+    "voice": "hi-IN-MadhurNeural",
+    "host_badge": "SURAJ • WEALTH WISE",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 315,
+    "hook_pill": "DOSTON KA INSTAGRAM TRAP",
+    "setup_pill": "SOCIAL COMPARISON BIAS",
+    "escalate_pill": "SIRF HIGHLIGHTS DIKHTI HAIN",
+    "panic_pill": "UDAAR KI KHUSHI",
+    "twist_kicker": "COMPARE TO PAST YOU",
+    "twist_main": "RUN YOUR OWN RACE",
+    "cta_kicker": "COMPARISON CHHODA KYA?",
+    "cta_main": "Subscribe to @WealthWise_Suraj",
+    "p1_imgs": [
+      "ww_hourglass_wealth.jpg",
+      "ww_brain_finance.jpg",
+      "ww_impulse_desk.jpg"
+    ],
+    "p2_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "danger_words": [
+      "जलन",
+      "दिखावा",
+      "कर्ज"
+    ],
+    "clue_words": [
+      "तुलना",
+      "शांति",
+      "सफर",
+      "बचत"
+    ],
+    "cta_words": [
+      "कमेंट",
+      "सब्सक्राइब",
+      "वेल्थ"
+    ],
+    "yt_tags": [
+      "social media money trap",
+      "fomo hindi",
+      "money psychology hindi",
+      "wealthwise",
+      "shorts"
+    ],
+    "yt_title": "Social Media Dekhkar Hum Faltu Paise Kyun Kharch Karte Hain?",
+    "yt_description": "सोशल मीडिया पर दूसरों की लाइफस्टाइल देखकर अनजाने में होने वाले खर्च की साइकोलॉजी।\n\nकेवल शिक्षा और जानकारी के लिए — यह वित्तीय सलाह नहीं है।\n\n#wealthwise #hindifinance #moneypsychology #shorts",
+    "beats": {
+      "hook": {
+        "text": "इंस्टाग्राम पर दोस्त की नई ट्रिप या गाड़ी देखकर अचानक अपने पैसे खर्च करने का मन क्यों करने लगता है?"
+      },
+      "setup": {
+        "text": "दिमाग में सोशल कम्पैरिजन बायस हमें दूसरों के हाईलाइट रील से अपनी रोजमर्रा की जिंदगी तोलने पर मजबूर करता है।"
+      },
+      "escalate": {
+        "text": "हमें उनकी चमचमाती फोटो तो दिखती है, लेकिन उसके पीछे के क्रेडिट कार्ड बिल और तनाव कभी नहीं दिखते।"
+      },
+      "panic": {
+        "text": "दूसरों की दौड़ में शामिल होकर इंसान अपने सालों के लक्ष्य चुपचाप पीछे छोड़ देता है।"
+      },
+      "twist": {
+        "text": "तुलना सिर्फ अपने एक साल पुराने खुद से करें — किसी अजनबी की एडिट की हुई जिंदगी से नहीं।"
+      },
+      "cta": {
+        "text": "क्या सोशल मीडिया देखकर कभी आपका भी मन बेवजह खर्च का हुआ है? कमेंट करें और वेल्थ वाइज फॉलो करें।"
+      }
+    }
+  },
+  {
+    "id": "ww_016_diderot_effect_chain",
+    "lang": "hi",
+    "theme": "money_psychology",
+    "scenes_dir": "wealthwise_scenes",
+    "voice": "hi-IN-MadhurNeural",
+    "host_badge": "SURAJ • WEALTH WISE",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 316,
+    "hook_pill": "EK KHAREED SE 5 KHARCHE",
+    "setup_pill": "THE DIDEROT EFFECT",
+    "escalate_pill": "NAYA SOFA -> NAYA TABLE",
+    "panic_pill": "CHAIN REACTION BILLS",
+    "twist_kicker": "BREAK THE CHAIN",
+    "twist_main": "ONE ITEM AT A TIME",
+    "cta_kicker": "YE CHAIN DEKHI HAI?",
+    "cta_main": "Subscribe to @WealthWise_Suraj",
+    "p1_imgs": [
+      "ww_golden_stairs.jpg",
+      "ww_impulse_desk.jpg",
+      "ww_hourglass_wealth.jpg"
+    ],
+    "p2_imgs": [
+      "ww_hourglass_wealth.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "danger_words": [
+      "जाल",
+      "चेन",
+      "खर्च"
+    ],
+    "clue_words": [
+      "नया",
+      "सूट",
+      "मैचिंग",
+      "आदत"
+    ],
+    "cta_words": [
+      "कमेंट",
+      "सब्सक्राइब",
+      "वेल्थ"
+    ],
+    "yt_tags": [
+      "diderot effect hindi",
+      "shopping chain reaction",
+      "money psychology hindi",
+      "wealthwise",
+      "shorts"
+    ],
+    "yt_title": "Ek Naya Phone Lene Ke Baad 5 Aur Cheezein Kyun Kharidte Hain?",
+    "yt_description": "डिडेरो इफेक्ट: क्यों एक नई चीज खरीदने के बाद बाकी चीजें पुरानी लगकर नए खर्चे करवाती हैं।\n\nकेवल शिक्षा और जानकारी के लिए — यह वित्तीय सलाह नहीं है।\n\n#wealthwise #hindifinance #moneypsychology #shorts",
+    "beats": {
+      "hook": {
+        "text": "नया फोन या नया सूट आते ही अचानक जूते, घड़ी और बैग सब कुछ पुराना क्यों लगने लगता है?"
+      },
+      "setup": {
+        "text": "मनोविज्ञान में इसे डिडेरो इफेक्ट कहते हैं — एक अपग्रेड पूरी लाइफस्टाइल में मैचिंग खर्च की चेन शुरू कर देता है।"
+      },
+      "escalate": {
+        "text": "नया लैपटॉप लेने के बाद महंगा बैग, नया माउस, और नई डेस्क अपने आप जरूरी लगने लगते हैं।"
+      },
+      "panic": {
+        "text": "एक पचास हजार की खरीद देखते-देखते एक लाख के बजट झटके में बदल जाती है।"
+      },
+      "twist": {
+        "text": "जब भी कोई बड़ी चीज लें, तो तीस दिन तक उससे जुड़ा कोई भी मैचिंग सामान न खरीदने का नियम बनाएं।"
+      },
+      "cta": {
+        "text": "पिछली बार एक खरीद से आपका कौन सा मैचिंग खर्च बढ़ा था? कमेंट करें और सब्सक्राइब करें।"
+      }
+    }
+  },
+  {
+    "id": "ww_017_free_shipping_trick",
+    "lang": "hi",
+    "theme": "money_psychology",
+    "scenes_dir": "wealthwise_scenes",
+    "voice": "hi-IN-MadhurNeural",
+    "host_badge": "SURAJ • WEALTH WISE",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 317,
+    "hook_pill": "FREE DELIVERY KA DHOKHA",
+    "setup_pill": "MINIMUM CART PSYCHOLOGY",
+    "escalate_pill": "200 BACHANE KE LIYE 700",
+    "panic_pill": "UPSELL TRAP",
+    "twist_kicker": "DELIVERY FEE IS CHEAPER",
+    "twist_main": "BUY ONLY WHAT YOU CAME FOR",
+    "cta_kicker": "CART ME FASE HO?",
+    "cta_main": "Subscribe to @WealthWise_Suraj",
+    "p1_imgs": [
+      "ww_brain_finance.jpg",
+      "ww_impulse_desk.jpg",
+      "ww_hourglass_wealth.jpg"
+    ],
+    "p2_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "danger_words": [
+      "जाल",
+      "फालतू",
+      "नुकसान"
+    ],
+    "clue_words": [
+      "डिलीवरी",
+      "कार्ट",
+      "बचत",
+      "हिसाब"
+    ],
+    "cta_words": [
+      "कमेंट",
+      "सब्सक्राइब",
+      "वेल्थ"
+    ],
+    "yt_tags": [
+      "free shipping trap",
+      "online shopping tricks",
+      "money psychology hindi",
+      "wealthwise",
+      "shorts"
+    ],
+    "yt_title": "₹50 Delivery Bachane Ke Liye Hum ₹500 Faltu Kyun Kharch Karte Hain?",
+    "yt_description": "फ्री डिलीवरी लिमिट पूरी करने के चक्कर में अनचाहा सामान खरीदने का मनोवैज्ञानिक जाल।\n\nकेवल शिक्षा और जानकारी के लिए — यह वित्तीय सलाह नहीं है।\n\n#wealthwise #hindifinance #moneypsychology #shorts",
+    "beats": {
+      "hook": {
+        "text": "ऑनलाइन ऑर्डर करते वक्त अस्सी रुपये की डिलीवरी बचाने के लिए क्या आप भी चार सौ का फालतू सामान जोड़ते हैं?"
+      },
+      "setup": {
+        "text": "हमारा दिमाग किसी अलग फीस को नुकसान मानता है, जबकि ज्यादा सामान जोड़ना उसे मुफ्त बोनस लगता है।"
+      },
+      "escalate": {
+        "text": "तीन सौ की जरूरत की चीज के लिए सात सौ का सामान मंगवाना किसी तरह की बचत नहीं है।"
+      },
+      "panic": {
+        "text": "साल भर में ये छोटे कार्ट अपसेल हजारों रुपये बेकार पड़े सामान में फंसा देते हैं।"
+      },
+      "twist": {
+        "text": "अस्सी रुपये डिलीवरी दे देना चार सौ का अनचाहा सामान खरीदने से हमेशा सस्ता और समझदार सौदा है।"
+      },
+      "cta": {
+        "text": "आप भी फ्री डिलीवरी पूरी करने के लिए कार्ड में कुछ जोड़ते रहे हैं क्या? कमेंट में बताएं और सब्सक्राइब करें।"
+      }
+    }
+  },
+  {
+    "id": "ww_018_endowment_effect_clutter",
+    "lang": "hi",
+    "theme": "money_psychology",
+    "scenes_dir": "wealthwise_scenes",
+    "voice": "hi-IN-MadhurNeural",
+    "host_badge": "SURAJ • WEALTH WISE",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 318,
+    "hook_pill": "BEKAR SAMAN KYUN RAKHTE HAIN",
+    "setup_pill": "THE ENDOWMENT EFFECT",
+    "escalate_pill": "APNI CHEEZ MEHNGI LAGTI HAI",
+    "panic_pill": "PURANI SUBSCRIPTIONS",
+    "twist_kicker": "SELL WHAT YOU DON'T USE",
+    "twist_main": "PRICE BY TODAYS USE",
+    "cta_kicker": "GHAR ME KITNA SAMAN IDLE HAI?",
+    "cta_main": "Subscribe to @WealthWise_Suraj",
+    "p1_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_brain_finance.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "p2_imgs": [
+      "ww_hourglass_wealth.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "danger_words": [
+      "बोझ",
+      "नुकसान",
+      "अटका"
+    ],
+    "clue_words": [
+      "पुराना",
+      "कीमत",
+      "खाली",
+      "नकद"
+    ],
+    "cta_words": [
+      "कमेंट",
+      "सब्सक्राइब",
+      "वेल्थ"
+    ],
+    "yt_tags": [
+      "endowment effect hindi",
+      "sell unused items",
+      "money psychology hindi",
+      "wealthwise",
+      "shorts"
+    ],
+    "yt_title": "Jo Cheez Kabhi Use Nahi Hoti Use Bechna Mushkil Kyun Lagta Hai?",
+    "yt_description": "एंडोमेंट इफेक्ट: क्यों अपना बेकार पड़ा सामान या पुराना निवेश छोड़ने में दिमाग हिचकिचाता है।\n\nकेवल शिक्षा और जानकारी के लिए — यह वित्तीय सलाह नहीं है।\n\n#wealthwise #hindifinance #moneypsychology #shorts",
+    "beats": {
+      "hook": {
+        "text": "अलमारी में पड़ा वो पुराना गैजेट या ट्रेडमिल जिसे एक साल से छुआ नहीं — आज भी फेंकने का मन क्यों नहीं करता?"
+      },
+      "setup": {
+        "text": "रिसर्च में इसे एंडोमेंट इफेक्ट कहते हैं: इंसान जिस चीज का मालिक बन जाता है, उसकी कीमत दिमाग बढ़ाकर आंकता है।"
+      },
+      "escalate": {
+        "text": "इसी चक्कर में लोग पुराना सामान बेचकर कैश निकालने या घाटे वाले सब्सक्रिप्शन बंद करने से हिचकते हैं।"
+      },
+      "panic": {
+        "text": "जो चीजें काम नहीं आ रहीं, वे जगह और पैसे दोनों की वैल्यू चुपचाप खाती रहती हैं।"
+      },
+      "twist": {
+        "text": "खुद से एक सवाल पूछें — अगर आज मेरे पास यह न होता, तो क्या मैं इसे पूरे पैसे देकर खरीदता?"
+      },
+      "cta": {
+        "text": "ऐसी कौन सी चीज आपके घर में साल भर से बिना उपयोग पड़ी है? कमेंट करें और वेल्थ वाइज सब्सक्राइब करें।"
+      }
+    }
+  },
+  {
+    "id": "ww_019_salaried_payday_high",
+    "lang": "hi",
+    "theme": "money_psychology",
+    "scenes_dir": "wealthwise_scenes",
+    "voice": "hi-IN-MadhurNeural",
+    "host_badge": "SURAJ • WEALTH WISE",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 319,
+    "hook_pill": "SALARY AATE HI KHARCH?",
+    "setup_pill": "PAYDAY EUPHORIA TRAP",
+    "escalate_pill": "PEHLE HAFTE ME AADHA KHATAM",
+    "panic_pill": "AAKHIRI 15 DIN TENSION",
+    "twist_kicker": "DAY-1 REVERSE SPLIT",
+    "twist_main": "PAY GOALS FIRST ON SALARY DAY",
+    "cta_kicker": "PEHLI TARIKH RULE KYA HAI?",
+    "cta_main": "Subscribe to @WealthWise_Suraj",
+    "p1_imgs": [
+      "ww_hourglass_wealth.jpg",
+      "ww_brain_finance.jpg",
+      "ww_impulse_desk.jpg"
+    ],
+    "p2_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "danger_words": [
+      "तनाव",
+      "खत्म",
+      "जल्दबाजी"
+    ],
+    "clue_words": [
+      "सैलरी",
+      "तारीख",
+      "ऑटोमेट",
+      "बचत"
+    ],
+    "cta_words": [
+      "कमेंट",
+      "सब्सक्राइब",
+      "वेल्थ"
+    ],
+    "yt_tags": [
+      "payday habit hindi",
+      "salary planning",
+      "money psychology hindi",
+      "wealthwise",
+      "shorts"
+    ],
+    "yt_title": "Salary Aane Ke 5 Din Me Hi Aadha Paisa Kaise Gayab Ho Jata Hai?",
+    "yt_description": "महीने की पहली तारीख को आने वाला झूठा अमीरी का एहसास और उससे बचने का सरल नियम।\n\nकेवल शिक्षा और जानकारी के लिए — यह वित्तीय सलाह नहीं है।\n\n#wealthwise #hindifinance #moneypsychology #shorts",
+    "beats": {
+      "hook": {
+        "text": "सैलरी आते ही पहले पांच दिनों में लोग अचानक बाहर खाना, शॉपिंग और बुकिंग क्यों शुरू कर देते हैं?"
+      },
+      "setup": {
+        "text": "अकाउंट में बड़ा बैलेंस देखकर दिमाग को तुरंत अमीरी का झूठा सिग्नल मिलता है, जो अगले पच्चीस दिन भूल जाता है।"
+      },
+      "escalate": {
+        "text": "पहले हफ्ते की इस मस्ती के बाद बाकी बीस दिन छोटे-छोटे बिल भी भारी तनाव देने लगते हैं।"
+      },
+      "panic": {
+        "text": "सैलरी ज्यादा होने से भी यह पैटर्न नहीं बदलता जब तक पैसा बांटने का क्रम न बदले।"
+      },
+      "twist": {
+        "text": "सैलरी आने के अगले ही दिन बचत और बिल का पैसा अलग खातों में ऑटो-ट्रांसफर कर दें — जो बचे वही खर्च करें।"
+      },
+      "cta": {
+        "text": "क्या आपके साथ भी महीने की बीस तारीख के बाद टाइट बजट आता है? कमेंट में बताएं और सब्सक्राइब करें।"
+      }
+    }
+  },
+  {
+    "id": "ww_020_micro_spend_blindness",
+    "lang": "hi",
+    "theme": "money_psychology",
+    "scenes_dir": "wealthwise_scenes",
+    "voice": "hi-IN-MadhurNeural",
+    "host_badge": "SURAJ • WEALTH WISE",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 320,
+    "hook_pill": "CHHOTI CHHOTI LEAKS",
+    "setup_pill": "100-RUPEE BLINDNESS",
+    "escalate_pill": "BADA KHARCH YAAD REHTA HAI",
+    "panic_pill": "ROZ KI CHHOTI ADAT",
+    "twist_kicker": "30-DAY STATEMENT AUDIT",
+    "twist_main": "SPOT TOP 3 REPEATS",
+    "cta_kicker": "TOP LEAK KAUN SI HAI?",
+    "cta_main": "Subscribe to @WealthWise_Suraj",
+    "p1_imgs": [
+      "ww_golden_stairs.jpg",
+      "ww_impulse_desk.jpg",
+      "ww_hourglass_wealth.jpg"
+    ],
+    "p2_imgs": [
+      "ww_hourglass_wealth.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "danger_words": [
+      "चुपचाप",
+      "गायब",
+      "आदत"
+    ],
+    "clue_words": [
+      "छोटा",
+      "महीना",
+      "स्टेटमेंट",
+      "नियंत्रण"
+    ],
+    "cta_words": [
+      "कमेंट",
+      "सब्सक्राइब",
+      "वेल्थ"
+    ],
+    "yt_tags": [
+      "small daily expenses",
+      "money leak hindi",
+      "money psychology hindi",
+      "wealthwise",
+      "shorts"
+    ],
+    "yt_title": "Chhote-Chhote ₹150 Ke Kharche Saal Bhar Me Kitne Bade Ban Jate Hain?",
+    "yt_description": "दिमाग बड़े खर्च याद रखता है पर रोज के छोटे ऑटो-डेबिट और डिलीवरी चार्ज नजरअंदाज कर देता है।\n\nकेवल शिक्षा और जानकारी के लिए — यह वित्तीय सलाह नहीं है।\n\n#wealthwise #hindifinance #moneypsychology #shorts",
+    "beats": {
+      "hook": {
+        "text": "अगर आपसे पूछा जाए पिछले महीने बड़ा खर्च कहां हुआ, तो तुरंत याद आएगा — पर छोटे खर्च कभी याद नहीं आते।"
+      },
+      "setup": {
+        "text": "इंसानी दिमाग रोज के सौ-दो सौ वाले खर्चों को महत्वहीन मानकर मेमोरी से मिटा देता है।"
+      },
+      "escalate": {
+        "text": "सुविधा शुल्क, स्नैक्स, छोटी राइड्स और छोटे ऐप सब्सक्रिप्शन मिलकर सैलरी का बड़ा हिस्सा चुपचाप पी जाते हैं।"
+      },
+      "panic": {
+        "text": "महीने के अंत में लगता है कुछ बड़ा खरीदा ही नहीं, फिर भी पैसा कहां गया पता नहीं चलता।"
+      },
+      "twist": {
+        "text": "सिर्फ एक महीने की यूपीआई और कार्ड लिस्ट देखें और तीन सबसे बेकार दोहराव वाले खर्च बंद कर दें।"
+      },
+      "cta": {
+        "text": "पिछले महीने स्टेटमेंट देखकर आपको सबसे ज्यादा चौंकाने वाला छोटा खर्च कौन सा मिला? कमेंट करें।"
+      }
+    }
+  },
+  {
+    "id": "ww_021_round_number_pricing",
+    "lang": "hi",
+    "theme": "money_psychology",
+    "scenes_dir": "wealthwise_scenes",
+    "voice": "hi-IN-MadhurNeural",
+    "host_badge": "SURAJ • WEALTH WISE",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 321,
+    "hook_pill": "999 KA PURANA NAATA",
+    "setup_pill": "LEFT-DIGIT BIAS",
+    "escalate_pill": "2999 = DO HAZAR LAGTA HAI",
+    "panic_pill": "ONLY 1 RUPEE DIFFERENCE",
+    "twist_kicker": "READ RIGHT DIGIT FIRST",
+    "twist_main": "ROUND UP IN YOUR HEAD",
+    "cta_kicker": "₹999 ME KITNA FARK?",
+    "cta_main": "Subscribe to @WealthWise_Suraj",
+    "p1_imgs": [
+      "ww_brain_finance.jpg",
+      "ww_impulse_desk.jpg",
+      "ww_hourglass_wealth.jpg"
+    ],
+    "p2_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "danger_words": [
+      "धोखा",
+      "चालाकी",
+      "खर्च"
+    ],
+    "clue_words": [
+      "बायां",
+      "अंक",
+      "कीमत",
+      "सोच"
+    ],
+    "cta_words": [
+      "कमेंट",
+      "सब्सक्राइब",
+      "वेल्थ"
+    ],
+    "yt_tags": [
+      "left digit bias",
+      "99 pricing psychology",
+      "money psychology hindi",
+      "wealthwise",
+      "shorts"
+    ],
+    "yt_title": "Har Cheez ₹999 Ya ₹4,999 Ki Kyun Milti Hai? (Left-Digit Bias)",
+    "yt_description": "क्यों दिमाग ₹2,999 को तीन हजार की बजाय दो हजार के करीब समझ बैठता है।\n\nकेवल शिक्षा और जानकारी के लिए — यह वित्तीय सलाह नहीं है।\n\n#wealthwise #hindifinance #moneypsychology #shorts",
+    "beats": {
+      "hook": {
+        "text": "एक रुपये के फर्क से कंपनी को कोई घाटा नहीं होता, फिर भी हर टैग नौ सौ निन्यानबे क्यों लिखता है?"
+      },
+      "setup": {
+        "text": "इसे लेफ्ट-डिजिट बायस कहते हैं — हम कीमत को बाएं से दाएं पढ़ते हैं और पहला अंक दिमाग में लॉक हो जाता है।"
+      },
+      "escalate": {
+        "text": "दो हजार नौ सौ निन्यानबे पढ़ते ही दिमाग उसे तीन हजार नहीं, बल्कि दो हजार वाली श्रेणी में गिनता है।"
+      },
+      "panic": {
+        "text": "इसी एक मानसिक भ्रम के सहारे मॉल और ऐप्स आपकी खरीदारी की सीमा पच्चीस परसेंट ऊपर खिसका देते हैं।"
+      },
+      "twist": {
+        "text": "जब भी किसी कीमत के अंत में नौ देखें, मन में तुरंत एक जोड़कर पूरा राउंड नंबर बोलें — जादू टूट जाएगा।"
+      },
+      "cta": {
+        "text": "क्या आप भी 199 देखकर उसे सौ के करीब मान लेते रहे हैं? कमेंट करें और वेल्थ वाइज सब्सक्राइब करें।"
+      }
+    }
+  },
+  {
+    "id": "ww_022_herd_investor_panic",
+    "lang": "hi",
+    "theme": "money_psychology",
+    "scenes_dir": "wealthwise_scenes",
+    "voice": "hi-IN-MadhurNeural",
+    "host_badge": "SURAJ • WEALTH WISE",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 322,
+    "hook_pill": "BHID KE PEECHHE LOSS",
+    "setup_pill": "HERD MENTALITY TRAP",
+    "escalate_pill": "SAB KHARID RAHE -> MEHNGA",
+    "panic_pill": "SAB BECH RAHE -> SASTA LOSS",
+    "twist_kicker": "CHECK YOUR OWN PLAN",
+    "twist_main": "STAY CALM IN NOISE",
+    "cta_kicker": "BHID YA PLAN?",
+    "cta_main": "Subscribe to @WealthWise_Suraj",
+    "p1_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_brain_finance.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "p2_imgs": [
+      "ww_hourglass_wealth.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "danger_words": [
+      "भीड़",
+      "नुकसान",
+      "घबराहट"
+    ],
+    "clue_words": [
+      "धैर्य",
+      "योजना",
+      "शांत",
+      "नियम"
+    ],
+    "cta_words": [
+      "कमेंट",
+      "सब्सक्राइब",
+      "वेल्थ"
+    ],
+    "yt_tags": [
+      "herd mentality investing",
+      "panic selling hindi",
+      "money psychology hindi",
+      "wealthwise",
+      "shorts"
+    ],
+    "yt_title": "Bazar Girte Hi Log Ghabrakar Galat Faisle Kyun Lete Hain?",
+    "yt_description": "हर्ड मेंटैलिटी: क्यों भीड़ के डर और लालच में फंसकर आम लोग महंगा खरीदते और सस्ता बेचते हैं।\n\nकेवल शिक्षा और जानकारी के लिए — यह वित्तीय सलाह नहीं है।\n\n#wealthwise #hindifinance #moneypsychology #shorts",
+    "beats": {
+      "hook": {
+        "text": "जब हर कोई किसी शेयर या स्कीम की तारीफ कर रहा होता है, तभी सबसे ज्यादा लोग नुकसान में क्यों फंसते हैं?"
+      },
+      "setup": {
+        "text": "लाखों साल पहले भीड़ के पीछे भागने से जान बचती थी, लेकिन पैसों के मामलों में भीड़ अक्सर सबसे देर से पहुंचती है।"
+      },
+      "escalate": {
+        "text": "तेजी के चरम पर लालच में लोग सब कुछ लगा देते हैं, और गिरावट में डरकर नुकसान पक्का कर लेते हैं।"
+      },
+      "panic": {
+        "text": "भावनात्मक फैसले हमेशा लंबी मेहनत को कुछ हफ्तों में खराब कर देते हैं।"
+      },
+      "twist": {
+        "text": "हमेशा लिखित लक्ष्य और तय समय के आधार पर चलें — रोज की ब्रेकिंग न्यूज या गपशप पर नहीं।"
+      },
+      "cta": {
+        "text": "शोर-शराबे में शांत रहने के लिए आप कौन सा नियम अपनाते हैं? कमेंट करें और वेल्थ वाइज सब्सक्राइब करें।"
+      }
+    }
+  },
+  {
+    "id": "ww_023_emergency_fund_peace",
+    "lang": "hi",
+    "theme": "money_psychology",
+    "scenes_dir": "wealthwise_scenes",
+    "voice": "hi-IN-MadhurNeural",
+    "host_badge": "SURAJ • WEALTH WISE",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 323,
+    "hook_pill": "EMERGENCY FUND KI TAKAT",
+    "setup_pill": "SLEEP BETTER INSURANCE",
+    "escalate_pill": "NO FORCED LOANS",
+    "panic_pill": "CONFIDENCE AT WORK",
+    "twist_kicker": "3-MONTH CASH FIRST",
+    "twist_main": "FREEDOM STARTS WITH BUFFER",
+    "cta_kicker": "KITNE MAHINE KA BUFFER?",
+    "cta_main": "Subscribe to @WealthWise_Suraj",
+    "p1_imgs": [
+      "ww_hourglass_wealth.jpg",
+      "ww_brain_finance.jpg",
+      "ww_impulse_desk.jpg"
+    ],
+    "p2_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "danger_words": [
+      "डर",
+      "मजबूरी",
+      "कर्ज"
+    ],
+    "clue_words": [
+      "बफर",
+      "शांति",
+      "हिम्मत",
+      "बचत"
+    ],
+    "cta_words": [
+      "कमेंट",
+      "सब्सक्राइब",
+      "वेल्थ"
+    ],
+    "yt_tags": [
+      "emergency fund psychology",
+      "financial peace hindi",
+      "money psychology hindi",
+      "wealthwise",
+      "shorts"
+    ],
+    "yt_title": "Bank Me 3 Mahine Ka Backup Aapke Dimag Ko Kaise Badal Deta Hai?",
+    "yt_description": "सिर्फ पैसों के लिए नहीं — इमरजेंसी फंड कैसे नौकरी, निर्णय और मानसिक तनाव को पूरी तरह बदल देता है।\n\nकेवल शिक्षा और जानकारी के लिए — यह वित्तीय सलाह नहीं है।\n\n#wealthwise #hindifinance #moneypsychology #shorts",
+    "beats": {
+      "hook": {
+        "text": "क्या आपने सोचा है कि थोड़ा सा सुरक्षित कैश होने भर से इंसान का आत्मविश्वास इतना क्यों बढ़ जाता है?"
+      },
+      "setup": {
+        "text": "जब आपके पास तीन महीने के जरूरी खर्च का सुरक्षित बैकअप होता है, तो दिमाग सर्वाइवल मोड से बाहर निकलता है।"
+      },
+      "escalate": {
+        "text": "अचानक बीमारी या नौकरी के बदलाव में आपको महंगे कर्ज या खराब शर्तों के सामने झुकना नहीं पड़ता।"
+      },
+      "panic": {
+        "text": "बिना बैकअप के एक छोटा सा संकट भी पूरे साल की बचत और क्रेडिट हिस्ट्री बिगाड़ सकता है।"
+      },
+      "twist": {
+        "text": "बड़े निवेश की दौड़ से पहले तीन महीने के जरूरी खर्च अलग सुरक्षित खाते में रखकर मन को आजाद करें।"
+      },
+      "cta": {
+        "text": "आपके हिसाब से कितने महीने का इमरजेंसी बैकअप सबसे ज्यादा सुकून देता है? कमेंट में बताएं।"
+      }
+    }
+  },
+  {
+    "id": "ww_024_subscription_creep",
+    "lang": "hi",
+    "theme": "money_psychology",
+    "scenes_dir": "wealthwise_scenes",
+    "voice": "hi-IN-MadhurNeural",
+    "host_badge": "SURAJ • WEALTH WISE",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 324,
+    "hook_pill": "AUTO-PAY KA SHANT JAL",
+    "setup_pill": "FRICTIONLESS RENEWALS",
+    "escalate_pill": "EK BAAR CARD SAVE",
+    "panic_pill": "12 MAHINE BINA USE",
+    "twist_kicker": "VIRTUAL CARD AUDIT",
+    "twist_main": "CANCEL UNUSED APPS TODAY",
+    "cta_kicker": "KITNE APPS AUTO-PAY PE?",
+    "cta_main": "Subscribe to @WealthWise_Suraj",
+    "p1_imgs": [
+      "ww_golden_stairs.jpg",
+      "ww_impulse_desk.jpg",
+      "ww_hourglass_wealth.jpg"
+    ],
+    "p2_imgs": [
+      "ww_hourglass_wealth.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "danger_words": [
+      "चुपचाप",
+      "बेकार",
+      "जाल"
+    ],
+    "clue_words": [
+      "रिन्यूअल",
+      "ऑटोपे",
+      "बचत",
+      "रविवार"
+    ],
+    "cta_words": [
+      "कमेंट",
+      "सब्सक्राइब",
+      "वेल्थ"
+    ],
+    "yt_tags": [
+      "subscription trap hindi",
+      "auto renewal savings",
+      "money psychology hindi",
+      "wealthwise",
+      "shorts"
+    ],
+    "yt_title": "Free Trial Ke Baad Chupchap Katne Wale Paise Kaise Rokein?",
+    "yt_description": "बिना याद दिलाए हर महीने ऑटो-रिन्यू होने वाले ऐप्स का मनोवैज्ञानिक जाल।\n\nकेवल शिक्षा और जानकारी के लिए — यह वित्तीय सलाह नहीं है।\n\n#wealthwise #hindifinance #moneypsychology #shorts",
+    "beats": {
+      "hook": {
+        "text": "सात दिन के फ्री ट्रायल के बाद आज भी कितने ऐप्स हर महीने आपके खाते से चुपचाप पैसे काट रहे हैं?"
+      },
+      "setup": {
+        "text": "कंपनियां जानती हैं कि साइन-अप एक क्लिक का रखो और कैंसल करने के पांच कठिन पेज बना दो — इंसान टाल देगा।"
+      },
+      "escalate": {
+        "text": "इस आलस और भूलने की आदत को स्टेटस-को बायस कहते हैं, जिस पर पूरा सब्सक्रिप्शन मॉडल टिका है।"
+      },
+      "panic": {
+        "text": "पांच सौ के चार भूले हुए ऐप्स साल के चौबीस हजार रुपये बिना किसी काम के जला देते हैं।"
+      },
+      "twist": {
+        "text": "महीने का पहला रविवार तय करें और बैंकिंग ऐप के ऑटो-पे सेक्शन से हर बेकार मेंबरशिप तुरंत बंद करें।"
+      },
+      "cta": {
+        "text": "पिछले महीने आपने कौन सा भूला हुआ सब्सक्रिप्शन बंद किया था? कमेंट करें और वेल्थ वाइज सब्सक्राइब करें।"
+      }
+    }
+  },
+  {
+    "id": "ww_025_overconfidence_bias",
+    "lang": "hi",
+    "theme": "money_psychology",
+    "scenes_dir": "wealthwise_scenes",
+    "voice": "hi-IN-MadhurNeural",
+    "host_badge": "SURAJ • WEALTH WISE",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 325,
+    "hook_pill": "OVERCONFIDENCE KA KHATRA",
+    "setup_pill": "DUNNING-KRUGER IN MONEY",
+    "escalate_pill": "EK BAAR PROFIT -> EXPERT",
+    "panic_pill": "BINA MARGIN KA RISK",
+    "twist_kicker": "RESPECT WHAT CAN GO WRONG",
+    "twist_main": "BUILD MARGIN OF SAFETY",
+    "cta_kicker": "SABSE BADI SEEKH?",
+    "cta_main": "Subscribe to @WealthWise_Suraj",
+    "p1_imgs": [
+      "ww_brain_finance.jpg",
+      "ww_impulse_desk.jpg",
+      "ww_hourglass_wealth.jpg"
+    ],
+    "p2_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "danger_words": [
+      "घमंड",
+      "नुकसान",
+      "जोखिम"
+    ],
+    "clue_words": [
+      "सुरक्षा",
+      "नियम",
+      "संतुलन",
+      "सीख"
+    ],
+    "cta_words": [
+      "कमेंट",
+      "सब्सक्राइब",
+      "वेल्थ"
+    ],
+    "yt_tags": [
+      "overconfidence bias",
+      "money mistakes hindi",
+      "money psychology hindi",
+      "wealthwise",
+      "shorts"
+    ],
+    "yt_title": "2-3 Sahi Faislo Ke Baad Log Sabse Badi Galti Kyun Karte Hain?",
+    "yt_description": "शुरुआती सफलता के बाद पैदा होने वाला ओवरकॉन्फिडेंस कैसे सुरक्षित आदतों को तोड़ता है।\n\nकेवल शिक्षा और जानकारी के लिए — यह वित्तीय सलाह नहीं है।\n\n#wealthwise #hindifinance #moneypsychology #shorts",
+    "beats": {
+      "hook": {
+        "text": "लगातार दो-तीन सही फैसलों के बाद इंसान अचानक बहुत बड़ा जोखिम क्यों उठा बैठता है?"
+      },
+      "setup": {
+        "text": "मनोविज्ञान में इसे ओवरकॉन्फिडेंस बायस कहते हैं — हम अपनी किस्मत की जीत को भी अपनी होशियारी मान लेते हैं।"
+      },
+      "escalate": {
+        "text": "शुरुआती कामयाबी में लोग सुरक्षा नियम, रिसर्च और बचत की सीमा सब किनारे रख देते हैं।"
+      },
+      "panic": {
+        "text": "फिर एक ही अनचाही घटना महीनों की कमाई और भरोसे को एक झटके में खत्म कर देती है।"
+      },
+      "twist": {
+        "text": "चाहे कितना अच्छा समय चल रहा हो, अपनी सुरक्षित सीमा और बुनियादी नियमों को कभी छोटा न करें।"
+      },
+      "cta": {
+        "text": "क्या कभी जल्दबाजी के आत्मविश्वास ने आपको कोई सबक सिखाया है? कमेंट करें और सब्सक्राइब करें।"
+      }
+    }
+  },
+  {
+    "id": "ww_026_money_scripts_childhood",
+    "lang": "hi",
+    "theme": "money_psychology",
+    "scenes_dir": "wealthwise_scenes",
+    "voice": "hi-IN-MadhurNeural",
+    "host_badge": "SURAJ • WEALTH WISE",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 326,
+    "hook_pill": "BACHPAN KI PAISE KI SOCH",
+    "setup_pill": "INVISIBLE MONEY SCRIPTS",
+    "escalate_pill": "GHAR SE SIKHI AADATEIN",
+    "panic_pill": "KHARCH YA KHARAB DAR",
+    "twist_kicker": "REWRITE YOUR SCRIPT",
+    "twist_main": "CHOOSE CONSCIOUS HABITS",
+    "cta_kicker": "KAUN SI SOCH BADLI?",
+    "cta_main": "Subscribe to @WealthWise_Suraj",
+    "p1_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_brain_finance.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "p2_imgs": [
+      "ww_hourglass_wealth.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "danger_words": [
+      "डर",
+      "अपराधबोध",
+      "गलत"
+    ],
+    "clue_words": [
+      "बचपन",
+      "सीख",
+      "आदत",
+      "जागरूकता"
+    ],
+    "cta_words": [
+      "कमेंट",
+      "सब्सक्राइब",
+      "वेल्थ"
+    ],
+    "yt_tags": [
+      "money mindset childhood",
+      "money scripts hindi",
+      "money psychology hindi",
+      "wealthwise",
+      "shorts"
+    ],
+    "yt_title": "Bachpan Me Suni Baatein Aaj Aapke Bank Balance Ko Kaise Chalati Hain?",
+    "yt_description": "बचपन में परिवार से सुनी पैसों की बातें कैसे अनजाने में हमारे बड़े होने के फैसले तय करती हैं।\n\nकेवल शिक्षा और जानकारी के लिए — यह वित्तीय सलाह नहीं है।\n\n#wealthwise #hindifinance #moneypsychology #shorts",
+    "beats": {
+      "hook": {
+        "text": "क्या आपने सोचा है कि पैसे कमाने के बाद भी खर्च करने में डर या अचानक उड़ाने की आदत कहां से आती है?"
+      },
+      "setup": {
+        "text": "मनोवैज्ञानिक इसे मनी स्क्रिप्ट कहते हैं — वे अनकही बातें जो हमने बचपन में घर के माहौल से सीखी थीं।"
+      },
+      "escalate": {
+        "text": "कुछ घरों में पैसे को झगड़े की जड़ माना जाता है, तो कुछ में इसे सिर्फ तुरंत खुशी खरीदने का जरिया।"
+      },
+      "panic": {
+        "text": "बिना समझे हम वही पुरानी आदतें पूरी जिंदगी दोहराते रहते हैं, भले आय बदल जाए।"
+      },
+      "twist": {
+        "text": "अपनी पुरानी धारणा को पहचानें और तय करें कि कौन सा नियम आपके आज के जीवन के लिए सच में उपयोगी है।"
+      },
+      "cta": {
+        "text": "पैसों को लेकर घर से सीखी कौन सी अच्छी बात आज भी आपके काम आती है? कमेंट में साझा करें।"
+      }
+    }
+  },
+  {
+    "id": "ww_027_lifestyle_upgrade_after_raise",
+    "lang": "hi",
+    "theme": "money_psychology",
+    "scenes_dir": "wealthwise_scenes",
+    "voice": "hi-IN-MadhurNeural",
+    "host_badge": "SURAJ • WEALTH WISE",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 327,
+    "hook_pill": "BADE GARH AUR GAREEB MIND",
+    "setup_pill": "EXPENSIVE LIFE TRAP",
+    "escalate_pill": "HAR UPGRADE PERMANENT BILL",
+    "panic_pill": "NO TIME OFF ALLOWED",
+    "twist_kicker": "BUY FREEDOM BEFORE UPGRADES",
+    "twist_main": "KEEP FIXED COSTS LOW",
+    "cta_kicker": "FREEDOM YA UPGRADE?",
+    "cta_main": "Subscribe to @WealthWise_Suraj",
+    "p1_imgs": [
+      "ww_hourglass_wealth.jpg",
+      "ww_brain_finance.jpg",
+      "ww_impulse_desk.jpg"
+    ],
+    "p2_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "danger_words": [
+      "फंस",
+      "दबाव",
+      "बिल"
+    ],
+    "clue_words": [
+      "आजादी",
+      "खर्च",
+      "कम",
+      "विकल्प"
+    ],
+    "cta_words": [
+      "कमेंट",
+      "सब्सक्राइब",
+      "वेल्थ"
+    ],
+    "yt_tags": [
+      "fixed cost trap hindi",
+      "wealth building habits",
+      "money psychology hindi",
+      "wealthwise",
+      "shorts"
+    ],
+    "yt_title": "Mehngi Life Style Aapki Naukri Ki Aazadi Kaise Chheen Leti Hai?",
+    "yt_description": "बड़े पक्के खर्चे (Fixed Costs) कैसे इंसान को तनाव भरी नौकरी छोड़ने या जोखिम लेने से रोक देते हैं।\n\nकेवल शिक्षा और जानकारी के लिए — यह वित्तीय सलाह नहीं है।\n\n#wealthwise #hindifinance #moneypsychology #shorts",
+    "beats": {
+      "hook": {
+        "text": "दो लोग बराबर कमाते हैं — फिर भी एक इंसान मनचाहा काम चुन पाता है और दूसरा डर में जीता है, क्यों?"
+      },
+      "setup": {
+        "text": "फर्क कमाई का नहीं, बल्कि महीने के पक्के बंधे हुए खर्चों — किराया, कार और किश्तों — का होता है।"
+      },
+      "escalate": {
+        "text": "जब हर महीने सत्तर परसेंट कमाई पक्के बिलों में बंध जाए, तो आप एक महीने भी ब्रेक लेने से डरते हैं।"
+      },
+      "panic": {
+        "text": "दिखाने में भव्य जीवन कभी-कभी अंदर से सोने के पिंजरे जैसा दबाव बना देता है।"
+      },
+      "twist": {
+        "text": "अपने पक्के मासिक बिल हमेशा कमाई से काफी नीचे रखें — खाली बची रकम ही आपकी असली आजादी खरीदती है।"
+      },
+      "cta": {
+        "text": "क्या कम पक्के खर्च रखना आपको ज्यादा सुरक्षित महसूस कराता है? कमेंट करें और वेल्थ वाइज फॉलो करें।"
+      }
+    }
+  },
+  {
+    "id": "ww_028_anchor_salary_negotiation",
+    "lang": "hi",
+    "theme": "money_psychology",
+    "scenes_dir": "wealthwise_scenes",
+    "voice": "hi-IN-MadhurNeural",
+    "host_badge": "SURAJ • WEALTH WISE",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 328,
+    "hook_pill": "FIRST NUMBER KI POWER",
+    "setup_pill": "ANCHORING AT WORK",
+    "escalate_pill": "PURANI SALARY MAT BATAO",
+    "panic_pill": "VALUE SE NEGOTIATE KARO",
+    "twist_kicker": "RESEARCH MARKET RANGE",
+    "twist_main": "ANCHOR HIGHER POLIETLY",
+    "cta_kicker": "YE TRICK USE KI HAI?",
+    "cta_main": "Subscribe to @WealthWise_Suraj",
+    "p1_imgs": [
+      "ww_golden_stairs.jpg",
+      "ww_impulse_desk.jpg",
+      "ww_hourglass_wealth.jpg"
+    ],
+    "p2_imgs": [
+      "ww_hourglass_wealth.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "danger_words": [
+      "कम",
+      "चूक",
+      "गलती"
+    ],
+    "clue_words": [
+      "रेंज",
+      "कौशल",
+      "बातचीत",
+      "अधिकार"
+    ],
+    "cta_words": [
+      "कमेंट",
+      "सब्सक्राइब",
+      "वेल्थ"
+    ],
+    "yt_tags": [
+      "salary negotiation psychology",
+      "anchoring hindi",
+      "money psychology hindi",
+      "wealthwise",
+      "shorts"
+    ],
+    "yt_title": "Salary Baat Karte Waqt Pehla Number Kyun Sab Kuch Badal Deta Hai?",
+    "yt_description": "इंटरव्यू या सैलरी बातचीत में एंकरिंग इफेक्ट का सही इस्तेमाल कैसे आपकी कमाई बदल सकता है।\n\nकेवल शिक्षा और जानकारी के लिए — यह वित्तीय सलाह नहीं है।\n\n#wealthwise #hindifinance #moneypsychology #shorts",
+    "beats": {
+      "hook": {
+        "text": "नौकरी के इंटरव्यू में जब पूछा जाता है आपकी उम्मीद कितनी है, तो ज्यादातर लोग घबराकर कम बोल देते हैं।"
+      },
+      "setup": {
+        "text": "यहां भी प्राइस एंकरिंग काम करती है — बातचीत में जो पहला नंबर रखा जाता है, पूरा फैसला उसी के आसपास घूमता है।"
+      },
+      "escalate": {
+        "text": "बिना मार्केट रिसर्च के कम नंबर बोल देना अगले तीन से पांच साल की बढ़ोतरी की बेसलाइन नीचे गिरा देता है।"
+      },
+      "panic": {
+        "text": "वही काम करने वाला दूसरा इंसान बेहतर रिसर्च और शांत आत्मविश्वास से बीस परसेंट ज्यादा पा लेता है।"
+      },
+      "twist": {
+        "text": "इंटरव्यू से पहले उस रोल की मार्केट रेंज जानें और हमेशा काम की वैल्यू के हिसाब से मजबूत रेंज रखें।"
+      },
+      "cta": {
+        "text": "सैलरी बातचीत में आपकी सबसे काम की टिप कौन सी रही है? कमेंट करें और वेल्थ वाइज सब्सक्राइब करें।"
+      }
+    }
+  },
+  {
+    "id": "ww_029_sunk_time_dead_projects",
+    "lang": "hi",
+    "theme": "money_psychology",
+    "scenes_dir": "wealthwise_scenes",
+    "voice": "hi-IN-MadhurNeural",
+    "host_badge": "SURAJ • WEALTH WISE",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 329,
+    "hook_pill": "WAQT AUR PAISA DONO",
+    "setup_pill": "WHEN TO WALK AWAY",
+    "escalate_pill": "GALTI MAANNA MUSHKIL HAI",
+    "panic_pill": "AUR TIME JALANA",
+    "twist_kicker": "START WITH CLEAN SLATE",
+    "twist_main": "PUT ENERGY IN WINNERS",
+    "cta_kicker": "KAB CHHODNA SAHI HOTA HAI?",
+    "cta_main": "Subscribe to @WealthWise_Suraj",
+    "p1_imgs": [
+      "ww_brain_finance.jpg",
+      "ww_impulse_desk.jpg",
+      "ww_hourglass_wealth.jpg"
+    ],
+    "p2_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "danger_words": [
+      "गलती",
+      "जाल",
+      "बर्बाद"
+    ],
+    "clue_words": [
+      "समय",
+      "दिशा",
+      "भविष्य",
+      "साहस"
+    ],
+    "cta_words": [
+      "कमेंट",
+      "सब्सक्राइब",
+      "वेल्थ"
+    ],
+    "yt_tags": [
+      "when to quit hindi",
+      "sunk cost time",
+      "money psychology hindi",
+      "wealthwise",
+      "shorts"
+    ],
+    "yt_title": "Galat Kaam Ya Plan Ko Samay Par Band Karna Samajhdari Kyun Hai?",
+    "yt_description": "सिर्फ पैसे नहीं — गलत प्लान में लगा पुराना समय देखकर उसमें फंसते रहने का मनोविज्ञान।\n\nकेवल शिक्षा और जानकारी के लिए — यह वित्तीय सलाह नहीं है।\n\n#wealthwise #hindifinance #moneypsychology #shorts",
+    "beats": {
+      "hook": {
+        "text": "इंसान सिर्फ गलत खर्च से नहीं डरता — वह गलत कोर्स, बेकार प्लान या घाटे की आदत में लगा पुराना वक्त भी नहीं छोड़ पाता।"
+      },
+      "setup": {
+        "text": "दिमाग कहता है दो साल दे दिए हैं, अब छोड़ा तो सब बेकार हो जाएगा — इसलिए एक साल और लगा देते हैं।"
+      },
+      "escalate": {
+        "text": "जबकि बीता हुआ वक्त किसी के रोकने से वापस नहीं आता, केवल आगे आने वाले सालों पर आपका बस है।"
+      },
+      "panic": {
+        "text": "गिरते हुए गड्ढे में और खुदाई करने से बाहर निकलने का रास्ता नहीं बनता।"
+      },
+      "twist": {
+        "text": "हर छह महीने में शांत होकर पूछें — अगर आज शून्य से शुरू करूं, तो क्या मैं फिर यही चुनूंगा?"
+      },
+      "cta": {
+        "text": "क्या आपने कभी गलत रास्ता छोड़कर सही दिशा में नई शुरुआत की है? कमेंट में अनुभव लिखें।"
+      }
+    }
+  },
+  {
+    "id": "ww_030_boring_wealth_rule",
+    "lang": "hi",
+    "theme": "money_psychology",
+    "scenes_dir": "wealthwise_scenes",
+    "voice": "hi-IN-MadhurNeural",
+    "host_badge": "SURAJ • WEALTH WISE",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 330,
+    "hook_pill": "BORING PAISA HI TIKTA HAI",
+    "setup_pill": "BRAIN HATES BORING PLANS",
+    "escalate_pill": "THRILL = RISKY SHORTCUTS",
+    "panic_pill": "SIMPLE SYSTEM WINS",
+    "twist_kicker": "KEEP THRILL IN HOBBIES",
+    "twist_main": "MAKE MONEY ROUTINE BORING",
+    "cta_kicker": "BORING YA THRILLING?",
+    "cta_main": "Subscribe to @WealthWise_Suraj",
+    "p1_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_brain_finance.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "p2_imgs": [
+      "ww_hourglass_wealth.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "danger_words": [
+      "जुआ",
+      "चमक",
+      "शॉर्टकट"
+    ],
+    "clue_words": [
+      "नियमित",
+      "शांत",
+      "बोरिंग",
+      "सिस्टम"
+    ],
+    "cta_words": [
+      "कमेंट",
+      "सब्सक्राइब",
+      "वेल्थ"
+    ],
+    "yt_tags": [
+      "boring wealth hindi",
+      "consistent money habits",
+      "money psychology hindi",
+      "wealthwise",
+      "shorts"
+    ],
+    "yt_title": "Paise Badhane Ka Asli Tarika Itna Boring Kyun Hota Hai?",
+    "yt_description": "क्यों हमारा दिमाग डोपामिन की तलाश में बोरिंग लेकिन कारगर आदतों से भागकर शॉर्टकट चुनता है।\n\nकेवल शिक्षा और जानकारी के लिए — यह वित्तीय सलाह नहीं है।\n\n#wealthwise #hindifinance #moneypsychology #shorts",
+    "beats": {
+      "hook": {
+        "text": "महीने की पक्की बचत, खर्च कम रखना और धीरे-धीरे कौशल बढ़ाना — आखिर ये तरीके इतने बोरिंग क्यों लगते हैं?"
+      },
+      "setup": {
+        "text": "क्योंकि इंसान का दिमाग रोज नया रोमांच और तुरंत नतीजे चाहता है, जिसे चमकदार शॉर्टकट आसानी से बेचते हैं।"
+      },
+      "escalate": {
+        "text": "जब आप पैसों में रोमांच ढूंढते हैं, तो अनजाने में जोखिम भरे दाव और महंगे शौक में उलझ जाते हैं।"
+      },
+      "panic": {
+        "text": "जबकि सबसे मजबूत आर्थिक स्थिति हमेशा शांत, नियमित और थोड़ी उबाऊ आदतों से ही बनती है।"
+      },
+      "twist": {
+        "text": "रोमांच और मस्ती खेल, यात्रा या कला में रखें — अपने पैसों के सिस्टम को बिल्कुल शांत और नियमित चलने दें।"
+      },
+      "cta": {
+        "text": "आप अपनी कौन सी शांत आदत पर साल भर डटे रहने वाले हैं? कमेंट करें और वेल्थ वाइज सब्सक्राइब करें।"
+      }
     }
   }
 ]

@@ -8,7 +8,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-DEFAULT_REPO = os.environ.get("GITHUB_REPOSITORY", "slnsurajkrsuman-maker/wealthwise-suraj")
+DEFAULT_REPO = os.environ.get("GITHUB_REPOSITORY", "mb8595114-afk/wealthwise-suraj")
 CHANNEL_ID = "UCj-N9ruZT-znTWPp1c_q6SQ"
 CHANNEL_HANDLE = "@WealthWise_Suraj"
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
@@ -214,6 +214,12 @@ def main():
     args = ap.parse_args()
 
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    if not token:
+        try:
+            import cleanup_published_storage as CPS
+            token = CPS.resolve_repo_token(args.repo, None)
+        except Exception:
+            pass
     runs, issues, gh_err = fetch_github_status(args.repo, token)
     rss_entries, rss_err = fetch_youtube_rss(CHANNEL_ID)
     queues = inspect_local_queues()

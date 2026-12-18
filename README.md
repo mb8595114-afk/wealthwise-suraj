@@ -8,14 +8,14 @@ Behavioral Finance & Money Psychology Shorts + Long-Form Documentary automation 
 * **Audience Timing Optimizer (`audience_timing_optimizer.py`):** Starts on `global_mindset` (`14:00 UTC` & `18:00 UTC` Shorts; `16:30 UTC` Tue/Thu/Sat Longs) and automatically shifts to the highest-performing hour window once `>= 5` videos and `>= 25` views are observed.
 
 ## Connect GitHub & YouTube OAuth
-> **GitHub ToS Note:** GitHub allows one free personal account per person—push this to a dedicated repository under your existing account (`slnsurajkrsuman-maker/wealthwise-suraj`) rather than creating another free personal GitHub account.
+- Repository: **`mb8595114-afk/wealthwise-suraj`** (`Private`)
 
-1. Push to a dedicated repository (e.g. `slnsurajkrsuman-maker/wealthwise-suraj`).
+1. Push to a dedicated private repository (e.g. `mb8595114-afk/wealthwise-suraj`).
 2. Run once locally with your Google Cloud `client_secret.json` (selecting **`Wealth Wise` / `@WealthWise_Suraj`** on the consent screen):
    ```powershell
-   python upload_youtube.py --auth-only --reauth --client-secrets client_secret.json --sync-gh-repo slnsurajkrsuman-maker/wealthwise-suraj
+   python upload_youtube.py --auth-only --reauth --client-secrets client_secret.json --sync-gh-repo mb8595114-afk/wealthwise-suraj
    ```
 3. Optional once OAuth is approved for public uploads:
    ```powershell
-   gh variable set YT_PRIVACY --body "public" -R slnsurajkrsuman-maker/wealthwise-suraj
+   gh variable set YT_PRIVACY --body "public" -R mb8595114-afk/wealthwise-suraj
    ```

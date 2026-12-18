@@ -53,14 +53,22 @@ jobs:
         run: |
           python cloud_run_next.py --mode long --bank long_topics_bank.json --state long_topics_state.json
 
-      - name: Upload rendered Long Video, Thumbnail & Metadata Artifact
+      - name: Upload Thumbnail & Metadata Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: youtube-long-wealthwise-meta-${{ github.run_number }}
+          path: |
+            ready-to-upload-long/**/thumbnail.jpg
+            ready-to-upload-long/**/youtube_upload_pack.md
+          retention-days: 1
+
+      - name: Upload rendered Long Video Artifact (only on failure for recovery)
+        if: failure()
         uses: actions/upload-artifact@v4
         with:
           name: youtube-long-wealthwise-${{ github.run_number }}
-          path: |
-            ready-to-upload-long/**/long_video.mp4
-            ready-to-upload-long/**/thumbnail.jpg
-            ready-to-upload-long/**/youtube_upload_pack.md
+          path: ready-to-upload-long/**/long_video.mp4
+          if-no-files-found: ignore
           retention-days: 1
 
       - name: Commit updated long topic state & duplicate prevention ledger
