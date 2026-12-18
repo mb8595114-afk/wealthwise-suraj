@@ -1,0 +1,28 @@
+{
+  "channel_id": "UCj-N9ruZT-znTWPp1c_q6SQ",
+  "handle": "@WealthWise_Suraj",
+  "last_checked": "2026-12-18",
+  "timing_profile": "global_mindset",
+  "daily_shorts_mode": "auto",
+  "baseline_shorts_per_day": 2,
+  "max_shorts_per_day": 3,
+  "boost_rules": {
+    "min_shorts_avg_view_pct": 70.0,
+    "min_engagement_rate_pct": 4.0
+  },
+  "observed_metrics": {
+    "lifetime_views": 1,
+    "estimated_minutes_watched": 0,
+    "avg_view_duration_sec": 0,
+    "overall_avg_view_pct": 0.0,
+    "shorts_feed_avg_view_pct": 0.0,
+    "shorts_feed_views": 0,
+    "yt_search_avg_view_pct": 0.0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "engagement_rate_pct": 0.0,
+    "subscribers": 59
+  },
+  "decision_note": "Target audience: Behavioral Finance & Money Psychology (English, Global + US/India). Run 2 Shorts/day (14:00 UTC / 7:30 PM IST & 18:00 UTC / 11:30 PM IST) + Tue/Thu/Sat 16:30 UTC Long Videos until Shorts retention crosses 70%+, then auto-unlock 3rd daily slot (00:30 UTC)."
+}
