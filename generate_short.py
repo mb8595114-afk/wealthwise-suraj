@@ -68,6 +68,7 @@ def _render_beat(
         danger=danger,
         clue=clue,
         cta=cta,
+        lang=cfg.get("lang", "en"),
     )
 
     plate_rel = f"assets/plates/1440x2560_{b.get('grade', 'gold')}_{b['img']}"
@@ -116,7 +117,8 @@ def _render_beat(
             f"drawtext=fontfile=assets/fonts/FreeSansBold.ttf:expansion=none:text='{cta_main}':x=(w-text_w)/2:y=1662:fontsize=34:fontcolor=0xFDE68A",
         ])
 
-    filters.append(f"ass={ass_rel}:fontsdir=assets/fonts")
+    ass_filter = f"ass={ass_rel}" if cfg.get("lang", "en") == "hi" else f"ass={ass_rel}:fontsdir=assets/fonts"
+    filters.append(ass_filter)
     vf_body = ",".join(filters)
 
     logo_badge = "assets/host_logo_54.jpg"

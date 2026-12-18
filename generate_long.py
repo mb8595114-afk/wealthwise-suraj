@@ -40,6 +40,7 @@ def _render_segment(
         danger=danger,
         clue=clue,
         cta=cta,
+        lang=b.get("lang", "en"),
     )
 
     plate_rel = f"assets/plates/2240x1260_{b.get('grade', 'gold')}_{b['img']}"
@@ -84,7 +85,8 @@ def _render_segment(
             f"drawtext=fontfile=assets/fonts/FreeSansBold.ttf:expansion=none:text='{headline}':x=(w-text_w)/2:y=194:fontsize=44:fontcolor=0xFFFFFF:enable='between(t,0.12,3.4)'",
         ])
 
-    filters.append(f"ass={ass_rel}:fontsdir=assets/fonts")
+    ass_filter = f"ass={ass_rel}" if b.get("lang", "en") == "hi" else f"ass={ass_rel}:fontsdir=assets/fonts"
+    filters.append(ass_filter)
     vf_body = ",".join(filters)
     host_badge = "assets/host_badge.jpg"
     has_badge = os.path.exists(os.path.join(proj, host_badge))
@@ -178,6 +180,8 @@ async def run_pipeline(cfg_path: str, out_dir: str, offline: bool = False) -> tu
         E.bake_plate(proj, img, grade, 2240, 1260)
 
     workers = min(3, max(1, os.cpu_count() or 2))
+    for seg in timeline:
+        seg["cfg"].setdefault("lang", cfg.get("lang", "en"))
     with ThreadPoolExecutor(max_workers=workers) as pool:
         futs = [pool.submit(_render_segment, proj, seg, len(timeline), danger, clue, cta) for seg in timeline]
         seg_paths = [fut.result() for fut in futs]

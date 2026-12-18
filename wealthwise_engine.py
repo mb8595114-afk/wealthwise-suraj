@@ -298,8 +298,11 @@ def write_segment_ass(
     danger: set[str],
     clue: set[str],
     cta: set[str],
+    lang: str = "en",
 ) -> None:
     """Write word-by-word color-highlighted ASS captions."""
+    font_name = ("Nirmala UI" if platform.system() == "Windows" else "Noto Sans Devanagari") if lang == "hi" else "FreeSans"
+    spacing = "0" if lang == "hi" else "0.4"
     groups: list[list[dict]] = []
     cur: list[dict] = []
     for i, w in enumerate(words):
@@ -319,7 +322,7 @@ def write_segment_ass(
         "",
         "[V4+ Styles]",
         "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-        f"Style: Default,FreeSans,{font_size},&H00FFFFFF,&H0000D7FF,&H00080C14,&H50060A12,1,0,0,0,100,100,0.4,0,4,14,0,2,{margin_lr},{margin_lr},{margin_v},1",
+        f"Style: Default,{font_name},{font_size},&H00FFFFFF,&H0000D7FF,&H00080C14,&H50060A12,1,0,0,0,100,100,{spacing},0,4,14,0,2,{margin_lr},{margin_lr},{margin_v},1",
         "",
         "[Events]",
         "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
