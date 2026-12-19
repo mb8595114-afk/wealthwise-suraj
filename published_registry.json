@@ -67,6 +67,17 @@
       "publish_verified": true,
       "verified_via": "youtube_videos_insert_api",
       "published_at_utc": "2026-12-19T12:44:40.910687+00:00"
+    },
+    {
+      "topic_id": "ww_long_02_dark_psychology_of_marketing",
+      "mode": "long",
+      "yt_title": "4 Psychological Tricks Jo Companies Aapse Zyada Kharch Karwane Ke Liye Use Karti Hain",
+      "youtube_video_id": "GhfcpQdDqow",
+      "youtube_url": "https://www.youtube.com/watch?v=GhfcpQdDqow",
+      "privacy": "public",
+      "publish_verified": true,
+      "verified_via": "youtube_videos_insert_api",
+      "published_at_utc": "2026-12-19T15:04:17.872700+00:00"
     }
   ]
 }
