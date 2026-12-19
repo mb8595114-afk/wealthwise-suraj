@@ -56,6 +56,17 @@
       "publish_verified": true,
       "verified_via": "youtube_videos_insert_api",
       "published_at_utc": "2026-12-18T15:30:03.336460+00:00"
+    },
+    {
+      "topic_id": "ww_status_trap_invisible_wealth",
+      "mode": "short",
+      "yt_title": "Ameer Dikhne Ka Shauk Insan Ko Garib Kaise Banata Hai?",
+      "youtube_video_id": "hhTW4KABOwg",
+      "youtube_url": "https://www.youtube.com/watch?v=hhTW4KABOwg",
+      "privacy": "public",
+      "publish_verified": true,
+      "verified_via": "youtube_videos_insert_api",
+      "published_at_utc": "2026-12-19T12:44:40.910687+00:00"
     }
   ]
 }
