@@ -122,6 +122,17 @@
       "publish_verified": true,
       "verified_via": "youtube_videos_insert_api",
       "published_at_utc": "2026-12-21T08:24:43.818457+00:00"
+    },
+    {
+      "topic_id": "ww_scarcity_mindset_loop",
+      "mode": "short",
+      "yt_title": "Paise Ki Tension Dimag Ki Sochne Ki Shakti Kaise Kam Karti Hai?",
+      "youtube_video_id": "9riFCI6iIDI",
+      "youtube_url": "https://www.youtube.com/watch?v=9riFCI6iIDI",
+      "privacy": "public",
+      "publish_verified": true,
+      "verified_via": "youtube_videos_insert_api",
+      "published_at_utc": "2026-12-21T12:55:00.381948+00:00"
     }
   ]
 }
