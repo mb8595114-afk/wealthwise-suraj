@@ -177,6 +177,17 @@
       "publish_verified": true,
       "verified_via": "youtube_videos_insert_api",
       "published_at_utc": "2026-12-22T15:16:29.389443+00:00"
+    },
+    {
+      "topic_id": "ww_014_zero_cost_emi_myth",
+      "mode": "short",
+      "yt_title": "Zero Percent EMI Me Bhi Aap Zyada Paise Kaise De Dete Hain?",
+      "youtube_video_id": "cs5qgBNe_S8",
+      "youtube_url": "https://www.youtube.com/watch?v=cs5qgBNe_S8",
+      "privacy": "public",
+      "publish_verified": true,
+      "verified_via": "youtube_videos_insert_api",
+      "published_at_utc": "2026-12-22T15:45:44.339227+00:00"
     }
   ]
 }
