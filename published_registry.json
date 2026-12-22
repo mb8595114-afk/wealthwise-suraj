@@ -166,6 +166,17 @@
       "publish_verified": true,
       "verified_via": "youtube_videos_insert_api",
       "published_at_utc": "2026-12-22T12:54:45.927315+00:00"
+    },
+    {
+      "topic_id": "ww_long_03_rewire_brain_for_patience",
+      "mode": "long",
+      "yt_title": "Compounding Ka Asli Secret: Shuruat Me Mehnat Bekar Kyun Lagti Hai?",
+      "youtube_video_id": "ct8wKxmTBjc",
+      "youtube_url": "https://www.youtube.com/watch?v=ct8wKxmTBjc",
+      "privacy": "public",
+      "publish_verified": true,
+      "verified_via": "youtube_videos_insert_api",
+      "published_at_utc": "2026-12-22T15:16:29.389443+00:00"
     }
   ]
 }
