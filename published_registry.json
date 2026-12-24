@@ -243,6 +243,17 @@
       "publish_verified": true,
       "verified_via": "youtube_videos_insert_api",
       "published_at_utc": "2026-12-24T15:14:18.662414+00:00"
+    },
+    {
+      "topic_id": "ww_019_salaried_payday_high",
+      "mode": "short",
+      "yt_title": "Salary Aane Ke 5 Din Me Hi Aadha Paisa Kaise Gayab Ho Jata Hai?",
+      "youtube_video_id": "7JdEd1wPDdA",
+      "youtube_url": "https://www.youtube.com/watch?v=7JdEd1wPDdA",
+      "privacy": "public",
+      "publish_verified": true,
+      "verified_via": "youtube_videos_insert_api",
+      "published_at_utc": "2026-12-24T15:44:35.058383+00:00"
     }
   ]
 }
