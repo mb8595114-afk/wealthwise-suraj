@@ -221,6 +221,17 @@
       "publish_verified": true,
       "verified_via": "youtube_videos_insert_api",
       "published_at_utc": "2026-12-24T08:02:08.317823+00:00"
+    },
+    {
+      "topic_id": "ww_018_endowment_effect_clutter",
+      "mode": "short",
+      "yt_title": "Jo Cheez Kabhi Use Nahi Hoti Use Bechna Mushkil Kyun Lagta Hai?",
+      "youtube_video_id": "Yu5Ddab7eYE",
+      "youtube_url": "https://www.youtube.com/watch?v=Yu5Ddab7eYE",
+      "privacy": "public",
+      "publish_verified": true,
+      "verified_via": "youtube_videos_insert_api",
+      "published_at_utc": "2026-12-24T12:52:52.886108+00:00"
     }
   ]
 }
