@@ -265,6 +265,17 @@
       "publish_verified": true,
       "verified_via": "youtube_videos_insert_api",
       "published_at_utc": "2026-12-25T08:04:21.844975+00:00"
+    },
+    {
+      "topic_id": "ww_021_round_number_pricing",
+      "mode": "short",
+      "yt_title": "Why Almost Every Price Ends in 99 (Left-Digit Bias Explained)",
+      "youtube_video_id": "M-oMku9-_uI",
+      "youtube_url": "https://www.youtube.com/watch?v=M-oMku9-_uI",
+      "privacy": "public",
+      "publish_verified": true,
+      "verified_via": "youtube_videos_insert_api",
+      "published_at_utc": "2026-12-25T12:47:48.144591+00:00"
     }
   ]
 }
