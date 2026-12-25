@@ -2230,5 +2230,1205 @@
         "text": "Which quiet money habit will you stick with all year? Comment below and subscribe to WealthWise Suraj."
       }
     }
+  },
+  {
+    "id": "ww_decoy_coffee_effect",
+    "lang": "en",
+    "theme": "money_psychology",
+    "scenes_dir": "wealthwise_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "WEALTH WISE • PSYCHOLOGY",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 701,
+    "hook_pill": "MENU MIND TRICK",
+    "setup_pill": "THREE CUP SIZES",
+    "escalate_pill": "THE DECOY OPTION",
+    "panic_pill": "WHY LARGE WINS",
+    "twist_kicker": "ASYMMETRIC DOMINANCE",
+    "twist_main": "MEDIUM EXISTS FOR LARGE",
+    "cta_kicker": "EVER FALL FOR THIS?",
+    "cta_main": "Subscribe to @WealthWise_Suraj",
+    "p1_imgs": [
+      "ww_brain_finance.jpg",
+      "ww_impulse_desk.jpg",
+      "ww_hourglass_wealth.jpg"
+    ],
+    "p2_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "visual_queries": [
+      "coffee shop menu",
+      "espresso cup",
+      "cafe counter",
+      "coffee beans",
+      "notebook cafe",
+      "host"
+    ],
+    "danger_words": [
+      "trick",
+      "trap"
+    ],
+    "clue_words": [
+      "decoy",
+      "medium",
+      "large"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wealthwise"
+    ],
+    "yt_tags": [
+      "decoy effect",
+      "money psychology",
+      "spending habits",
+      "wealthwise",
+      "shorts"
+    ],
+    "yt_title": "The Decoy Effect: Why You Always Pick the Large Cup",
+    "yt_description": "Menu pricing uses a middle decoy option to make the biggest price feel like a bargain.\n\nEducational psychology content only — not personal financial advice.\n\n#moneypsychology #spendinghabits #wealthwise #shorts",
+    "beats": {
+      "hook": {
+        "text": "Notice how the medium coffee costs almost the same as the large? That is no accident."
+      },
+      "setup": {
+        "text": "Cafes and cinemas know most buyers hesitate at the highest sticker price alone."
+      },
+      "escalate": {
+        "text": "So they add a poorly priced middle size called a decoy purely to reshape comparison."
+      },
+      "panic": {
+        "text": "Next to that awkward middle option, paying a tiny bit extra for large feels unmistakably smart."
+      },
+      "twist": {
+        "text": "Behavioral researchers call this asymmetric dominance—you compare sideways instead of asking if you need large."
+      },
+      "cta": {
+        "text": "Have you ever upgraded just because of the price gap? Comment below and subscribe to Wealth Wise."
+      }
+    }
+  },
+  {
+    "id": "ww_cashless_pain_of_paying",
+    "lang": "en",
+    "theme": "money_psychology",
+    "scenes_dir": "wealthwise_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "WEALTH WISE • PSYCHOLOGY",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 702,
+    "hook_pill": "TAPPING FEELS FREE",
+    "setup_pill": "NO PAIN OF PAYING",
+    "escalate_pill": "CARD VS PAPER CASH",
+    "panic_pill": "QUIET OVERSPENDING",
+    "twist_kicker": "FRICTION CHANGES CHOICE",
+    "twist_main": "MAKE SPENDING VISIBLE",
+    "cta_kicker": "CASH OR CARD?",
+    "cta_main": "Subscribe to @WealthWise_Suraj",
+    "p1_imgs": [
+      "ww_brain_finance.jpg",
+      "ww_impulse_desk.jpg",
+      "ww_hourglass_wealth.jpg"
+    ],
+    "p2_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "visual_queries": [
+      "contactless payment",
+      "paper banknotes",
+      "wallet cash",
+      "shopping checkout",
+      "piggy bank",
+      "host"
+    ],
+    "danger_words": [
+      "hurts",
+      "overspending"
+    ],
+    "clue_words": [
+      "cash",
+      "card",
+      "friction"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wealthwise"
+    ],
+    "yt_tags": [
+      "pain of paying",
+      "cashless",
+      "spending psychology",
+      "wealthwise",
+      "shorts"
+    ],
+    "yt_title": "Why Tapping a Card Hurts Less Than Handing Over Cash",
+    "yt_description": "Psychology studies show physical cash activates the brain's pain center far more strongly than digital taps.\n\nEducational psychology content only — not personal financial advice.\n\n#moneypsychology #spendinghabits #wealthwise #shorts",
+    "beats": {
+      "hook": {
+        "text": "Ever wonder why handing over cash feels heavier than tapping your phone for the exact same price?"
+      },
+      "setup": {
+        "text": "Economists call that real feeling the pain of paying—a natural built-in brake on impulse spending."
+      },
+      "escalate": {
+        "text": "When bills leave your hand, your brain immediately registers a tangible loss right in the moment."
+      },
+      "panic": {
+        "text": "Digital taps, saved cards, and QR codes remove that sensory pause, letting totals quietly stack up."
+      },
+      "twist": {
+        "text": "Simple habit shift: track weekly discretionary totals in one visible note so the brake turns back on."
+      },
+      "cta": {
+        "text": "Do you spend less when carrying cash? Comment yes or no and subscribe to Wealth Wise."
+      }
+    }
+  },
+  {
+    "id": "ww_mental_accounting_bonus",
+    "lang": "en",
+    "theme": "money_psychology",
+    "scenes_dir": "wealthwise_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "WEALTH WISE • PSYCHOLOGY",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 703,
+    "hook_pill": "SAME MONEY, TWO RULES",
+    "setup_pill": "FOUND MONEY BIAS",
+    "escalate_pill": "SALARY VS BONUS",
+    "panic_pill": "EASY COME EASY GO",
+    "twist_kicker": "RICHARD THALER RULE",
+    "twist_main": "ALL DOLLARS ARE EQUAL",
+    "cta_kicker": "HOW DO YOU USE BONUSES?",
+    "cta_main": "Subscribe to @WealthWise_Suraj",
+    "p1_imgs": [
+      "ww_brain_finance.jpg",
+      "ww_impulse_desk.jpg",
+      "ww_hourglass_wealth.jpg"
+    ],
+    "p2_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "visual_queries": [
+      "office paycheck",
+      "gift envelope",
+      "shopping bags",
+      "desk calendar",
+      "savings notebook",
+      "host"
+    ],
+    "danger_words": [
+      "blow",
+      "bias"
+    ],
+    "clue_words": [
+      "bonus",
+      "salary",
+      "equal"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wealthwise"
+    ],
+    "yt_tags": [
+      "mental accounting",
+      "money habits",
+      "behavioral economics",
+      "wealthwise",
+      "shorts"
+    ],
+    "yt_title": "Why People Blow Work Bonuses Faster Than Regular Salary",
+    "yt_description": "Mental accounting causes the brain to treat 'found money' differently from earned paychecks even though every dollar is identical.\n\nEducational psychology content only — not personal financial advice.\n\n#moneypsychology #spendinghabits #wealthwise #shorts",
+    "beats": {
+      "hook": {
+        "text": "Why do careful savers spend a surprise bonus in one weekend while guarding their regular salary?"
+      },
+      "setup": {
+        "text": "Psychologists call it mental accounting—your mind labels money differently depending on where it arrived from."
+      },
+      "escalate": {
+        "text": "Paychecks feel earned through hard hours, so your brain protects them like precious effort."
+      },
+      "panic": {
+        "text": "Bonuses, tax refunds, and cash gifts get stamped as play money, lowering your normal caution immediately."
+      },
+      "twist": {
+        "text": "The reality is simple: money is completely interchangeable once it lands in your account."
+      },
+      "cta": {
+        "text": "Next time extra cash arrives, pause for seventy-two hours before assigning it. Comment below and subscribe to Wealth Wise."
+      }
+    }
+  },
+  {
+    "id": "ww_scarcity_countdown_timer",
+    "lang": "en",
+    "theme": "money_psychology",
+    "scenes_dir": "wealthwise_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "WEALTH WISE • PSYCHOLOGY",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 704,
+    "hook_pill": "ONLY 10 MINUTES LEFT",
+    "setup_pill": "FAKE URGENCY TRAP",
+    "escalate_pill": "PANIC OVER LOGIC",
+    "panic_pill": "FEAR OF MISSING OUT",
+    "twist_kicker": "PAUSE BEFORE CLICK",
+    "twist_main": "REFRESH AND WAIT",
+    "cta_kicker": "EVER REGRET A FLASH SALE?",
+    "cta_main": "Subscribe to @WealthWise_Suraj",
+    "p1_imgs": [
+      "ww_brain_finance.jpg",
+      "ww_impulse_desk.jpg",
+      "ww_hourglass_wealth.jpg"
+    ],
+    "p2_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "visual_queries": [
+      "stopwatch clock",
+      "online shopping",
+      "smartphone screen",
+      "delivery box",
+      "calm window",
+      "host"
+    ],
+    "danger_words": [
+      "panic",
+      "urgent"
+    ],
+    "clue_words": [
+      "timer",
+      "fomo",
+      "wait"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wealthwise"
+    ],
+    "yt_tags": [
+      "countdown timer",
+      "fomo spending",
+      "dark patterns",
+      "wealthwise",
+      "shorts"
+    ],
+    "yt_title": "Why Fake Countdown Timers Force You to Click Buy",
+    "yt_description": "Urgency triggers fear of missing out, shrinking your deliberate thinking window in seconds.\n\nEducational psychology content only — not personal financial advice.\n\n#moneypsychology #spendinghabits #wealthwise #shorts",
+    "beats": {
+      "hook": {
+        "text": "When a glowing timer says only two left in stock, why does your heart suddenly speed up?"
+      },
+      "setup": {
+        "text": "That countdown exploits scarcity bias—your brain treats losing a chance as worse than missing a bargain."
+      },
+      "escalate": {
+        "text": "Urgency deliberately shrinks your reflection window so emotional reflex overrides calm comparison."
+      },
+      "panic": {
+        "text": "Many online timers even reset automatically the next morning with identical prices still available."
+      },
+      "twist": {
+        "text": "The calm antidote: close the tab and revisit the item tomorrow with fresh eyes."
+      },
+      "cta": {
+        "text": "What flash sale caught you off guard? Comment below and subscribe to Wealth Wise."
+      }
+    }
+  },
+  {
+    "id": "ww_diderot_effect_upgrade",
+    "lang": "en",
+    "theme": "money_psychology",
+    "scenes_dir": "wealthwise_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "WEALTH WISE • PSYCHOLOGY",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 705,
+    "hook_pill": "ONE BUY, FIVE MORE",
+    "setup_pill": "UPGRADE CHAIN REACTION",
+    "escalate_pill": "EVERYTHING LOOKS OLD",
+    "panic_pill": "THE HIDDEN SPIRAL",
+    "twist_kicker": "1769 FRENCH ESSAY",
+    "twist_main": "EXPECT THE RIPPLE",
+    "cta_kicker": "WHAT TRIGGERED YOURS?",
+    "cta_main": "Subscribe to @WealthWise_Suraj",
+    "p1_imgs": [
+      "ww_brain_finance.jpg",
+      "ww_impulse_desk.jpg",
+      "ww_hourglass_wealth.jpg"
+    ],
+    "p2_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "visual_queries": [
+      "modern living room",
+      "luxury wristwatch",
+      "new sneakers",
+      "home desk setup",
+      "minimalist room",
+      "host"
+    ],
+    "danger_words": [
+      "spiral",
+      "chain"
+    ],
+    "clue_words": [
+      "diderot",
+      "upgrade",
+      "ripple"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wealthwise"
+    ],
+    "yt_tags": [
+      "diderot effect",
+      "lifestyle creep",
+      "money psychology",
+      "wealthwise",
+      "shorts"
+    ],
+    "yt_title": "The Diderot Effect: How One Upgrade Triggers Five More",
+    "yt_description": "Buying one shiny new item makes everything around it look suddenly outdated, sparking a chain reaction of spending.\n\nEducational psychology content only — not personal financial advice.\n\n#moneypsychology #spendinghabits #wealthwise #shorts",
+    "beats": {
+      "hook": {
+        "text": "Ever buy one new jacket—and suddenly decide your shoes, bag, and watch all look terrible?"
+      },
+      "setup": {
+        "text": "Philosopher Denis Diderot named this chain reaction after a gift robe made his whole room look worn out."
+      },
+      "escalate": {
+        "text": "Psychologists today call it the Diderot effect: one upgrade resets your entire baseline of satisfaction."
+      },
+      "panic": {
+        "text": "That is why a single small purchase often quietly snowballs into a month of unplanned accessories."
+      },
+      "twist": {
+        "text": "Before buying an upgrade, ask what else it will tempt you to replace next."
+      },
+      "cta": {
+        "text": "What one purchase kicked off a shopping spiral for you? Comment below and subscribe to Wealth Wise."
+      }
+    }
+  },
+  {
+    "id": "ww_ikea_effect_attachment",
+    "lang": "en",
+    "theme": "money_psychology",
+    "scenes_dir": "wealthwise_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "WEALTH WISE • PSYCHOLOGY",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 706,
+    "hook_pill": "EFFORT TRICKS VALUE",
+    "setup_pill": "THE IKEA EFFECT",
+    "escalate_pill": "EMOTIONAL PRICING",
+    "panic_pill": "SUNK EFFORT BIAS",
+    "twist_kicker": "STEP BACK & COMPARE",
+    "twist_main": "VALUE TIME SEPARATELY",
+    "cta_kicker": "EVER OVERVALUE A PROJECT?",
+    "cta_main": "Subscribe to @WealthWise_Suraj",
+    "p1_imgs": [
+      "ww_brain_finance.jpg",
+      "ww_impulse_desk.jpg",
+      "ww_hourglass_wealth.jpg"
+    ],
+    "p2_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "visual_queries": [
+      "wooden furniture",
+      "screwdriver tools",
+      "home workshop",
+      "price tag",
+      "notepad pen",
+      "host"
+    ],
+    "danger_words": [
+      "overpay",
+      "distorts"
+    ],
+    "clue_words": [
+      "effort",
+      "ikea",
+      "value"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wealthwise"
+    ],
+    "yt_tags": [
+      "ikea effect",
+      "behavioral finance",
+      "cognitive bias",
+      "wealthwise",
+      "shorts"
+    ],
+    "yt_title": "Why We Overpay for Things We Help Build Ourselves",
+    "yt_description": "Effort creates emotional attachment, distorting how honestly we judge real market value.\n\nEducational psychology content only — not personal financial advice.\n\n#moneypsychology #spendinghabits #wealthwise #shorts",
+    "beats": {
+      "hook": {
+        "text": "Why does something you spent hours assembling feel worth twice as much as an identical ready-made one?"
+      },
+      "setup": {
+        "text": "Behavioral scientists proved this with the IKEA effect—human effort inflates perceived value automatically."
+      },
+      "escalate": {
+        "text": "That pride feels wonderful for hobbies, yet it can cloud judgment with big money choices."
+      },
+      "panic": {
+        "text": "People hold onto draining projects, old repairs, or pricey setups simply because they poured sweat into them."
+      },
+      "twist": {
+        "text": "Healthy check: compare the current cost against starting fresh today with zero emotional history."
+      },
+      "cta": {
+        "text": "Have you ever kept repairing something past its time? Comment below and subscribe to Wealth Wise."
+      }
+    }
+  },
+  {
+    "id": "ww_endowment_effect_selling",
+    "lang": "en",
+    "theme": "money_psychology",
+    "scenes_dir": "wealthwise_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "WEALTH WISE • PSYCHOLOGY",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 707,
+    "hook_pill": "OWNERSHIP INFLATES PRICE",
+    "setup_pill": "BUYER VS SELLER GAP",
+    "escalate_pill": "LOSS AVERSION BRAIN",
+    "panic_pill": "CLUTTER COSTS SPACE",
+    "twist_kicker": "ASK THE REVERSE",
+    "twist_main": "WOULD I BUY IT TODAY?",
+    "cta_kicker": "HARDEST THING TO SELL?",
+    "cta_main": "Subscribe to @WealthWise_Suraj",
+    "p1_imgs": [
+      "ww_brain_finance.jpg",
+      "ww_impulse_desk.jpg",
+      "ww_hourglass_wealth.jpg"
+    ],
+    "p2_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "visual_queries": [
+      "vintage camera",
+      "garage clutter",
+      "storage boxes",
+      "clean shelf",
+      "open notebook",
+      "host"
+    ],
+    "danger_words": [
+      "loss",
+      "clutter"
+    ],
+    "clue_words": [
+      "ownership",
+      "seller",
+      "reverse"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wealthwise"
+    ],
+    "yt_tags": [
+      "endowment effect",
+      "loss aversion",
+      "money psychology",
+      "wealthwise",
+      "shorts"
+    ],
+    "yt_title": "Why Selling Your Own Stuff Feels Worth Twice the Price",
+    "yt_description": "Once you own an object, loss aversion instantly inflates what you think a stranger should pay for it.\n\nEducational psychology content only — not personal financial advice.\n\n#moneypsychology #spendinghabits #wealthwise #shorts",
+    "beats": {
+      "hook": {
+        "text": "Why would you pay fifty dollars for a jacket, yet refuse to sell your own identical one for eighty?"
+      },
+      "setup": {
+        "text": "Daniel Kahneman demonstrated this as the endowment effect—simply owning something raises its emotional price tag."
+      },
+      "escalate": {
+        "text": "Your brain experiences selling as a painful loss rather than gaining flexible cash and clean space."
+      },
+      "panic": {
+        "text": "That gap explains why spare electronics and unused gear lose value gathering dust inside closets."
+      },
+      "twist": {
+        "text": "Flip the question: if you did not own this today, would you buy it at this exact price?"
+      },
+      "cta": {
+        "text": "What unused item sits in your closet right now? Comment below and subscribe to Wealth Wise."
+      }
+    }
+  },
+  {
+    "id": "ww_halo_effect_packaging",
+    "lang": "en",
+    "theme": "money_psychology",
+    "scenes_dir": "wealthwise_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "WEALTH WISE • PSYCHOLOGY",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 708,
+    "hook_pill": "LOOKS EXPENSIVE",
+    "setup_pill": "THE HALO EFFECT",
+    "escalate_pill": "POLISH OVER SPECS",
+    "panic_pill": "PAYING FOR BOXES",
+    "twist_kicker": "READ THE BACK LABEL",
+    "twist_main": "STRIP THE BRANDING",
+    "cta_kicker": "EVER JUDGE BY PACKAGING?",
+    "cta_main": "Subscribe to @WealthWise_Suraj",
+    "p1_imgs": [
+      "ww_brain_finance.jpg",
+      "ww_impulse_desk.jpg",
+      "ww_hourglass_wealth.jpg"
+    ],
+    "p2_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "visual_queries": [
+      "minimalist bottle",
+      "supermarket aisle",
+      "product label",
+      "glass perfume",
+      "store shelf",
+      "host"
+    ],
+    "danger_words": [
+      "double",
+      "tricks"
+    ],
+    "clue_words": [
+      "halo",
+      "label",
+      "specs"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wealthwise"
+    ],
+    "yt_tags": [
+      "halo effect",
+      "marketing psychology",
+      "smart shopping",
+      "wealthwise",
+      "shorts"
+    ],
+    "yt_title": "How Sleek Packaging Tricks You Into Paying Double",
+    "yt_description": "Visual polish creates a cognitive halo that makes the brain assume higher quality without checking ingredients or specs.\n\nEducational psychology content only — not personal financial advice.\n\n#moneypsychology #spendinghabits #wealthwise #shorts",
+    "beats": {
+      "hook": {
+        "text": "Why does the exact same product inside a matte black box feel worth twice as much on the shelf?"
+      },
+      "setup": {
+        "text": "That is the halo effect—when one polished visual cue makes your brain assume superior quality everywhere."
+      },
+      "escalate": {
+        "text": "Minimal fonts, heavy boxes, and warm lighting communicate luxury long before you read a single ingredient."
+      },
+      "panic": {
+        "text": "Two competing brands frequently share identical core ingredients with radically different marketing budgets."
+      },
+      "twist": {
+        "text": "Simple habit: flip the box around and compare unit prices and specs before noticing the logo."
+      },
+      "cta": {
+        "text": "Which product fooled you with fancy packaging? Comment below and subscribe to Wealth Wise."
+      }
+    }
+  },
+  {
+    "id": "ww_subscription_inertia",
+    "lang": "en",
+    "theme": "money_psychology",
+    "scenes_dir": "wealthwise_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "WEALTH WISE • PSYCHOLOGY",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 709,
+    "hook_pill": "TINY FORGOTTEN BILLS",
+    "setup_pill": "STATUS QUO BIAS",
+    "escalate_pill": "DEFAULT RENEWAL",
+    "panic_pill": "EFFORT TO CANCEL",
+    "twist_kicker": "MONTHLY AUDIT DAY",
+    "twist_main": "CANCEL BY DEFAULT",
+    "cta_kicker": "HOW MANY DO YOU KEEP?",
+    "cta_main": "Subscribe to @WealthWise_Suraj",
+    "p1_imgs": [
+      "ww_brain_finance.jpg",
+      "ww_impulse_desk.jpg",
+      "ww_hourglass_wealth.jpg"
+    ],
+    "p2_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "visual_queries": [
+      "streaming remote",
+      "gym bag",
+      "smartphone billing",
+      "calendar reminder",
+      "coffee desk",
+      "host"
+    ],
+    "danger_words": [
+      "silent",
+      "leaks"
+    ],
+    "clue_words": [
+      "inertia",
+      "default",
+      "audit"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wealthwise"
+    ],
+    "yt_tags": [
+      "status quo bias",
+      "subscription trap",
+      "money habits",
+      "wealthwise",
+      "shorts"
+    ],
+    "yt_title": "Why You Still Pay for Subscriptions You Haven't Used in Months",
+    "yt_description": "Status quo bias turns tiny automatic renewals into silent permanent leaks.\n\nEducational psychology content only — not personal financial advice.\n\n#moneypsychology #spendinghabits #wealthwise #shorts",
+    "beats": {
+      "hook": {
+        "text": "Why is it so hard to spend three minutes canceling a subscription you haven't touched since spring?"
+      },
+      "setup": {
+        "text": "Psychologists call it status quo bias—humans strongly prefer leaving existing defaults untouched."
+      },
+      "escalate": {
+        "text": "Canceling feels like an active chore plus admitting past money was wasted, so we postpone it again."
+      },
+      "panic": {
+        "text": "Businesses understand that friction deeply, placing sign-up in one click and cancellation behind extra menus."
+      },
+      "twist": {
+        "text": "Try a ten-minute monthly calendar audit: pause unused plans first—you can always rejoin in seconds."
+      },
+      "cta": {
+        "text": "Which forgotten subscription did you cancel last? Comment below and subscribe to Wealth Wise."
+      }
+    }
+  },
+  {
+    "id": "ww_comparison_social_media",
+    "lang": "en",
+    "theme": "money_psychology",
+    "scenes_dir": "wealthwise_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "WEALTH WISE • PSYCHOLOGY",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 710,
+    "hook_pill": "HIGHLIGHT REEL TRAP",
+    "setup_pill": "QUIET COMPARISON",
+    "escalate_pill": "PRIVATE VS PUBLIC",
+    "panic_pill": "INVISIBLE DEBT",
+    "twist_kicker": "CURATE YOUR FEED",
+    "twist_main": "MEASURE YOUR OWN GOAL",
+    "cta_kicker": "EVER MUTE AN ACCOUNT?",
+    "cta_main": "Subscribe to @WealthWise_Suraj",
+    "p1_imgs": [
+      "ww_brain_finance.jpg",
+      "ww_impulse_desk.jpg",
+      "ww_hourglass_wealth.jpg"
+    ],
+    "p2_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "visual_queries": [
+      "smartphone night",
+      "sports car street",
+      "cafe brunch",
+      "sunset walk",
+      "journal pen",
+      "host"
+    ],
+    "danger_words": [
+      "stress",
+      "breaks"
+    ],
+    "clue_words": [
+      "comparison",
+      "feed",
+      "invisible"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wealthwise"
+    ],
+    "yt_tags": [
+      "social comparison",
+      "financial stress",
+      "spending habits",
+      "wealthwise",
+      "shorts"
+    ],
+    "yt_title": "Why Scrolling Feeds Quietly Breaks Your Budget",
+    "yt_description": "Comparing your private bank balance to everyone else's public highlight reel drives performative spending.\n\nEducational psychology content only — not personal financial advice.\n\n#moneypsychology #spendinghabits #wealthwise #shorts",
+    "beats": {
+      "hook": {
+        "text": "Why can you feel completely happy with your life—until ten minutes of scrolling makes you want to upgrade everything?"
+      },
+      "setup": {
+        "text": "Social comparison bias pushes us to measure quiet progress against curated public highlights."
+      },
+      "escalate": {
+        "text": "You see the new watch, flight, and dinner—never the monthly bill or stress behind it."
+      },
+      "panic": {
+        "text": "Unconsciously, that comparison raises your target lifestyle and nudges quiet impulse purchases to catch up."
+      },
+      "twist": {
+        "text": "Muting accounts that trigger spending envy protects both your calm mind and your long-term savings."
+      },
+      "cta": {
+        "text": "Have you ever muted an account to feel calmer? Comment yes or no and subscribe to Wealth Wise."
+      }
+    }
+  },
+  {
+    "id": "ww_confirmation_bias_purchases",
+    "lang": "en",
+    "theme": "money_psychology",
+    "scenes_dir": "wealthwise_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "WEALTH WISE • PSYCHOLOGY",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 711,
+    "hook_pill": "WANT FIRST, REASON LATER",
+    "setup_pill": "CONFIRMATION BIAS",
+    "escalate_pill": "IGNORING 1-STAR REVIEWS",
+    "panic_pill": "CHERRY-PICKED PROOF",
+    "twist_kicker": "READ NEGATIVES FIRST",
+    "twist_main": "STEELMAN THE NO",
+    "cta_kicker": "DO YOU CHECK 1-STAR?",
+    "cta_main": "Subscribe to @WealthWise_Suraj",
+    "p1_imgs": [
+      "ww_brain_finance.jpg",
+      "ww_impulse_desk.jpg",
+      "ww_hourglass_wealth.jpg"
+    ],
+    "p2_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "visual_queries": [
+      "laptop reviews",
+      "headphones desk",
+      "reading glasses",
+      "magnifying glass",
+      "library books",
+      "host"
+    ],
+    "danger_words": [
+      "excuses",
+      "bias"
+    ],
+    "clue_words": [
+      "reviews",
+      "filter",
+      "evidence"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wealthwise"
+    ],
+    "yt_tags": [
+      "confirmation bias",
+      "impulse buying",
+      "money mindset",
+      "wealthwise",
+      "shorts"
+    ],
+    "yt_title": "How Your Brain Invents Excuses to Justify Expensive Buys",
+    "yt_description": "Once you emotionally want an item, confirmation bias filters out negative reviews automatically.\n\nEducational psychology content only — not personal financial advice.\n\n#moneypsychology #spendinghabits #wealthwise #shorts",
+    "beats": {
+      "hook": {
+        "text": "Ever notice how once you decide you want something, every glowing review sounds brilliantly convincing?"
+      },
+      "setup": {
+        "text": "That is confirmation bias—your brain stops researching to decide and starts gathering proof to justify."
+      },
+      "escalate": {
+        "text": "You quietly skip three-star warnings while saving the single five-star video that agrees with you."
+      },
+      "panic": {
+        "text": "Emotional decisions feel logical afterward only because we filtered the evidence in advance."
+      },
+      "twist": {
+        "text": "Reverse the habit: read the calmest negative reviews first and write down one genuine downside."
+      },
+      "cta": {
+        "text": "Do you read low reviews before buying? Comment below and subscribe to Wealth Wise."
+      }
+    }
+  },
+  {
+    "id": "ww_free_shipping_threshold",
+    "lang": "en",
+    "theme": "money_psychology",
+    "scenes_dir": "wealthwise_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "WEALTH WISE • PSYCHOLOGY",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 712,
+    "hook_pill": "PAY $25 TO SAVE $5",
+    "setup_pill": "ZERO-PRICE EFFECT",
+    "escalate_pill": "PADDING THE CART",
+    "panic_pill": "MATH VS EMOTION",
+    "twist_kicker": "CHECK TOTAL ONLY",
+    "twist_main": "PAY THE SMALL FEE",
+    "cta_kicker": "DO YOU PAD CARTS?",
+    "cta_main": "Subscribe to @WealthWise_Suraj",
+    "p1_imgs": [
+      "ww_brain_finance.jpg",
+      "ww_impulse_desk.jpg",
+      "ww_hourglass_wealth.jpg"
+    ],
+    "p2_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "visual_queries": [
+      "cardboard parcel",
+      "shopping cart",
+      "delivery van",
+      "warehouse shelf",
+      "calculator desk",
+      "host"
+    ],
+    "danger_words": [
+      "padding",
+      "fee"
+    ],
+    "clue_words": [
+      "shipping",
+      "zero",
+      "total"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wealthwise"
+    ],
+    "yt_tags": [
+      "free shipping",
+      "retail psychology",
+      "spending habits",
+      "wealthwise",
+      "shorts"
+    ],
+    "yt_title": "Why 'Free Shipping' Makes You Spend More Than Shipping Costs",
+    "yt_description": "Avoiding a tiny $5 fee triggers illogical cart padding that costs $25 more.\n\nEducational psychology content only — not personal financial advice.\n\n#moneypsychology #spendinghabits #wealthwise #shorts",
+    "beats": {
+      "hook": {
+        "text": "Why do shoppers happily add a twenty-five dollar item just to avoid paying a five dollar shipping fee?"
+      },
+      "setup": {
+        "text": "Economists call it the zero-price effect—the word free hijacks rational comparison instantaneously."
+      },
+      "escalate": {
+        "text": "Shipping feels like dead wasted money, whereas an extra product feels like getting something tangible."
+      },
+      "panic": {
+        "text": "Yet your bank account only cares about one number: total cash leaving your wallet right now."
+      },
+      "twist": {
+        "text": "Paying a small shipping fee beats cluttering your home with fillers you never planned to buy."
+      },
+      "cta": {
+        "text": "Be honest—do you still pad your cart for free delivery? Comment below and subscribe to Wealth Wise."
+      }
+    }
+  },
+  {
+    "id": "ww_present_bias_tomorrow",
+    "lang": "en",
+    "theme": "money_psychology",
+    "scenes_dir": "wealthwise_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "WEALTH WISE • PSYCHOLOGY",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 713,
+    "hook_pill": "FUTURE-YOU IS A STRANGER",
+    "setup_pill": "PRESENT BIAS",
+    "escalate_pill": "NEXT MONTH SYNDROME",
+    "panic_pill": "TOMORROW FEELS EASY",
+    "twist_kicker": "START TINY TODAY",
+    "twist_main": "AUTOMATE THE FIRST STEP",
+    "cta_kicker": "WHAT SMALL HABIT?",
+    "cta_main": "Subscribe to @WealthWise_Suraj",
+    "p1_imgs": [
+      "ww_brain_finance.jpg",
+      "ww_impulse_desk.jpg",
+      "ww_hourglass_wealth.jpg"
+    ],
+    "p2_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "visual_queries": [
+      "calendar pages",
+      "morning sunrise",
+      "glass jar coins",
+      "running shoes",
+      "alarm clock",
+      "host"
+    ],
+    "danger_words": [
+      "repeating",
+      "stranger"
+    ],
+    "clue_words": [
+      "present",
+      "tomorrow",
+      "tiny"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wealthwise"
+    ],
+    "yt_tags": [
+      "present bias",
+      "procrastination",
+      "saving habits",
+      "wealthwise",
+      "shorts"
+    ],
+    "yt_title": "Why 'I'll Start Saving Next Month' Keeps Repeating Every Year",
+    "yt_description": "Your brain perceives future-you almost like a stranger, prioritizing instant comfort over long-term safety.\n\nEducational psychology content only — not personal financial advice.\n\n#moneypsychology #spendinghabits #wealthwise #shorts",
+    "beats": {
+      "hook": {
+        "text": "Why does saving money feel easy to promise for next month, yet hard to start this very afternoon?"
+      },
+      "setup": {
+        "text": "Neuroscientists link this to present bias: imaging shows your brain treats your future self almost like a stranger."
+      },
+      "escalate": {
+        "text": "Immediate rewards feel vivid and close, while long-term peace of mind feels distant and blurry."
+      },
+      "panic": {
+        "text": "Waiting for a perfect stress-free month rarely works because life stays busy every single year."
+      },
+      "twist": {
+        "text": "Shrink the starting step until it feels effortless today—even a tiny automatic habit builds identity fast."
+      },
+      "cta": {
+        "text": "What one small habit are you starting this week? Comment below and subscribe to Wealth Wise."
+      }
+    }
+  },
+  {
+    "id": "ww_choice_overload_fatigue",
+    "lang": "en",
+    "theme": "money_psychology",
+    "scenes_dir": "wealthwise_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "WEALTH WISE • PSYCHOLOGY",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 714,
+    "hook_pill": "TOO MANY CHOICES",
+    "setup_pill": "DECISION FATIGUE",
+    "escalate_pill": "EXHAUSTED BRAIN",
+    "panic_pill": "DEFAULT SHORTCUTS",
+    "twist_kicker": "RULE OF THREE",
+    "twist_main": "DECIDE IN THE MORNING",
+    "cta_kicker": "BEST TIME TO DECIDE?",
+    "cta_main": "Subscribe to @WealthWise_Suraj",
+    "p1_imgs": [
+      "ww_brain_finance.jpg",
+      "ww_impulse_desk.jpg",
+      "ww_hourglass_wealth.jpg"
+    ],
+    "p2_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "visual_queries": [
+      "grocery aisle",
+      "bright office",
+      "tea cup morning",
+      "minimalist desk",
+      "sunset window",
+      "host"
+    ],
+    "danger_words": [
+      "fatigue",
+      "exhausted"
+    ],
+    "clue_words": [
+      "options",
+      "morning",
+      "three"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wealthwise"
+    ],
+    "yt_tags": [
+      "decision fatigue",
+      "choice overload",
+      "money psychology",
+      "wealthwise",
+      "shorts"
+    ],
+    "yt_title": "Why Too Many Options Lead to Worse Money Decisions",
+    "yt_description": "Decision fatigue drains willpower late in the day, pushing exhausted buyers toward overpriced shortcuts.\n\nEducational psychology content only — not personal financial advice.\n\n#moneypsychology #spendinghabits #wealthwise #shorts",
+    "beats": {
+      "hook": {
+        "text": "Ever stand staring at forty cereal boxes and finally grab the pricier one just to leave?"
+      },
+      "setup": {
+        "text": "Psychologists call that choice overload—the more options you compare, the faster mental energy drains."
+      },
+      "escalate": {
+        "text": "Late in the evening after work decisions, your brain simply wants the fastest frictionless exit."
+      },
+      "panic": {
+        "text": "That exhaustion quietly triggers expensive convenience food, rushed bookings, and careless add-ons."
+      },
+      "twist": {
+        "text": "Protect big decisions for rested mornings and cap comparisons to just three clear finalists."
+      },
+      "cta": {
+        "text": "When do you make your smartest choices—morning or night? Comment below and subscribe to Wealth Wise."
+      }
+    }
+  },
+  {
+    "id": "ww_unit_price_blindness",
+    "lang": "en",
+    "theme": "money_psychology",
+    "scenes_dir": "wealthwise_scenes",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "host_badge": "WEALTH WISE • PSYCHOLOGY",
+    "logo_img": "channel_logo.jpg",
+    "cta_img": "host_suraj.jpg",
+    "category_id": "27",
+    "seed": 715,
+    "hook_pill": "VALUE PACK MYTH",
+    "setup_pill": "CHECK PER GRAM",
+    "escalate_pill": "SHRINKFLATION TRICK",
+    "panic_pill": "SMALL PRINT WINS",
+    "twist_kicker": "COMPARE UNIT PRICE",
+    "twist_main": "IGNORE BOX SIZE",
+    "cta_kicker": "EVER SPOT SHRINKFLATION?",
+    "cta_main": "Subscribe to @WealthWise_Suraj",
+    "p1_imgs": [
+      "ww_brain_finance.jpg",
+      "ww_impulse_desk.jpg",
+      "ww_hourglass_wealth.jpg"
+    ],
+    "p2_imgs": [
+      "ww_impulse_desk.jpg",
+      "ww_golden_stairs.jpg"
+    ],
+    "visual_queries": [
+      "supermarket shelf",
+      "price label",
+      "grocery basket",
+      "kitchen pantry",
+      "fresh produce",
+      "host"
+    ],
+    "danger_words": [
+      "myth",
+      "shrinkflation"
+    ],
+    "clue_words": [
+      "unit",
+      "gram",
+      "price"
+    ],
+    "cta_words": [
+      "comment",
+      "subscribe",
+      "wealthwise"
+    ],
+    "yt_tags": [
+      "unit pricing",
+      "grocery habits",
+      "shrinkflation",
+      "wealthwise",
+      "shorts"
+    ],
+    "yt_title": "Why Giant Value Packs Aren't Always Cheaper Per Unit",
+    "yt_description": "Shrinkflation and bulk assumptions fool busy shoppers who skip checking the tiny price-per-gram tag.\n\nEducational psychology content only — not personal financial advice.\n\n#moneypsychology #spendinghabits #wealthwise #shorts",
+    "beats": {
+      "hook": {
+        "text": "Do you automatically grab the biggest value pack assuming it saves money per ounce?"
+      },
+      "setup": {
+        "text": "Stores know busy shoppers rarely divide box price by weight, so some bulk sizes actually cost more per unit."
+      },
+      "escalate": {
+        "text": "Manufacturers also shrink contents subtly while keeping outer cardboard boxes identical in height."
+      },
+      "panic": {
+        "text": "The tiny price-per-kilogram line on the shelf edge tells the honest truth in two seconds."
+      },
+      "twist": {
+        "text": "Skipping box hype and reading unit price alone often saves households noticeably every single month."
+      },
+      "cta": {
+        "text": "What product got smaller while costing more near you? Comment below and subscribe to Wealth Wise."
+      }
+    }
   }
 ]
