@@ -7,7 +7,7 @@ import re
 DEFAULT_CHANNEL = {
     "channel_name": "WealthWise Suraj",
     "handle": "@WealthWise_Suraj",
-    "lang": "hi",
+    "lang": "en",
     "niche": "behavioral finance and money psychology",
     "default_question_en": "Which money habit will you change starting today? Comment below — I reply to every answer!",
     "default_question_hi": "Aap apni kaunsi money habit aaj se badalne wale hain? Comment me batayein — main har reply padhta hoon!",

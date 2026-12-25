@@ -20,13 +20,13 @@ COMMENT_STATE_PATH = os.path.join(ROOT, "comment_engagement_state.json")
 CHANNEL_PROFILE = {
     "handle": "@WealthWise_Suraj",
     "channel_name": "WealthWise Suraj",
-    "lang": "hi",
+    "lang": "en",
     "niche_queries": [
-        "money psychology hindi shorts",
-        "financial freedom mindset hindi",
+        "money psychology behavioral finance shorts",
+        "financial freedom habits mindset",
     ],
-    "default_question": "Aap apni kaunsi money habit aaj se badalne wale hain? Comment me batayein — main har comment ka jawab deta hoon!",
-    "reply_suffix": "WealthWise Suraj dekhne ke liye shukriya! Kal ke naye episode ke liye subscribe zaroor karein!",
+    "default_question": "Which money habit will you change starting today? Comment below — I reply to every answer!",
+    "reply_suffix": "Thanks for watching WealthWise Suraj! Subscribe for tomorrow's episode.",
 }
 
 

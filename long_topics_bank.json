@@ -72,10 +72,10 @@
   },
   {
     "id": "ww_long_02_dark_psychology_of_marketing",
-    "lang": "hi",
+    "lang": "en",
     "theme": "money_psychology",
     "scenes_dir": "wealthwise_scenes",
-    "voice": "hi-IN-MadhurNeural",
+    "voice": "en-US-AndrewMultilingualNeural",
     "host_badge": "WEALTH WISE • CONSUMER PSYCHOLOGY",
     "logo_img": "channel_logo.jpg",
     "host_img": "host_suraj.jpg",
@@ -188,10 +188,10 @@
   },
   {
     "id": "ww_long_03_rewire_brain_for_patience",
-    "lang": "hi",
+    "lang": "en",
     "theme": "money_psychology",
     "scenes_dir": "wealthwise_scenes",
-    "voice": "hi-IN-MadhurNeural",
+    "voice": "en-US-AndrewMultilingualNeural",
     "host_badge": "WEALTH WISE • HABIT SCIENCE",
     "logo_img": "channel_logo.jpg",
     "host_img": "host_suraj.jpg",
@@ -289,10 +289,10 @@
   },
   {
     "id": "ww_long_04_scarcity_vs_abundance_bandwidth",
-    "lang": "hi",
+    "lang": "en",
     "theme": "money_psychology",
     "scenes_dir": "wealthwise_scenes",
-    "voice": "hi-IN-MadhurNeural",
+    "voice": "en-US-AndrewMultilingualNeural",
     "host_badge": "WEALTH WISE • MENTAL CLARITY",
     "logo_img": "channel_logo.jpg",
     "host_img": "host_suraj.jpg",
@@ -390,94 +390,99 @@
   },
   {
     "id": "ww_long_05_status_illusion_and_freedom",
-    "lang": "hi",
+    "lang": "en",
     "theme": "money_psychology",
     "scenes_dir": "wealthwise_scenes",
-    "voice": "hi-IN-MadhurNeural",
+    "voice": "en-US-AndrewMultilingualNeural",
     "host_badge": "WEALTH WISE • MONEY PSYCHOLOGY",
     "logo_img": "channel_logo.jpg",
     "host_img": "host_suraj.jpg",
     "category_id": "27",
     "seed": 405,
     "thumbnail_img": "ww_golden_stairs.jpg",
-    "thumb_kicker": "WEALTH WISE • HINDI DEEP DIVE",
-    "thumb_line1": "DIKHAWA VS ASLI WEALTH",
-    "thumb_line2": "LOGOS NAHI AAZADI KHARIDO",
+    "thumb_kicker": "WEALTH WISE • DEEP DIVE",
+    "thumb_line1": "LOOKING RICH VS FREE",
+    "thumb_line2": "BUY TIME, NOT STATUS",
     "danger_words": [
-      "दिखावा",
-      "कर्ज",
-      "तनाव",
-      "फंस"
+      "flashy",
+      "debt",
+      "stress",
+      "trapped"
     ],
     "clue_words": [
-      "आजादी",
-      "समय",
-      "विकल्प",
-      "शांति",
-      "बचत"
+      "freedom",
+      "time",
+      "options",
+      "calm",
+      "savings"
     ],
     "cta_words": [
-      "कमेंट",
-      "सब्सक्राइब",
-      "वेल्थ"
-    ],
-    "yt_tags": [
-      "status trap hindi",
-      "invisible wealth",
-      "money psychology hindi",
+      "comment",
+      "subscribe",
       "wealthwise"
     ],
-    "yt_title": "Asli Daulat Dikhti Kyun Nahi? Status Illusion Aur Freedom Ki Psychology",
-    "yt_description": "महंगी चीजें दिखाने की दौड़ और असली मानसिक आजादी के बीच के फर्क को व्यवहारिक उदाहरणों से समझें।\n\n{CHAPTERS}\n\nकेवल शिक्षा और जानकारी के लिए — यह वित्तीय सलाह नहीं है।\n\n@WealthWise_Suraj को सब्सक्राइब करें!",
+    "yt_tags": [
+      "invisible wealth",
+      "status trap",
+      "financial freedom",
+      "money psychology",
+      "wealthwise"
+    ],
+    "yt_title": "Why Real Wealth Is Invisible: Status Illusion vs Time Freedom",
+    "yt_description": "How visible spending differs from hidden financial strength — and four mindset shifts to reclaim your mornings.\n\n{CHAPTERS}\n\nEducational content only — not financial advice.\n\nSubscribe to @WealthWise_Suraj!",
     "segments": [
       {
         "img": "ww_impulse_desk.jpg",
         "grade": "amber",
         "chapter_tag": "WEALTH WISE | STATUS PARADOX",
-        "stat_pill": "SHOR VS SHANTI",
+        "stat_pill": "NOISE VS PEACE",
         "rate": "+0%",
         "pause_after": 0.25,
-        "text": "वेल्थ वाइज में आपका स्वागत है। बाहर से जो लोग सबसे ज्यादा महंगी चीजें दिखाते हैं, उनमें से कई अंदर से अगली किस्त के दबाव में जीते हैं। आज हम स्टेटस और असली दौलत के फर्क को समझेंगे।",
-        "sfx": "sub_boom"
+        "text": "Welcome to WealthWise Suraj. Many people who display the flashiest purchases are quietly stressed over next month's bills. Today we break down status illusions versus real freedom.",
+        "sfx": "sub_boom",
+        "lang": "en"
       },
       {
         "img": "ww_brain_finance.jpg",
         "grade": "crimson",
         "chapter_tag": "CHAPTER 01 | VISIBILITY TRAP",
-        "stat_pill": "JO DIKHTA HAI WOH KHARCH HAI",
+        "stat_pill": "SPENT MONEY IS VISIBLE",
         "rate": "+0%",
         "pause_after": 0.22,
-        "text": "अध्याय एक: जब कोई इंसान दस लाख की गाड़ी चलाता है, तो हमें सिर्फ गाड़ी दिखती है — वह पैसा खर्च हो चुका है। असली सुरक्षित बचत हमेशा बैंक और निवेश में अदृश्य रहती है।",
+        "text": "Chapter one: when someone drives an expensive car, you only see money that has already been spent. True financial reserves remain completely invisible inside quiet accounts.",
         "sfx": "whoosh",
         "chapter_open": true,
         "chapter_kicker": "CHAPTER 01 / 04",
-        "chapter_headline": "Kharch Huya Paisa Dikhta Hai, Bacha Huya Nahi"
+        "chapter_headline": "Visible Spending Hides Invisible Fragility",
+        "lang": "en"
       },
       {
         "img": "ww_impulse_desk.jpg",
         "grade": "amber",
         "chapter_tag": "CHAPTER 02 | IMPRESSION ILLUSION",
-        "stat_pill": "LOG KHUD KO DEKHTE HAIN",
+        "stat_pill": "PEOPLE ADMIRE THE ITEM",
         "rate": "+0%",
         "pause_after": 0.22,
-        "text": "अध्याय दो: हम सोचते हैं महंगी घड़ी या फोन देखकर लोग हमारी इज्जत करेंगे, जबकि सच यह है कि लोग उस सामान को देखते हैं — इंसान की तारीफ पल भर की होती है।",
+        "text": "Chapter two: we buy luxury items expecting lasting respect, when most observers briefly notice the object and imagine themselves owning it rather than thinking deeply about us.",
         "sfx": "whoosh",
         "chapter_open": true,
         "chapter_kicker": "CHAPTER 02 / 04",
-        "chapter_headline": "Mehengi Cheezein Logon Ko Aapka Fan Nahi Banati"
+        "chapter_headline": "Why Luxury Logos Rarely Buy Lasting Respect",
+        "lang": "en"
       },
       {
         "img": "ww_hourglass_wealth.jpg",
         "grade": "crimson",
         "chapter_tag": "CHAPTER 03 | GOLDEN HANDCUFFS",
-        "stat_pill": "FIXED BILLS KI KAID",
+        "stat_pill": "LOCKED FIXED COMMITMENTS",
         "rate": "+0%",
         "pause_after": 0.22,
-        "text": "अध्याय तीन: हर बड़ा स्टेटस अपग्रेड पक्के मासिक बिल बढ़ाता है, जिससे मनपसंद काम चुनने या आराम से छुट्टी लेने की आजादी चुपचाप कम होती जाती है।",
+        "text": "Chapter three: every status upgrade raises recurring monthly obligations, quietly shrinking your freedom to change careers, rest, or walk away from toxic work.",
         "sfx": "riser",
         "chapter_open": true,
         "chapter_kicker": "CHAPTER 03 / 04",
-        "chapter_headline": "Bade Bill Kaise Aapki Aazadi Kam Karte Hain"
+        "chapter_headline": "How High Overhead Locks In Golden Handcuffs",
+        "lang": "en"
       },
       {
         "img": "ww_golden_stairs.jpg",
@@ -486,63 +491,66 @@
         "stat_pill": "TIME FREEDOM FIRST",
         "rate": "+0%",
         "pause_after": 0.22,
-        "text": "अध्याय चार: हर बड़ी खरीद से पहले खुद से पूछें — क्या इससे मेरा तनाव घटेगा और वक्त बढ़ेगा, या सिर्फ दूसरों की नजर में कुछ सेकंड का दिखावा होगा?",
+        "text": "Chapter four: before any major upgrade, ask whether it reduces daily stress and buys back your hours — or merely rents brief applause from strangers.",
         "sfx": "whoosh",
         "chapter_open": true,
         "chapter_kicker": "CHAPTER 04 / 04",
-        "chapter_headline": "Asli Aazadi: Apne Samay Par Control Pana"
+        "chapter_headline": "True Wealth: Controlling Your Own Calendar",
+        "lang": "en"
       },
       {
         "img": "host_suraj.jpg",
         "grade": "gold",
-        "chapter_tag": "WEALTH WISE | AAPKI PASAND",
+        "chapter_tag": "WEALTH WISE | YOUR CHOICE",
         "stat_pill": "SUBSCRIBE TO @WEALTHWISE_SURAJ",
         "rate": "+0%",
         "pause_after": 0.22,
-        "text": "आपके लिए सबसे बड़ी दौलत क्या है — महंगी लाइफस्टाइल या अपनी शर्तों पर वक्त बिताने की आजादी? कमेंट में लिखें और वेल्थ वाइज सब्सक्राइब करें।"
+        "text": "What matters most to you — visible upgrades or owning your time without bill stress? Comment below and subscribe to WealthWise Suraj.",
+        "lang": "en"
       }
     ]
   },
   {
     "id": "ww_long_06_emi_and_pain_of_paying",
-    "lang": "hi",
+    "lang": "en",
     "theme": "money_psychology",
     "scenes_dir": "wealthwise_scenes",
-    "voice": "hi-IN-MadhurNeural",
+    "voice": "en-US-AndrewMultilingualNeural",
     "host_badge": "WEALTH WISE • MONEY PSYCHOLOGY",
     "logo_img": "channel_logo.jpg",
     "host_img": "host_suraj.jpg",
     "category_id": "27",
     "seed": 406,
     "thumbnail_img": "ww_impulse_desk.jpg",
-    "thumb_kicker": "WEALTH WISE • HINDI DEEP DIVE",
-    "thumb_line1": "UPI AUR EMI KA JADOO",
-    "thumb_line2": "KYUN DIGITAL SPEND EASY HAI",
+    "thumb_kicker": "WEALTH WISE • DEEP DIVE",
+    "thumb_line1": "TAP-TO-PAY PSYCHOLOGY",
+    "thumb_line2": "WHY FRICTIONLESS SPENDING HURTS",
     "danger_words": [
-      "आसान",
-      "जाल",
-      "ब्याज",
-      "बोझ"
+      "frictionless",
+      "trap",
+      "debt",
+      "easy"
     ],
     "clue_words": [
-      "दर्द",
-      "डिजिटल",
-      "बजट",
-      "कंट्रोल"
+      "pain",
+      "cash",
+      "friction",
+      "control"
     ],
     "cta_words": [
-      "कमेंट",
-      "सब्सक्राइब",
-      "वेल्थ"
-    ],
-    "yt_tags": [
-      "pain of paying hindi",
-      "upi spending control",
-      "money psychology hindi",
+      "comment",
+      "subscribe",
       "wealthwise"
     ],
-    "yt_title": "Digital Payment Aur EMI Me Paise Kharch Karne Ka Dard Kyun Gayab Ho Jata Hai?",
-    "yt_description": "नकद पैसे देने और फोन स्कैन या ईएमआई पर खर्च करने में दिमाग के भीतर होने वाले असली बदलाव की कहानी।\n\n{CHAPTERS}\n\nकेवल शिक्षा और जानकारी के लिए — यह वित्तीय सलाह नहीं है।\n\n@WealthWise_Suraj को सब्सक्राइब करें!",
+    "yt_tags": [
+      "pain of paying",
+      "cashless spending",
+      "installment trap",
+      "money psychology",
+      "wealthwise"
+    ],
+    "yt_title": "Why Tap-to-Pay and Small Monthly Payments Silence Your Brain's Brake",
+    "yt_description": "The behavioral science behind pain of paying — and how adding small healthy friction restores spending awareness.\n\n{CHAPTERS}\n\nEducational content only — not financial advice.\n\nSubscribe to @WealthWise_Suraj!",
     "segments": [
       {
         "img": "ww_impulse_desk.jpg",
@@ -551,47 +559,51 @@
         "stat_pill": "CASH VS ONE-TAP PAY",
         "rate": "+0%",
         "pause_after": 0.25,
-        "text": "वेल्थ वाइज में आपका स्वागत है। नकद नोट गिनकर देते वक्त थोड़ी झिझक होती थी, पर आज एक क्लिक में हजार रुपये बिना एहसास के खर्च हो जाते हैं। आखिर दिमाग ऐसा क्यों करता है?",
-        "sfx": "sub_boom"
+        "text": "Welcome to WealthWise Suraj. Handing over paper cash used to trigger natural hesitation, whereas one tap on a phone feels effortless. Why does our brain react so differently?",
+        "sfx": "sub_boom",
+        "lang": "en"
       },
       {
         "img": "ww_brain_finance.jpg",
         "grade": "crimson",
         "chapter_tag": "CHAPTER 01 | VANISHING FRICTION",
-        "stat_pill": "BINA RUKAWAT KE KHARCH",
+        "stat_pill": "SILENT CHECKOUT SIGNALS",
         "rate": "+0%",
         "pause_after": 0.22,
-        "text": "अध्याय एक: अर्थशास्त्र में इसे पेन ऑफ पेइंग कहते हैं। कागज का नोट हाथ से जाते देख दिमाग को हल्का नुकसान महसूस होता था, पर पिन डालते ही वह सिग्नल कमजोर पड़ जाता है।",
+        "text": "Chapter one: behavioral economists call this the pain of paying. Counting physical cash activated brain pain centers, while instant taps mute that warning bell completely.",
         "sfx": "whoosh",
         "chapter_open": true,
         "chapter_kicker": "CHAPTER 01 / 04",
-        "chapter_headline": "Cash Ka Dard Aur Digital Payment Ki Aasani"
+        "chapter_headline": "How One-Tap Payments Silenced Spending Friction",
+        "lang": "en"
       },
       {
         "img": "ww_impulse_desk.jpg",
         "grade": "amber",
-        "chapter_tag": "CHAPTER 02 | TINY EMI CHUNKS",
-        "stat_pill": "BADA KARZ CHHOTA DIKHTA HAI",
+        "chapter_tag": "CHAPTER 02 | TINY MONTHLY SLICES",
+        "stat_pill": "BIG DEBT HIDDEN SMALL",
         "rate": "+0%",
         "pause_after": 0.22,
-        "text": "अध्याय दो: कंपनियों ने इसी एहसास को और कम करने के लिए ईएमआई बनाई ताकि एक लाख का बोझ केवल तीन हजार महीने के छोटे हिस्से जैसा लगे।",
+        "text": "Chapter two: monthly installment plans reduce that signal further by framing a heavy thousand-dollar commitment as forty dollars a month.",
         "sfx": "riser",
         "chapter_open": true,
         "chapter_kicker": "CHAPTER 02 / 04",
-        "chapter_headline": "Chhoti Kisht Kaise Bade Karz Ko Chhupati Hai"
+        "chapter_headline": "Why Monthly Payments Disguise True Total Cost",
+        "lang": "en"
       },
       {
         "img": "ww_hourglass_wealth.jpg",
         "grade": "emerald",
         "chapter_tag": "CHAPTER 03 | ADD POSITIVE FRICTION",
-        "stat_pill": "KHARCH SE PEHLE 1 RUKAWAT",
+        "stat_pill": "SEPARATE SPENDING CARD",
         "rate": "+0%",
         "pause_after": 0.22,
-        "text": "अध्याय तीन: इलाज आसान है — छोटे खर्चों के लिए एक अलग खर्च खाता रखें और बड़े सामान पर हमेशा तीन दिन रुककर पूरी कीमत जोड़ने की आदत डालें।",
+        "text": "Chapter three: restore awareness by capping a dedicated weekly spending account and waiting seventy-two hours before buying anything over your personal threshold.",
         "sfx": "whoosh",
         "chapter_open": true,
         "chapter_kicker": "CHAPTER 03 / 04",
-        "chapter_headline": "Jaanbujh Kar Kharch Ke Beech Ek Chhoti Rukawat Banana"
+        "chapter_headline": "Adding Simple Guardrails Before You Tap",
+        "lang": "en"
       },
       {
         "img": "ww_golden_stairs.jpg",
@@ -600,95 +612,101 @@
         "stat_pill": "SUNDAY 5-MINUTE REVIEW",
         "rate": "+0%",
         "pause_after": 0.22,
-        "text": "अध्याय चार: हर रविवार सिर्फ पांच मिनट अपने हफ्ते भर के डिजिटल पेमेंट देखें। केवल जागरूक होने से ही अनचाहा खर्च पच्चीस परसेंट कम हो जाता है।"
+        "text": "Chapter four: spend five minutes every Sunday reviewing your week's digital transactions. Pure visibility alone trims wasted impulse charges significantly.",
+        "lang": "en"
       },
       {
         "img": "host_suraj.jpg",
         "grade": "emerald",
-        "chapter_tag": "WEALTH WISE | CHOTA RULE",
+        "chapter_tag": "WEALTH WISE | YOUR RULE",
         "stat_pill": "SUBSCRIBE TO @WEALTHWISE_SURAJ",
         "rate": "+0%",
         "pause_after": 0.22,
-        "text": "डिजिटल खर्च पर काबू रखने का आपका सबसे कारगर तरीका कौन सा है? कमेंट में साझा करें और वेल्थ वाइज को सब्सक्राइब करें।"
+        "text": "What trick helps you stay mindful with digital payments? Share it in the comments and subscribe to WealthWise Suraj.",
+        "lang": "en"
       }
     ]
   },
   {
     "id": "ww_long_07_decision_fatigue_and_habits",
-    "lang": "hi",
+    "lang": "en",
     "theme": "money_psychology",
     "scenes_dir": "wealthwise_scenes",
-    "voice": "hi-IN-MadhurNeural",
+    "voice": "en-US-AndrewMultilingualNeural",
     "host_badge": "WEALTH WISE • MONEY PSYCHOLOGY",
     "logo_img": "channel_logo.jpg",
     "host_img": "host_suraj.jpg",
     "category_id": "27",
     "seed": 407,
     "thumbnail_img": "ww_brain_finance.jpg",
-    "thumb_kicker": "WEALTH WISE • HINDI DEEP DIVE",
-    "thumb_line1": "THAKAN AUR GALAT KHARCH",
-    "thumb_line2": "RAAT KE FAISLE KYUN CHUKTE",
+    "thumb_kicker": "WEALTH WISE • DEEP DIVE",
+    "thumb_line1": "EVENING DECISION FATIGUE",
+    "thumb_line2": "STOP NIGHTTIME OVERSPENDING",
     "danger_words": [
-      "थकान",
-      "गलती",
-      "जाल",
-      "दबाव"
+      "fatigue",
+      "mistakes",
+      "impulse",
+      "drained"
     ],
     "clue_words": [
-      "नियम",
-      "ऑटोमेट",
-      "दिन",
-      "शांति"
+      "morning",
+      "automate",
+      "rules",
+      "calm"
     ],
     "cta_words": [
-      "कमेंट",
-      "सब्सक्राइब",
-      "वेल्थ"
-    ],
-    "yt_tags": [
-      "decision fatigue hindi",
-      "habit design wealth",
-      "money psychology hindi",
+      "comment",
+      "subscribe",
       "wealthwise"
     ],
-    "yt_title": "Decision Fatigue: Din Bhar Ki Thakan Aapke Bank Balance Ko Kaise Nuksan Pahunchati Hai?",
-    "yt_description": "पूरे दिन के अनगिनत फैसलों के बाद शाम को होने वाले महंगे और कमजोर निर्णयों को रोकने की आसान प्रणाली।\n\n{CHAPTERS}\n\nकेवल शिक्षा और जानकारी के लिए — यह वित्तीय सलाह नहीं है।\n\n@WealthWise_Suraj को सब्सक्राइब करें!",
+    "yt_tags": [
+      "decision fatigue",
+      "evening spending",
+      "habit systems",
+      "money psychology",
+      "wealthwise"
+    ],
+    "yt_title": "Decision Fatigue: Why Tired Minds Make Your Most Expensive Mistakes",
+    "yt_description": "How willpower depletion after a long day triggers late-night spending — and how morning automation solves it.\n\n{CHAPTERS}\n\nEducational content only — not financial advice.\n\nSubscribe to @WealthWise_Suraj!",
     "segments": [
       {
         "img": "ww_brain_finance.jpg",
         "grade": "crimson",
         "chapter_tag": "WEALTH WISE | NIGHTTIME MISTAKES",
-        "stat_pill": "8 PM KE BAAD KYUN?",
+        "stat_pill": "WHY AFTER 8 PM?",
         "rate": "+0%",
         "pause_after": 0.25,
-        "text": "वेल्थ वाइज में आपका स्वागत है। दिन भर सोच-समझकर चलने के बाद भी रात आठ बजे के बाद फूड डिलीवरी और शॉपिंग सबसे ज्यादा क्यों होती है? इसकी जड़ थकान है।",
-        "sfx": "sub_boom"
+        "text": "Welcome to WealthWise Suraj. Why can you stay disciplined all day, only to blow your budget on takeout and late-night browsing after 8 PM? The culprit is decision fatigue.",
+        "sfx": "sub_boom",
+        "lang": "en"
       },
       {
         "img": "ww_impulse_desk.jpg",
         "grade": "amber",
         "chapter_tag": "CHAPTER 01 | LIMITED WILLPOWER",
-        "stat_pill": "SOCHNE KI SHAKTI KHARCH",
+        "stat_pill": "SELF-CONTROL DEPLETES",
         "rate": "+0%",
         "pause_after": 0.22,
-        "text": "अध्याय एक: हर छोटे फैसले से मानसिक ऊर्जा घटती है। शाम तक आत्म-नियंत्रण इतना थक जाता है कि दिमाग तुरंत आराम और आसान खर्च चुन लेता है।",
+        "text": "Chapter one: every choice at work drains mental energy. By evening, your brain conserves effort by taking the fastest, easiest route — instant comfort.",
         "sfx": "whoosh",
         "chapter_open": true,
         "chapter_kicker": "CHAPTER 01 / 04",
-        "chapter_headline": "Sham Tak Aatma-Niyantran Kamzor Kyun Padta Hai"
+        "chapter_headline": "Why Evening Willpower Runs Out Daily",
+        "lang": "en"
       },
       {
         "img": "ww_hourglass_wealth.jpg",
         "grade": "crimson",
-        "chapter_tag": "CHAPTER 02 | HUNGER + SCROLLING",
-        "stat_pill": "AAJ KA BADLA KHUD KO GIFT",
+        "chapter_tag": "CHAPTER 02 | THE STRESS REWARD LOOP",
+        "stat_pill": "I EARNED THIS TREAT",
         "rate": "+0%",
         "pause_after": 0.22,
-        "text": "अध्याय दो: तनाव वाले दिन के बाद दिमाग कहता है इतनी मेहनत के बाद एक छोटा सा रिवॉर्ड तो बनता है — और महंगे खर्च आदत बन जाते हैं।",
+        "text": "Chapter two: after a stressful day, your mind whispers that you deserve a quick reward — turning temporary stress relief into expensive recurring clutter.",
         "sfx": "riser",
         "chapter_open": true,
         "chapter_kicker": "CHAPTER 02 / 04",
-        "chapter_headline": "Thakan Me Khud Ko Mehnga Reward Dene Ki Aadat"
+        "chapter_headline": "How Stress Quietly Justifies Impulse Treats",
+        "lang": "en"
       },
       {
         "img": "ww_golden_stairs.jpg",
@@ -697,121 +715,129 @@
         "stat_pill": "DECIDE ONCE PER MONTH",
         "rate": "+0%",
         "pause_after": 0.22,
-        "text": "अध्याय तीन: पैसों के सारे जरूरी फैसले महीने में एक बार फ्रेश दिमाग से सुबह सेट करें — बचत, बिल और सीमा तय होने पर रात की थकान नुकसान नहीं कर पाती।",
+        "text": "Chapter three: make savings and bill transfers automatic on a fresh morning once a month so tired evenings never dictate your long-term finances.",
         "sfx": "whoosh",
         "chapter_open": true,
         "chapter_kicker": "CHAPTER 03 / 04",
-        "chapter_headline": "Ek Baar Subah System Banakar Sham Ko Bachana"
+        "chapter_headline": "Using Morning Systems to Protect Tired Nights",
+        "lang": "en"
       },
       {
         "img": "ww_brain_finance.jpg",
         "grade": "gold",
-        "chapter_tag": "CHAPTER 04 | APP CHECKOUT LOCK",
-        "stat_pill": "CARD SAVE HATA DEIN",
+        "chapter_tag": "CHAPTER 04 | REMOVE STORED CARDS",
+        "stat_pill": "DESIGN FRICTION IN APPS",
         "rate": "+0%",
         "pause_after": 0.22,
-        "text": "अध्याय चार: शॉपिंग ऐप्स से सेव किए कार्ड हटाएं और गैर-जरूरी नोटिफिकेशन बंद करें ताकि थके हुए दिमाग के आगे प्रलोभन ही न आए।"
+        "text": "Chapter four: delete saved cards from shopping apps and mute promo alerts so exhausted willpower never has to fight one-tap checkout.",
+        "lang": "en"
       },
       {
         "img": "host_suraj.jpg",
         "grade": "emerald",
-        "chapter_tag": "WEALTH WISE | AAPKA SAMAY",
+        "chapter_tag": "WEALTH WISE | YOUR TIME",
         "stat_pill": "SUBSCRIBE TO @WEALTHWISE_SURAJ",
         "rate": "+0%",
         "pause_after": 0.22,
-        "text": "आपके भी सबसे महंगे या बेकार फैसले क्या रात को थकान में हुए हैं? कमेंट में बताएं और वेल्थ वाइज को सब्सक्राइब करें।"
+        "text": "Have your most regrettable purchases happened late at night when you were tired? Comment below and subscribe to WealthWise Suraj.",
+        "lang": "en"
       }
     ]
   },
   {
     "id": "ww_long_08_mental_accounting_mistakes",
-    "lang": "hi",
+    "lang": "en",
     "theme": "money_psychology",
     "scenes_dir": "wealthwise_scenes",
-    "voice": "hi-IN-MadhurNeural",
+    "voice": "en-US-AndrewMultilingualNeural",
     "host_badge": "WEALTH WISE • MONEY PSYCHOLOGY",
     "logo_img": "channel_logo.jpg",
     "host_img": "host_suraj.jpg",
     "category_id": "27",
     "seed": 408,
     "thumbnail_img": "ww_hourglass_wealth.jpg",
-    "thumb_kicker": "WEALTH WISE • HINDI DEEP DIVE",
-    "thumb_line1": "SALARY VS BONUS KA BHRAM",
-    "thumb_line2": "HAR RUPAYA BARABAR HAI",
+    "thumb_kicker": "WEALTH WISE • DEEP DIVE",
+    "thumb_line1": "PAYCHECK VS BONUS BIAS",
+    "thumb_line2": "EVERY DOLLAR HAS EQUAL VALUE",
     "danger_words": [
-      "भ्रम",
-      "उड़ाना",
-      "अंतर",
-      "नुकसान"
+      "illusion",
+      "blown",
+      "bias",
+      "waste"
     ],
     "clue_words": [
-      "बोनस",
-      "बराबर",
-      "बचत",
-      "हिसाब"
+      "bonus",
+      "equal",
+      "savings",
+      "split"
     ],
     "cta_words": [
-      "कमेंट",
-      "सब्सक्राइब",
-      "वेल्थ"
-    ],
-    "yt_tags": [
-      "mental accounting hindi",
-      "bonus money mistake",
-      "money psychology hindi",
+      "comment",
+      "subscribe",
       "wealthwise"
     ],
-    "yt_title": "Mental Accounting: Mehnat Ki Salary Bacha Kar Bonus Aur Tax Refund Kyun Ud Jata Hai?",
-    "yt_description": "दिमाग पैसे के स्रोत के हिसाब से अलग-अलग मूल्य कैसे तय कर लेता है और इस गलती को सुधारने के 3 नियम।\n\n{CHAPTERS}\n\nकेवल शिक्षा और जानकारी के लिए — यह वित्तीय सलाह नहीं है।\n\n@WealthWise_Suraj को सब्सक्राइब करें!",
+    "yt_tags": [
+      "mental accounting",
+      "windfall money",
+      "behavioral economics",
+      "money psychology",
+      "wealthwise"
+    ],
+    "yt_title": "Mental Accounting: Why Hard-Earned Pay Lasts While Bonuses Vanish",
+    "yt_description": "Why our brains put refunds, bonuses, and cashback into reckless mental buckets — and the 80-20 rule to fix it.\n\n{CHAPTERS}\n\nEducational content only — not financial advice.\n\nSubscribe to @WealthWise_Suraj!",
     "segments": [
       {
         "img": "ww_hourglass_wealth.jpg",
         "grade": "gold",
         "chapter_tag": "WEALTH WISE | SOURCE BIAS",
-        "stat_pill": "EK RUPEE = EK RUPEE",
+        "stat_pill": "A DOLLAR IS A DOLLAR",
         "rate": "+0%",
         "pause_after": 0.25,
-        "text": "वेल्थ वाइज में आपका स्वागत है। पचास हजार की सैलरी सोच-समझकर खर्च करने वाला इंसान भी, पंद्रह हजार बोनस मिलते ही उसे कुछ दिन में क्यों उड़ा देता है?",
-        "sfx": "sub_boom"
+        "text": "Welcome to WealthWise Suraj. How can someone budget every dollar of regular pay carefully, yet blow an entire bonus or tax refund within days?",
+        "sfx": "sub_boom",
+        "lang": "en"
       },
       {
         "img": "ww_brain_finance.jpg",
         "grade": "crimson",
         "chapter_tag": "CHAPTER 01 | IMAGINARY BUCKETS",
-        "stat_pill": "EASY COME EASY GO",
+        "stat_pill": "EASY COME, EASY GO",
         "rate": "+0%",
         "pause_after": 0.22,
-        "text": "अध्याय एक: नोबेल विजेता अर्थशास्त्र में इसे मेंटल अकाउंटिंग कहते हैं। दिमाग बिना सोचे बोनस, कैशबैक और उपहार को फ्री पैसा मान लेता है।",
+        "text": "Chapter one: behavioral economics calls this mental accounting. Our minds treat unexpected cash, gifts, and cashback as play money rather than real wealth.",
         "sfx": "whoosh",
         "chapter_open": true,
         "chapter_kicker": "CHAPTER 01 / 04",
-        "chapter_headline": "Bonus Aur Cashback Ko Dimag Muft Kyun Manta Hai"
+        "chapter_headline": "Why Brains Label Bonuses as Free Play Money",
+        "lang": "en"
       },
       {
         "img": "ww_impulse_desk.jpg",
         "grade": "amber",
-        "chapter_tag": "CHAPTER 02 | TAX REFUND TRAP",
-        "stat_pill": "APNA HI PAISA BHULNA",
+        "chapter_tag": "CHAPTER 02 | TAX REFUND ILLUSION",
+        "stat_pill": "YOUR OWN EARNED CASH",
         "rate": "+0%",
         "pause_after": 0.22,
-        "text": "अध्याय दो: रिफंड या अतिरिक्त भुगतान आपका ही कटा हुआ पैसा होता है, लेकिन एक साथ लौटने पर लोग उसे अतिरिक्त इनाम समझकर महंगे शौक में लगा देते हैं।",
+        "text": "Chapter two: refunds and rebates are simply your own wages returned late, yet receiving them in one lump sum tricks people into treating them like prizes.",
         "sfx": "riser",
         "chapter_open": true,
         "chapter_kicker": "CHAPTER 02 / 04",
-        "chapter_headline": "Wapas Aaye Apne Paise Ko Bhi Inam Samajh Lena"
+        "chapter_headline": "Recognizing Refunds as Your Own Hard-Earned Pay",
+        "lang": "en"
       },
       {
         "img": "ww_golden_stairs.jpg",
         "grade": "emerald",
         "chapter_tag": "CHAPTER 03 | 80-20 WINDFALL RULE",
-        "stat_pill": "80% GOAL + 20% KHUSHI",
+        "stat_pill": "80% FUTURE + 20% ENJOY",
         "rate": "+0%",
         "pause_after": 0.22,
-        "text": "अध्याय तीन: हर अचानक मिली रकम पर पक्का नियम लगाएं — अस्सी परसेंट सीधे कर्ज घटाने या भविष्य की बचत में डालें और बीस परसेंट बेफिक्र होकर मनाएं।",
+        "text": "Chapter three: apply one clear rule to every windfall — send eighty percent straight toward debt reduction or long-term savings, and enjoy twenty percent guilt-free.",
         "sfx": "whoosh",
         "chapter_open": true,
         "chapter_kicker": "CHAPTER 03 / 04",
-        "chapter_headline": "Har Achanak Mili Rakam Ka 80-20 Niyam"
+        "chapter_headline": "The Simple 80-20 Windfall Rule That Works",
+        "lang": "en"
       },
       {
         "img": "host_suraj.jpg",
@@ -820,73 +846,77 @@
         "stat_pill": "SUBSCRIBE TO @WEALTHWISE_SURAJ",
         "rate": "+0%",
         "pause_after": 0.22,
-        "text": "जब भी आपको बोनस या कोई एक्स्ट्रा रकम मिलती है, तो उसका इस्तेमाल कैसे करते हैं? कमेंट में लिखें और वेल्थ वाइज सब्सक्राइब करें।"
+        "text": "What do you usually do when an unexpected bonus or refund hits your account? Share in the comments and subscribe to WealthWise Suraj.",
+        "lang": "en"
       }
     ]
   },
   {
     "id": "ww_long_09_paycheck_order_psychology",
-    "lang": "hi",
+    "lang": "en",
     "theme": "money_psychology",
     "scenes_dir": "wealthwise_scenes",
-    "voice": "hi-IN-MadhurNeural",
+    "voice": "en-US-AndrewMultilingualNeural",
     "host_badge": "WEALTH WISE • MONEY PSYCHOLOGY",
     "logo_img": "channel_logo.jpg",
     "host_img": "host_suraj.jpg",
     "category_id": "27",
     "seed": 409,
     "thumbnail_img": "ww_golden_stairs.jpg",
-    "thumb_kicker": "WEALTH WISE • HINDI DEEP DIVE",
+    "thumb_kicker": "WEALTH WISE • DEEP DIVE",
     "thumb_line1": "REVERSE PAYDAY SYSTEM",
-    "thumb_line2": "PEHLE BACHAT PHIR KHARCH",
+    "thumb_line2": "SAVE FIRST, SPEND PEACEFULLY",
     "danger_words": [
-      "तनाव",
-      "महीना",
-      "खत्म",
-      "उलझन"
+      "stress",
+      "burnout",
+      "guilt",
+      "broke"
     ],
     "clue_words": [
-      "ऑटोमेट",
-      "सिस्टम",
-      "बचत",
-      "शांति"
+      "automate",
+      "system",
+      "first",
+      "peace"
     ],
     "cta_words": [
-      "कमेंट",
-      "सब्सक्राइब",
-      "वेल्थ"
-    ],
-    "yt_tags": [
-      "paycheck routine hindi",
-      "reverse budgeting",
-      "money psychology hindi",
+      "comment",
+      "subscribe",
       "wealthwise"
     ],
-    "yt_title": "Kharch Ke Baad Bachane Ki Galti Chhodkar Reverse Payday System Kaise Banayein?",
-    "yt_description": "कठिन हिसाब-किताब वाले बजट क्यों तीन हफ्ते में टूट जाते हैं और उल्टा पे-डे सिस्टम कैसे बिना तनाव काम करता है।\n\n{CHAPTERS}\n\nकेवल शिक्षा और जानकारी के लिए — यह वित्तीय सलाह नहीं है।\n\n@WealthWise_Suraj को सब्सक्राइब करें!",
+    "yt_tags": [
+      "reverse budgeting",
+      "pay yourself first",
+      "payday routine",
+      "money psychology",
+      "wealthwise"
+    ],
+    "yt_title": "Why Strict Expense Trackers Fail (And the Reverse Payday System)",
+    "yt_description": "Forget tracking every coffee receipt — flip the paycheck order so savings happen on day one.\n\n{CHAPTERS}\n\nEducational content only — not financial advice.\n\nSubscribe to @WealthWise_Suraj!",
     "segments": [
       {
         "img": "ww_golden_stairs.jpg",
         "grade": "gold",
         "chapter_tag": "WEALTH WISE | BUDGET BURNOUT",
-        "stat_pill": "SPREADSHEET KYUN FAIL HOTI HAI?",
+        "stat_pill": "WHY SPREADSHEETS FAIL",
         "rate": "+0%",
         "pause_after": 0.25,
-        "text": "वेल्थ वाइज में आपका स्वागत है। महीने की शुरुआत में हम हर चाय और किराने की पर्ची लिखने की कसम खाते हैं, और तीसरे हफ्ते तक थककर डायरी बंद कर देते हैं।",
-        "sfx": "sub_boom"
+        "text": "Welcome to WealthWise Suraj. People start January vowing to log every single coffee receipt, only to burn out and abandon budgeting three weeks later.",
+        "sfx": "sub_boom",
+        "lang": "en"
       },
       {
         "img": "ww_brain_finance.jpg",
         "grade": "crimson",
-        "chapter_tag": "CHAPTER 01 | GUILT DOESN'T WORK",
-        "stat_pill": "KHARCH LIKHNE SE THAKAN",
+        "chapter_tag": "CHAPTER 01 | GUILT NEVER SCALES",
+        "stat_pill": "RECEIPT FATIGUE IS REAL",
         "rate": "+0%",
         "pause_after": 0.22,
-        "text": "अध्याय एक: हर छोटे खर्च को लिखने से केवल अपराधबोध बढ़ता है, आदत नहीं सुधरती। इंसान रोज अपने ही अकाउंटेंट की तरह नहीं जी सकता।",
+        "text": "Chapter one: micro-tracking every small snack breeds daily guilt without changing behavior. Nobody enjoys acting as their own strict auditor forever.",
         "sfx": "whoosh",
         "chapter_open": true,
         "chapter_kicker": "CHAPTER 01 / 04",
-        "chapter_headline": "Har Bill Likhne Wale Budget Jaldi Kyun Toot Te Hain"
+        "chapter_headline": "Why Receipt-Tracking Budgets Break Within Weeks",
+        "lang": "en"
       },
       {
         "img": "ww_hourglass_wealth.jpg",
@@ -895,24 +925,26 @@
         "stat_pill": "PAY YOURSELF FIRST",
         "rate": "+0%",
         "pause_after": 0.22,
-        "text": "अध्याय दो: नियम उलट दें। बचे हुए पैसे बचाने के बजाय, सैलरी आने के दो दिन भीतर तय बचत और जरूरी बिल अलग कर दें।",
+        "text": "Chapter two: reverse the order. Instead of saving whatever leftovers remain on day thirty, automatically move core savings and bills within two days of payday.",
         "sfx": "riser",
         "chapter_open": true,
         "chapter_kicker": "CHAPTER 02 / 04",
-        "chapter_headline": "Kharch Ke Baad Bachane Ke Bajay Pehle Bachana"
+        "chapter_headline": "Saving on Payday Instead of Waiting for Leftovers",
+        "lang": "en"
       },
       {
         "img": "ww_impulse_desk.jpg",
         "grade": "emerald",
         "chapter_tag": "CHAPTER 03 | GUILT-FREE SPENDING",
-        "stat_pill": "BINA TENSION KHARCH KARNA",
+        "stat_pill": "SPEND THE REST FREELY",
         "rate": "+0%",
         "pause_after": 0.22,
-        "text": "अध्याय तीन: जब जरूरी लक्ष्य पहले सुरक्षित हो जाते हैं, तब खर्च वाले खाते में बचा हर रुपया आप बिना किसी गिल्ट के खुशी से इस्तेमाल कर सकते हैं।",
+        "text": "Chapter three: once your essentials and future goals are funded automatically first, you can spend every dollar left in checking with zero anxiety.",
         "sfx": "whoosh",
         "chapter_open": true,
         "chapter_kicker": "CHAPTER 03 / 04",
-        "chapter_headline": "Lakshya Surakshit Karke Baki Paise Chain Se Kharch Karna"
+        "chapter_headline": "Funding Goals First Makes Remaining Cash Guilt-Free",
+        "lang": "en"
       },
       {
         "img": "host_suraj.jpg",
@@ -921,99 +953,105 @@
         "stat_pill": "SUBSCRIBE TO @WEALTHWISE_SURAJ",
         "rate": "+0%",
         "pause_after": 0.22,
-        "text": "क्या आप रसीदें लिखने वाला बजट पसंद करते हैं या पहले दिन ऑटो-बचत वाला सिस्टम? कमेंट में बताएं और सब्सक्राइब करें।"
+        "text": "Do you prefer detailed expense apps or automated payday transfers? Tell us in the comments and subscribe to WealthWise Suraj.",
+        "lang": "en"
       }
     ]
   },
   {
     "id": "ww_long_10_present_bias_and_future_you",
-    "lang": "hi",
+    "lang": "en",
     "theme": "money_psychology",
     "scenes_dir": "wealthwise_scenes",
-    "voice": "hi-IN-MadhurNeural",
+    "voice": "en-US-AndrewMultilingualNeural",
     "host_badge": "WEALTH WISE • MONEY PSYCHOLOGY",
     "logo_img": "channel_logo.jpg",
     "host_img": "host_suraj.jpg",
     "category_id": "27",
     "seed": 410,
     "thumbnail_img": "ww_hourglass_wealth.jpg",
-    "thumb_kicker": "WEALTH WISE • HINDI DEEP DIVE",
-    "thumb_line1": "FUTURE YOU SE DOSTI",
-    "thumb_line2": "AAJ AUR KAL KA SANTULAN",
+    "thumb_kicker": "WEALTH WISE • DEEP DIVE",
+    "thumb_line1": "BEFRIEND FUTURE YOU",
+    "thumb_line2": "BALANCE TODAY AND TOMORROW",
     "danger_words": [
-      "अजनबी",
-      "टालना",
-      "तनाव",
-      "पछतावा"
+      "stranger",
+      "delay",
+      "stress",
+      "regret"
     ],
     "clue_words": [
-      "भविष्य",
-      "संतुलन",
-      "आदत",
-      "सुरक्षा"
+      "future",
+      "balance",
+      "habit",
+      "security"
     ],
     "cta_words": [
-      "कमेंट",
-      "सब्सक्राइब",
-      "वेल्थ"
-    ],
-    "yt_tags": [
-      "present bias hindi",
-      "future self money",
-      "money psychology hindi",
+      "comment",
+      "subscribe",
       "wealthwise"
     ],
-    "yt_title": "Aaj Ki Khushi Aur Kal Ki Suraksha: Present Bias Se Jeetne Ke 4 Practical Niyam",
-    "yt_description": "हमारा दिमाग आज के आराम को भविष्य की सुरक्षा पर क्यों भारी समझता है और दोनों में संतुलन कैसे बनाएं।\n\n{CHAPTERS}\n\nकेवल शिक्षा और जानकारी के लिए — यह वित्तीय सलाह नहीं है।\n\n@WealthWise_Suraj को सब्सक्राइब करें!",
+    "yt_tags": [
+      "present bias",
+      "future self",
+      "behavioral finance",
+      "money psychology",
+      "wealthwise"
+    ],
+    "yt_title": "Present Bias: Why Your Brain Picks Today's Comfort Over Tomorrow's Peace",
+    "yt_description": "Neuroscience shows why your brain treats Future You like a stranger — and how to balance life today with security ahead.\n\n{CHAPTERS}\n\nEducational content only — not financial advice.\n\nSubscribe to @WealthWise_Suraj!",
     "segments": [
       {
         "img": "ww_brain_finance.jpg",
         "grade": "amber",
         "chapter_tag": "WEALTH WISE | PRESENT BIAS",
-        "stat_pill": "AAJ KA ARAM VS KAL",
+        "stat_pill": "TODAY VS FIVE YEARS AHEAD",
         "rate": "+0%",
         "pause_after": 0.25,
-        "text": "वेल्थ वाइज में आपका स्वागत है। हम जानते हैं कि सेहत और बचत दोनों कल के लिए जरूरी हैं, फिर भी आज आराम चुन लेते हैं। विज्ञान इसे प्रेजेंट बायस कहता है।",
-        "sfx": "sub_boom"
+        "text": "Welcome to WealthWise Suraj. We know good habits help our future, yet still pick effortless comfort right now. Economists call this pull present bias.",
+        "sfx": "sub_boom",
+        "lang": "en"
       },
       {
         "img": "ww_hourglass_wealth.jpg",
         "grade": "crimson",
         "chapter_tag": "CHAPTER 01 | FUTURE AS A STRANGER",
-        "stat_pill": "FIVE YEARS LATER ME",
+        "stat_pill": "NEUROSCIENCE INSIGHT",
         "rate": "+0%",
         "pause_after": 0.22,
-        "text": "अध्याय एक: ब्रेन इमेजिंग स्टडी बताती हैं कि भविष्य के खुद के बारे में सोचते वक्त दिमाग वही पैटर्न दिखाता है जो किसी अजनबी इंसान के लिए दिखता है।",
+        "text": "Chapter one: brain scan studies show that when people picture themselves ten years from now, brain activity resembles thinking about a complete stranger.",
         "sfx": "whoosh",
         "chapter_open": true,
         "chapter_kicker": "CHAPTER 01 / 04",
-        "chapter_headline": "Dimag Bhavishya Ke Khud Ko Ajnabi Kyun Manta Hai"
+        "chapter_headline": "Why Your Brain Sees Future You as a Stranger",
+        "lang": "en"
       },
       {
         "img": "ww_impulse_desk.jpg",
         "grade": "amber",
-        "chapter_tag": "CHAPTER 02 | MAKE FUTURE REAL",
-        "stat_pill": "APNE KAL KI TASVEER",
+        "chapter_tag": "CHAPTER 02 | MAKE FUTURE VIVID",
+        "stat_pill": "PICTURE SPECIFIC FREEDOM",
         "rate": "+0%",
         "pause_after": 0.22,
-        "text": "अध्याय दो: अपने अगले पांच साल के जीवन की साफ कल्पना करें — बिना कर्ज की सुबह, सुकून और परिवार की सुरक्षा। साफ उद्देश्य टालमटोल कम करता है।",
+        "text": "Chapter two: picture concrete goals five years ahead — calm mornings free of consumer debt and real options for family. Clear imagery cuts procrastination.",
         "sfx": "riser",
         "chapter_open": true,
         "chapter_kicker": "CHAPTER 02 / 04",
-        "chapter_headline": "Bhavishya Ke Lakshya Ko Aaj Ka Sabse Saaf Roop Dena"
+        "chapter_headline": "Turning Distant Goals Into Clear Everyday Choices",
+        "lang": "en"
       },
       {
         "img": "ww_golden_stairs.jpg",
         "grade": "emerald",
-        "chapter_tag": "CHAPTER 03 | BOTH TODAY & TOMORROW",
-        "stat_pill": "BALANCE BINNA DARD",
+        "chapter_tag": "CHAPTER 03 | ENJOY BOTH ERAS",
+        "stat_pill": "BALANCE WITHOUT BURNOUT",
         "rate": "+0%",
         "pause_after": 0.22,
-        "text": "अध्याय तीन: सारा आनंद आज बंद करने की जरूरत नहीं — केवल एक ऑटोमैटिक हिस्सा भविष्य को भेजकर बाकी कमाई से आज भी खुशी से जिएं।",
+        "text": "Chapter three: you never need to live miserably today — automate a modest share toward tomorrow, and genuinely enjoy what remains right now.",
         "sfx": "whoosh",
         "chapter_open": true,
         "chapter_kicker": "CHAPTER 03 / 04",
-        "chapter_headline": "Aaj Ki Khushi Bhi Aur Kal Ki Suraksha Bhi"
+        "chapter_headline": "Balancing Present Joy With Long-Term Calm",
+        "lang": "en"
       },
       {
         "img": "host_suraj.jpg",
@@ -1022,7 +1060,8 @@
         "stat_pill": "SUBSCRIBE TO @WEALTHWISE_SURAJ",
         "rate": "+0%",
         "pause_after": 0.22,
-        "text": "पांच साल बाद का खुद आपको आज किस एक सही कदम के लिए शुक्रिया कहेगा? कमेंट में लिखें और वेल्थ वाइज को सब्सक्राइब करें।"
+        "text": "What one habit would Future You five years from now thank you for starting today? Comment below and subscribe to WealthWise Suraj.",
+        "lang": "en"
       }
     ]
   }
