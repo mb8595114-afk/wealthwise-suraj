@@ -254,6 +254,17 @@
       "publish_verified": true,
       "verified_via": "youtube_videos_insert_api",
       "published_at_utc": "2026-12-24T15:44:35.058383+00:00"
+    },
+    {
+      "topic_id": "ww_020_micro_spend_blindness",
+      "mode": "short",
+      "yt_title": "Chhote-Chhote \u20b9150 Ke Kharche Saal Bhar Me Kitne Bade Ban Jate Hain?",
+      "youtube_video_id": "NcZq7UiITWM",
+      "youtube_url": "https://www.youtube.com/watch?v=NcZq7UiITWM",
+      "privacy": "public",
+      "publish_verified": true,
+      "verified_via": "youtube_videos_insert_api",
+      "published_at_utc": "2026-12-25T08:04:21.844975+00:00"
     }
   ]
 }
